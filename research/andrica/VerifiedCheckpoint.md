@@ -1,0 +1,25 @@
+# 2026-12-09 Verified checkpoint (UTC 2026-12-08)
+
+Local Runner: MacBook-Pro, self-hosted / macOS / ARM64 / math-local. GitHub Actions job logs:
+- Arithmetic Lean audit: https://github.com/aa339519589-cpu/test-tool-audit/actions/runs/48148465824
+- Record lemma + exact sieve: https://github.com/aa339519589-cpu/test-tool-audit/actions/runs/48149113534
+
+Lean 4.33.1 + pinned Mathlib 0df444a360eaa60ab8c11dca51a86af692955474:
+- Andrica.sqrt_gap_iff_square: kernel verified; axioms [propext, Classical.choice, Quot.sound].
+- Andrica.even_gap_square_iff: kernel verified; axioms [propext, Classical.choice, Quot.sound].
+- Andrica.andrica_even_gap_iff: kernel verified; axioms [propext, Classical.choice, Quot.sound].
+- Andrica.earlier_bad_if_later_bad: kernel verified; axioms [propext, Quot.sound].
+
+The latter says for p1<p2 and gap half-length k1>=k2, if p2<=k2(k2-1), then p1<=k1(k1-1). Applied contrapositively to all earlier prime pairs, the *first bad pair* necessarily has a new record gap.
+
+Exact local prime sieve by Python bytearray Eratosthenes, checking every p<=10,000,000 and its successor:
+- 664,579 adjacent prime pairs checked
+- Counterexamples: []
+- Maximal prime gap 154, at p=4,652,353, q=4,652,507 (verified by run)
+- Number of record-setting prime gaps in scan: 22
+- Maximum ratio (g-1)^2/(4p) among odd primes in this finite scan: 169/452 at (p,q)=(113,127), strictly below 1.
+- Run commit: 79d70836ba161725047369b3250d4337398c9127 (the initial sieve used a nonzero four-byte flag initializer but still correctly initializes all odd primality tests; current source fixes to bytearray([1]), rerun commit b7b7c2020f99ebfddb0e6c5780330ced7830f45a).
+
+Test only uses finite program execution; output is NOT proof of original infinite conjecture. The exact integer reductions and record lemma have independently passed the Lean kernel and named axiom audit.
+
+Prior Sage experiment failed because local SageMath and Docker were absent; no alternate cloud runner used.
