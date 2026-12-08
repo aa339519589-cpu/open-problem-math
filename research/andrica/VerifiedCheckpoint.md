@@ -31,3 +31,10 @@ Prior Sage experiment failed because local SageMath and Docker were absent; no a
 - Andrica.same_square_no_violation: **Lean kernel and named-axiom audit PASS**, axioms [propext, Classical.choice, Quot.sound].
 - Total distinct named Lean theorems verified in the project: 6.
 - Archived source: PrimeIndexedLink.lean.
+
+## Fourth local Lean run: exact square-crossing three-way classification
+- Run https://github.com/aa339519589-cpu/test-tool-audit/actions/runs/48150194653 completed SUCCESS.
+- Commit: e40528ca9fe2c6eb9dac2bd6e1c0e41c318359f0; Mathlib Lean4 v4.33.1.
+- `Andrica.square_crossing_three_way` **kernel verified**, named axiom audit: [propext, Classical.choice, Quot.sound], no sorry/sorryAx/native_decide.
+- For p<m²<p+2k (m≥2,k≥1): original radical inequality holds IFF (k<m) OR (k=m AND p>m(m−1)). Thus k≥m+1 always violates; k=m is determined by the lower prime position. This is a complete exact classification for square-crossing pairs but DOES NOT establish that actual adjacent primes avoid bad cases.
+- Total independently kernel-verified theorems: 7.
