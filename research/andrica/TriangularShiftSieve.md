@@ -39,3 +39,25 @@ Neither prime endpoint can equal a nontrivial square. Therefore any hypothetical
 This new two-residue obstruction filters the actual O(k)-wide critical shell *before* any prime gap search or CRT covering. It can be integrated as a cheaply checkable invariant in a formally verified bounded certificate. It does not give a global nonexistence theorem: r=1 survives for all k, so some new argument must exploit the **internal composite interval** in addition to endpoint congruences.
 
 Status: rigorous elementary arithmetic proof, **Lean draft not yet kernel compiled**. Independent small-scale direct integer checks confirm the identities, but no claims about global Andrica truth follow.
+
+
+## IMPORTANT SCOPE CORRECTION: all bad gaps may have length GREATER than 2k
+
+The two-polynomial displacement parametrization p=k(k−1)−r, q=k(k+1)−r assumes **exact gap q−p=2k**. It is an exact necessary filter only for that subcase. In a general Andrica violation, the unique triangular shell index k satisfies q−p=2t for some **t≥k**, with equality not forced. Therefore the two-coprimality rule in the previous section must NOT be imposed on every hypothetical bad gap. A correct generalization follows.
+
+### General two-sided pronic filter for ALL bad gaps
+
+Choose the critical k from (k−1)(k−2)<p≤U=k(k−1), and let q be its consecutive successor that violates Andrica. Our exact reductions imply p<U<q. Put
+  A=U−p, B=q−U, so 1≤A≤2k−3, B≥1 and A+B=2t≥2k.
+
+Since p>k+1, q>k+1 are primes:
+
+1. For every prime ell|k(k−1), we have U≡0 (mod ell); therefore p≡−A, q≡B, neither divisible by ell. This proves
+   **gcd(A,k(k−1))=gcd(B,k(k−1))=1.**
+
+2. For every prime ell|k+1, we have k≡−1, k−1≡−2, so U≡2 (mod ell); therefore p≡2−A, q≡2+B, neither divisible by ell. This proves
+   **gcd(|A−2|,k+1)=gcd(B+2,k+1)=1.**
+
+These four constraints apply to every hypothetical Andrica-violating prime gap, not just the equality t=k. They provide a size-sensitive **two-sided filter** on its distances from the composite center U. The original triangular-shift conditions with a single r follow by substituting B=2k−A when t=k and using residues of 2k modulo k−1 and k+1.
+
+This is a correction of scope, not a weakening of the actual necessary condition: the all-bad-gaps invariant is now stated with both distances, and only the t=k subcase collapses to the stronger one-variable twin-polynomial sieve. It is a paper proof; formal Lean kernel audit is pending.
