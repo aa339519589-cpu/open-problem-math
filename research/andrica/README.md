@@ -51,3 +51,14 @@ Oppermann (半平方区间均含素数) 是更强、尚未解的充分条件，�
 - Left to Solve formal target and prior reductions: https://lefttosolve.com/p/Andrica.andrica_conjecture
 
 研究状态: OPEN / NO GLOBAL PROOF OR COUNTEREXAMPLE / FINITE TEST PENDING.
+
+
+## Current research frontier (2026-12-09)
+
+The complete original Andrica conjecture is **unresolved**. A total of 17 named auxiliary theorems have been independently checked by the local Mac Lean 4.33.1 kernel and audited for allowed axioms; their statements must not be confused with the unproved global target.
+
+**Best exact reformulation**: [CriticalShellWheelEquivalence.md](CriticalShellWheelEquivalence.md). For each k≥3, put P_k=∏_{prime ℓ≤k}ℓ. The unproved global target is equivalent to requiring every P_k-unit a in ((k−1)(k−2), k(k−1)] to have some P_k-unit a+2j at 1≤j<k, with direct small p=2,3 checks. This reduces each k to only O(k) possible starts and removes primality tests and radicals using the rigorous square-root factor cutoff. The stand-alone universal Lean equivalence is still pending compilation.
+
+**Proved route exclusions**: [InfiniteCRTNoGo.md](InfiniteCRTNoGo.md) derives from Ford–Green–Konyagin–Maynard–Tao that abstract endpoint-protected covering systems exist for infinitely many large k (at starts far outside k²), so magnitude-free residue covering cannot solve the problem. [EndpointBarrierLi2026.md](EndpointBarrierLi2026.md) derives γ*(1/2+δ)/δ→4 for Runbo Li's 2026 trilinear method; the third factor becomes bounded for fixed C√x, preventing naive endpoint substitution. [EndpointMeanSquareNoGo.md](EndpointMeanSquareNoGo.md) gives an independent mean-square counterexample to a naive uniform bounded-factor extension. These deductions are paper-level, NOT Lean-verified global proofs.
+
+**Machine bottleneck**: Z3 covering run [48152957774](https://github.com/aa339519589-cpu/test-tool-audit/actions/runs/48152957774) remains in progress at the latest checkpoint and blocks queued Lean test [48153191409](https://github.com/aa339519589-cpu/test-tool-audit/actions/runs/48153191409). No new paid model, cloud compute, or infrastructure has been invoked. Exact results and statuses: [VerifiedCheckpoint.md](VerifiedCheckpoint.md).
