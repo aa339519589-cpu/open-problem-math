@@ -38,3 +38,10 @@ Prior Sage experiment failed because local SageMath and Docker were absent; no a
 - `Andrica.square_crossing_three_way` **kernel verified**, named axiom audit: [propext, Classical.choice, Quot.sound], no sorry/sorryAx/native_decide.
 - For p<m²<p+2k (m≥2,k≥1): original radical inequality holds IFF (k<m) OR (k=m AND p>m(m−1)). Thus k≥m+1 always violates; k=m is determined by the lower prime position. This is a complete exact classification for square-crossing pairs but DOES NOT establish that actual adjacent primes avoid bad cases.
 - Total independently kernel-verified theorems: 7.
+
+## Fifth Mac Lean run: any bad prime gap crosses an integer square (constructive)
+- Run https://github.com/aa339519589-cpu/test-tool-audit/actions/runs/48150864914 completed SUCCESS.
+- Commit 41e5f2c0c43cb9d8e25857d9a8b28a8eab19cdaa.
+- `Andrica.bad_prime_pair_crosses_square` takes p≥2, q prime, p<q, and `¬(Real.sqrt q - Real.sqrt p <1)`, and constructs m≥2 with p<m²<q. Independent Lean kernel PASS; axiom audit [propext, Classical.choice, Quot.sound]. No sorry, native_decide, or extra axiom.
+- First failed attempt at run 48150663383 was a rewrite mismatch, repaired successfully in subsequent run.
+- Total distinct named theorems kernel-verified: 8. Only local/sound reductions, NOT the original conjecture.
