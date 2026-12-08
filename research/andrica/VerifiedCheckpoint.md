@@ -55,3 +55,10 @@ Prior Sage experiment failed because local SageMath and Docker were absent; no a
 - `Andrica.odd_factor_slab`: if additionally ab≤m²−h² for h≥0, then a≤m−h.
 - All five kernel verified with exact axiom report [propext, Classical.choice, Quot.sound]; no sorry/sorryAx/native_decide.
 - Verified code files: ExactSquareIndexedEquivalence.lean, CriticalWindowFactorSlab.lean. Distinct named theorem count=13; full conjecture remains open.
+
+## 2026-12-08 20:20–20:21 UTC — two additional proof families, now 17 named kernel-verified theorems
+1. Run https://github.com/aa339519589-cpu/test-tool-audit/actions/runs/48152404751, SHA ae1b364c1b1f46db0014b53764191c1f80d603b0: `Andrica.composite_minFac_cutoff` and `Andrica.prime_of_slab_sieve` kernel verified (alongside previously checked ones). For odd N strictly between successive squares and N≤m²−h², compositeness forces a prime divisor ≤m−h, giving an exact trial-division primality certificate.
+2. Run https://github.com/aa339519589-cpu/test-tool-audit/actions/runs/48152460929, SHA f8fe0f8d5c73fbba23e373fc2dd2b10f8c33bcbc: `Andrica.composite_in_bad_gap_has_small_prime_divisor` and `Andrica.bad_prime_gap_small_prime_cover` kernel verified. Every composite odd interior member of a hypothetical violating gap p,p+2k has a prime factor ≤k, so such a gap forces a complete modular covering by odd primes up to k.
+3. Both runs report only [propext, Classical.choice, Quot.sound]; no sorry, sorryAx, native_decide or unauthorized axioms.
+4. Sources archived as SquareLocalPrimalitySieve.lean and BadGapSmallPrimeCover.lean; further SAT examination of abstract modular covering separate from full prime endpoint/size constraints.
+5. Full Andrica conjecture still open. These are necessary/local structural results and computation-certified lemmas, not the full solution.
