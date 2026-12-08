@@ -37,3 +37,17 @@ More generally a bound J(r) \ll r^α polylog(r) yields guaranteed roughness y≈
 In a hypothetical critical shell where all k−1 odd candidates are composite, the Jacobsthal input gives at least one *3-almost-prime* among them when the center is around k². Such a number must be of one of two forms: a product of two primes (possibly repeated), or of three primes; each prime factor is ≥k^(1/2)(log k)^(3/4). The next step is a genuine arithmetic **exclusion** of those two possible factorization patterns across the entire critical shell, perhaps using bilinear divisor correlations or correlations of shifted almost-primes. Just counting rough numbers does not suffice, because the sieve parity barrier remains.
 
 Lean verification status: an informal consequence of external deep theorem, NOT yet compiled or proven by the project's self-hosted kernel. Original Andrica OPEN.
+
+
+## Quantitative strengthening: many rough 2/3-almost-primes, not just one
+
+Write F(K)=sqrt(log K)*(loglog K)^2, and choose y=sqrt(K)*(log K)^(3/4) as above.
+The claimed quantitative Jacobsthal theorem plus the prime number theorem yields an absolute C>0 and K0 such that for every K≥K0, **every integer block of length H(K)=ceil(C K/F(K)) contains an integer coprime to P_y**. Thus any interval of length at least K can be partitioned into floor(K/H(K)) disjoint such blocks, each producing a different y-rough integer. Hence there are at least
+
+    floor(K/H(K)) ≫ F(K)=sqrt(log K)*(loglog K)^2
+
+distinct rough integers in a K-long interval at scale K². Since the modulus P_y includes 2, each such integer is odd; as before every such integer has at most three prime factors counted with multiplicity.
+
+Consequently, in a hypothetical Andrica-violating gap of length 2K near K², the interior contains at least **c sqrt(log K)*(loglog K)^2 distinct composite integers with exactly two or three prime factors**, and all their prime factors exceed sqrt(K)*(log K)^(3/4). This is a more precise and increasingly strong obstruction on the factorization pattern in a prime-free critical interval.
+
+The published Jacobsthal theorem is still an external premise not independently imported or proved in our Lean kernel, and the derived count alone cannot force a prime. A parity-breaking theorem or a pointwise correlation estimate would be needed.
