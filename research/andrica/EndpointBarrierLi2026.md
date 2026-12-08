@@ -25,3 +25,31 @@ A route based on this new harmonic-analysis machinery needs a quantitative estim
 Theorem 3 in Li's November 2026 revision asserts that for some computable **fixed** c>0 primes occur in [x-x^{0.52-c},x] for all sufficiently large x. It does not state 0.52-c≤1/2.
 
 This is a precise failure mode of the current method rather than a proof or disproof of the target statement. No added axiom; no model capability premise is used.
+
+
+## A quantitative (not merely heuristic) endpoint degeneracy bound
+
+Fix δ=θ−1/2 with 0<δ≤3/136. For k≥2, the explicit published formulas give
+q_k(θ)=[(4k−1)·2δ]/(2k−1)=(4+2/(2k−1))δ≤(14/3)δ.
+Hence Γ₀(θ)≤(14/3)δ.
+
+Let k₀=max(2,floor((θ−Γ₀)/(4δ))+1). From the floor identity and Γ₀ upper bound,
+2k₀−1 > (θ−Γ₀)/(2δ)−1
+          ≥ 1/(4δ)−17/6.
+Also
+u_k(θ)=2δ+(1/2−δ)/(2k−1).
+Therefore
+u_(k₀)(θ) < 2δ+ (1/2)/(1/(4δ)−17/6)
+             =2δ+[2δ/(1−(34/3)δ)]
+             ≤2δ+(8/3)δ=(14/3)δ,
+since δ≤3/136 makes (34/3)δ≤1/4.
+
+Consequently, **for all 0<δ≤3/136**, using the branch of Theorem 1 valid for θ≤31/55:
+        0≤γ*(1/2+δ)≤(14/3)δ.
+(The branch condition holds automatically here because 1/2+3/136 <31/55.)
+
+For a constant-width target h=C√x with C>1, set δ(x)=log C/log x. For sufficiently large x, δ(x)≤3/136, and hence
+      x^{γ*(θ(x))} ≤ C^{14/3}.
+In particular for any 1<C<2 (the scale relevant to Andrica), this bound is <2^{14/3}<26. Thus any putative third Dirichlet-polynomial factor with exponent α₃<γ*(θ) remains bounded by **26**, while Li's standing hypotheses insist its length tends to infinity at least like x^ε.
+
+This is an exact algebraic obstruction to *directly substituting a variable θ(x) into the existing theorem*. It proves nothing negative about a different, genuinely new endpoint analytic argument. A Lean formalization of the rational inequality is a possible bounded task, but the global prime-conjecture remains untouched.
