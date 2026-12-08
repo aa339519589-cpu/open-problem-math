@@ -130,61 +130,6 @@ theorem bad_prime_pair_crosses_square (p q : ℕ)
     rw [← heq] at hq
     simpa only [pow_two] using hq
   exact ⟨m, hm, hthi, Nat.lt_of_le_of_ne hmq hne⟩
-
-def PrimeIndexedAndrica : Prop :=
-  ∀ n : ℕ,
-    Real.sqrt (((n+1).nth Nat.Prime : ℕ) : ℝ) -
-    Real.sqrt ((n.nth Nat.Prime : ℕ) : ℝ) < 1
-
-def SquarePrimeBarrier : Prop :=
-  ∀ (p q m : ℕ),
-    Nat.Prime p → Nat.Prime q → p < q →
-    (∀ r : ℕ, p < r → r < q → ¬ Nat.Prime r) →
-    2 ≤ m → p < m ^ 2 → m ^ 2 < q →
-    Real.sqrt (q : ℝ) - Real.sqrt (p : ℝ) < 1
-
-theorem andrica_iff_square_prime_barrier :
-    PrimeIndexedAndrica ↔ SquarePrimeBarrier := by
-  constructor
-  · intro hall p q m hp hq hpq hnone hm hleft hright
-    let n : ℕ := Nat.count Nat.Prime p
-    have hn : n.nth Nat.Prime = p := Nat.nth_count hp
-    have hnextp : Nat.Prime ((n+1).nth Nat.Prime) :=
-      Nat.nth_mem_of_infinite Nat.infinite_setOfPred_prime (n+1)
-    have hnextgt : p < (n+1).nth Nat.Prime := by
-      rw [← hn]
-      exact (Nat.nth_strictMono Nat.infinite_setOfPred_prime)
-        (Nat.lt_succ_self n)
-    have hnextle : (n+1).nth Nat.Prime ≤ q :=
-      (Nat.nth_add_one_le_iff Nat.infinite_setOfPred_prime hq).2
-        (by simpa only [hn] using hpq)
-    have hqeq : (n+1).nth Nat.Prime = q := by
-      by_contra hne
-      have hnextlt : (n+1).nth Nat.Prime < q :=
-        lt_of_le_of_ne hnextle hne
-      exact hnone _ hnextgt hnextlt hnextp
-    simpa only [PrimeIndexedAndrica, hn, hqeq] using (hall n)
-  · intro hbar n
-    let p : ℕ := n.nth Nat.Prime
-    let q : ℕ := (n+1).nth Nat.Prime
-    have hp : Nat.Prime p :=
-      Nat.nth_mem_of_infinite Nat.infinite_setOfPred_prime n
-    have hq : Nat.Prime q :=
-      Nat.nth_mem_of_infinite Nat.infinite_setOfPred_prime (n+1)
-    have hpq : p < q :=
-      (Nat.nth_strictMono Nat.infinite_setOfPred_prime)
-        (Nat.lt_succ_self n)
-    have hnone : ∀ r : ℕ, p < r → r < q → ¬ Nat.Prime r := by
-      intro r hpr hrq hr
-      have hqle : q ≤ r :=
-        (Nat.nth_add_one_le_iff Nat.infinite_setOfPred_prime hr).2 hpr
-      omega
-    by_contra hbad
-    obtain ⟨m, hm, hl, hr⟩ :=
-      bad_prime_pair_crosses_square p q hp.two_le hq hpq hbad
-    exact hbad (hbar p q m hp hq hpq hnone hm hl hr)
-
- 
 theorem critical_window (p q k : ℕ) (hk : 2 ≤ k)
     (hl : (k-1)*(k-2) < p) (hu : p ≤ k*(k-1))
     (hpq : p < q) (heven : ∃ t : ℕ, q = p + 2*t) :
