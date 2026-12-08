@@ -21,7 +21,7 @@ No prime predicate remains in this statement, and **only one endpoint** needs to
 
 3. The half-gap threshold for a prime a in this triangular shell is exactly k, because T_{k-1}<a≤T_k. The Lean-verified theorem `Andrica.critical_prime_window` establishes that the next prime after a satisfies Andrica if and only if one of a+2j (1≤j<k) is prime. Here the equivalence also follows directly from the Lean-verified `andrica_even_gap_iff`: a gap 2t fails iff a≤t(t−1), which, by the strict lower shell bound, occurs exactly when t≥k.
 
-4. Combining steps 1–3 and isolating p=2 (the gap (2,3) always satisfies Andrica) proves the theorem.
+4. Combining steps 1–3 and isolating the small pairs beginning p=2 and p=3 (respectively (2,3) and (3,5), both safe) proves the theorem. The p=3 exceptional position belongs to the k=3 shell but is not a unit modulo P_3 because 3|P_3, so it must be handled explicitly. All primes p≥5 that belong to their critical shell satisfy p>k and hence gcd(p,P_k)=1.
 
 ## Why stronger than the earlier early-wheel-gap equivalence
 
