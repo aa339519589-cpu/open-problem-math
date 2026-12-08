@@ -50,3 +50,6 @@ But the bracket on the right is precisely B_(n+1). The coefficient change 51→3
 Run `python3 Wang2026EquationAudit.py`. It imports only Python's built-in `fractions` module, generates the first 46 primes by a sieve, and certifies all rational inequalities by exact numerator/denominator computations. No reliance on floating-point rounding or unproved hypotheses.
 
 Status: self-contained exact computational countercertificate, not Lean-checked as a standalone theorem.
+
+## Version-control qualification (2026-12-09)
+This exact countercertificate audits the arXiv HTML/text snapshot which *displays equations (2.14) and (2.18) with coefficients 51/16 and 37/16*, fetched by the web reader from https://arxiv.org/abs/2605.14871. The author has revised the preprint repeatedly: SciRate currently identifies **v10**, while the accessible explicitly versioned arXiv HTML for **v2** has a different stated prime-gap coefficient (2 rather than 51/16). An independent source cites a July 23 revision with coefficient 13/3. We were unable to fetch the exact v10 manuscript. Therefore the arithmetic counterexample is definitive **for the displayed 51/16 proof snapshot** and must NOT be asserted to invalidate every revision or the latest version without directly inspecting its own theorem and proof lines. The wider prime-gap theorem remains unimported into our formal work.
