@@ -8,19 +8,20 @@ def roughAt (k n : ℕ) : Prop :=
 
 /-- In the quadratic window, the elementary roughness test is EXACT primality. -/
 theorem roughAt_iff_prime (k n : ℕ)
-    (hlow : k < n) (hhigh : n < (k + 1)^2) :
+    (hk : 1 ≤ k) (hlow : k < n) (hhigh : n < (k + 1)^2) :
     roughAt k n ↔ Nat.Prime n := by
   constructor
   · intro h
     by_contra hcomp
-    have hn : 0 < n := by omega
+    have hn : 2 ≤ n := by omega
     have hfacprime : Nat.Prime n.minFac := Nat.minFac_prime (by omega)
     have hfacdiv : n.minFac ∣ n := Nat.minFac_dvd n
     have hsq : n.minFac ^ 2 ≤ n := Nat.minFac_sq_le_self hn hcomp
     have hfacbound : n.minFac ≤ k := by
       by_contra hbig
       have hge : k + 1 ≤ n.minFac := by omega
-      have hsqr : (k+1)^2 ≤ n.minFac^2 := Nat.pow_le_pow_left hge
+      have hsqr : (k+1)^2 ≤ n.minFac^2 := by
+        simpa only [pow_two] using (Nat.mul_le_mul hge hge)
       omega
     exact h n.minFac hfacprime hfacbound hfacdiv
   · intro hp ell hel hell hd
