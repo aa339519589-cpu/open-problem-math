@@ -1,1 +1,11 @@
-# open-problem-math
+# 开放性问题 · Open Problems
+
+这里归档已解决的开放数学问题。每份结果保留原问题出处、完整证明或反例；有 Lean 形式化时，一并保存可重放的源码、固定工具链和验收说明。局部引理、有限搜索和未完成草稿不列作已解决。
+
+| 日期 | 结果 | 核验 |
+| --- | --- | --- |
+| 2026-12-08 | [Lucas 和排列的完整唯一性分类](problems/lucas-sum-permutations/README.md) | 全部正整数；Lean 4.33.1 通过 |
+
+## 仓库结构
+
+每题放在 `problems/<题目>`，其中 `Proof.md` 是人读证明，`Proof.lean` 和 `lean-toolchain` 用于独立复验。
