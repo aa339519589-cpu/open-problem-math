@@ -21,3 +21,12 @@ Route objective:
 3. Use Z3 on Mac for finite feasibility experiments; unsat is not a global mathematical resolution and requires an independently checkable proof certificate before being promoted to a theorem.
 
 Status: necessary-condition derivation, formal proof submitted; original conjecture open.
+
+
+## Soundness audit: endpoint non-divisibility uses Bertrand's postulate
+
+For **genuinely consecutive prime** endpoints p<q=p+2k, Bertrand's postulate gives a prime r with p<r≤2p. As there are no primes strictly between p and q, q≤r<2p (the strict upper bound follows because 2p is composite). Thus p>2k. For each prime ℓ≤k, ℓ<p<q and therefore ℓ∤p and ℓ∤q.
+
+When ℓ is odd, 2 is invertible modulo ℓ. The set {j: ℓ∣p+2j} is a **single** residue class modulo ℓ and that class excludes 0 (as ℓ∤p) and k (as ℓ∤p+2k). This establishes the exact soundness of the abstract Z3 necessary condition; the endpoint exclusions cannot simply be assumed without Bertrand's argument.
+
+Lean draft `BertrandEndpointDraft.lean` archived; compilation/kernel audit pending while Mac solver workflows are active. This step relies only on Mathlib's proven Nat.bertrand and ordinary arithmetic. It doesn't use Andrica as a premise.
