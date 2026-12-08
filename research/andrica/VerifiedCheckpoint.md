@@ -23,3 +23,11 @@ Exact local prime sieve by Python bytearray Eratosthenes, checking every p<=10,0
 Test only uses finite program execution; output is NOT proof of original infinite conjecture. The exact integer reductions and record lemma have independently passed the Lean kernel and named axiom audit.
 
 Prior Sage experiment failed because local SageMath and Docker were absent; no alternate cloud runner used.
+
+## Third local Lean run: exact original formula link, 2026-12-08 20:06 UTC
+- Run: https://github.com/aa339519589-cpu/test-tool-audit/actions/runs/48149774105
+- Commit: 55711fdf87a383822a6690191643285b90fc34d0.
+- Andrica.andrica_iff_exact_prime_index_gap: **Lean kernel and named-axiom audit PASS**, axioms [propext, Classical.choice, Quot.sound]. This theorem explicitly takes the untouched universal statement over `n.nth Nat.Prime` and proves it logically equivalent to the universal squared real prime gap inequality. It is a theorem about equivalence, NOT a proof of either side.
+- Andrica.same_square_no_violation: **Lean kernel and named-axiom audit PASS**, axioms [propext, Classical.choice, Quot.sound].
+- Total distinct named Lean theorems verified in the project: 6.
+- Archived source: PrimeIndexedLink.lean.
