@@ -202,4 +202,58 @@ theorem odd_factor_slab (m a b h : ℤ)
   have hprod := mul_pos hpos hsum
   nlinarith
 
+
+theorem composite_minFac_cutoff (n : ℕ) (m : ℤ)
+    (_hn : 2 ≤ n) (hodd : n % 2 = 1) (hcomp : ¬ Nat.Prime n)
+    (hm : 1 ≤ m) (hlow : (m-1)^2 < (n : ℤ)) (hhigh : (n : ℤ) < m^2) :
+    (n.minFac : ℤ) < m ∧ m^2 - (n : ℤ) ≤ (m-(n.minFac : ℤ))^2 := by
+  let a := n.minFac
+  obtain ⟨b, hb⟩ := Nat.minFac_dvd n
+  change n = a*b at hb
+  have ha : 0 < a := Nat.minFac_pos n
+  have hsq : a*a ≤ n := by
+    simpa [a, pow_two] using Nat.minFac_sq_le_self (show 0 < n by omega) hcomp
+  have hab : a ≤ b := by
+    by_contra! h
+    have hlt : a*b < a*a := Nat.mul_lt_mul_of_pos_left h ha
+    omega
+  have hao : a % 2 = 1 := by
+    by_contra! h
+    have he : a % 2 = 0 := by omega
+    rw [hb, Nat.mul_mod, he, zero_mul, Nat.zero_mod] at hodd
+    omega
+  have hbo : b % 2 = 1 := by
+    by_contra! h
+    have he : b % 2 = 0 := by omega
+    rw [hb, Nat.mul_mod, he, mul_zero, Nat.zero_mod] at hodd
+    omega
+  have hao' : ∃ u : ℤ, (a : ℤ) = 2*u+1 := by
+    refine ⟨((a/2 : ℕ) : ℤ), ?_⟩
+    exact_mod_cast (show a = 2*(a/2)+1 by omega)
+  have hbo' : ∃ u : ℤ, (b : ℤ) = 2*u+1 := by
+    refine ⟨((b/2 : ℕ) : ℤ), ?_⟩
+    exact_mod_cast (show b = 2*(b/2)+1 by omega)
+  have hprod : (n : ℤ) = (a : ℤ)*(b : ℤ) := by exact_mod_cast hb
+  rw [hprod] at hlow hhigh
+  change (a : ℤ) < m ∧ m^2 - (n : ℤ) ≤ (m-(a : ℤ))^2
+  rw [hprod]
+  exact odd_factor_cutoff m a b hm (by exact_mod_cast Nat.succ_le_of_lt ha)
+    (by exact_mod_cast hab) hao' hbo' hlow hhigh
+
+theorem prime_of_slab_sieve (n : ℕ) (m h : ℤ)
+    (hn : 2 ≤ n) (hodd : n % 2 = 1)
+    (hm : 1 ≤ m) (hlow : (m-1)^2 < (n : ℤ)) (hhigh : (n : ℤ) < m^2)
+    (_hh : 0 ≤ h) (hslab : (n : ℤ) ≤ m^2-h^2)
+    (htrial : ∀ d : ℕ, Nat.Prime d → (d : ℤ) ≤ m-h → ¬ d ∣ n) :
+    Nat.Prime n := by
+  by_contra hcomp
+  obtain ⟨ha, hbound⟩ := composite_minFac_cutoff n m hn hodd hcomp hm hlow hhigh
+  have hc : (n.minFac : ℤ) ≤ m-h := by
+    by_contra! hc
+    have hpos : 0 < h-(m-(n.minFac : ℤ)) := by omega
+    have hsum : 0 < h+(m-(n.minFac : ℤ)) := by omega
+    have hprod := mul_pos hpos hsum
+    nlinarith
+  exact htrial _ (Nat.minFac_prime (by omega)) hc (Nat.minFac_dvd n)
+
 end Andrica
