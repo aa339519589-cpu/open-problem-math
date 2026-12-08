@@ -207,7 +207,8 @@ theorem next_nth_prime_le (n r : ℕ)
     omega
   have hle : (n+1).nth Nat.Prime ≤ m.nth Nat.Prime :=
     hmono.monotone hnm
-  rwa [hm] at hle
+  rw [hm] at hle
+  exact hle
 
 def PrimeIndexedAndrica : Prop :=
   ∀ n : ℕ,
