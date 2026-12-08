@@ -16,7 +16,7 @@ theorem roughAt_iff_prime (k n : ℕ)
     have hn : 2 ≤ n := by omega
     have hfacprime : Nat.Prime n.minFac := Nat.minFac_prime (by omega)
     have hfacdiv : n.minFac ∣ n := Nat.minFac_dvd n
-    have hsq : n.minFac ^ 2 ≤ n := Nat.minFac_sq_le_self hn hcomp
+    have hsq : n.minFac ^ 2 ≤ n := Nat.minFac_sq_le_self (by omega) hcomp
     have hfacbound : n.minFac ≤ k := by
       by_contra hbig
       have hge : k + 1 ≤ n.minFac := by omega
