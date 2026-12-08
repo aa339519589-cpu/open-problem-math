@@ -45,3 +45,13 @@ Prior Sage experiment failed because local SageMath and Docker were absent; no a
 - `Andrica.bad_prime_pair_crosses_square` takes p≥2, q prime, p<q, and `¬(Real.sqrt q - Real.sqrt p <1)`, and constructs m≥2 with p<m²<q. Independent Lean kernel PASS; axiom audit [propext, Classical.choice, Quot.sound]. No sorry, native_decide, or extra axiom.
 - First failed attempt at run 48150663383 was a rewrite mismatch, repaired successfully in subsequent run.
 - Total distinct named theorems kernel-verified: 8. Only local/sound reductions, NOT the original conjecture.
+
+## 2026-12-08 20:18 UTC: fifth additional Lean pass (total 13)
+- GitHub run: https://github.com/aa339519589-cpu/test-tool-audit/actions/runs/48151924935; code commit 7a6df6da03878c04329c09a8435e8fffc48268fe; result success.
+- `Andrica.andrica_iff_square_indexed`: exact original universal nth-prime Andrica formula iff testing only adjacent prime pairs crossing some square m² (m≥2).
+- `Andrica.critical_window`: exact gap threshold for p in ((k-1)(k-2),k(k-1)].
+- `Andrica.critical_prime_window`: under the consecutive-prime premise, exact gap threshold iff a prime exists among p+2j for 1≤j<k.
+- `Andrica.odd_factor_cutoff`: odd a≤b, (m−1)²<ab<m² imply a<m and m²−ab≤(m−a)².
+- `Andrica.odd_factor_slab`: if additionally ab≤m²−h² for h≥0, then a≤m−h.
+- All five kernel verified with exact axiom report [propext, Classical.choice, Quot.sound]; no sorry/sorryAx/native_decide.
+- Verified code files: ExactSquareIndexedEquivalence.lean, CriticalWindowFactorSlab.lean. Distinct named theorem count=13; full conjecture remains open.
