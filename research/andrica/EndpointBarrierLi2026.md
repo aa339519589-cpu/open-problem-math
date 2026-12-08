@@ -53,3 +53,40 @@ For a constant-width target h=C√x with C>1, set δ(x)=log C/log x. For suffici
 In particular for any 1<C<2 (the scale relevant to Andrica), this bound is <2^{14/3}<26. Thus any putative third Dirichlet-polynomial factor with exponent α₃<γ*(θ) remains bounded by **26**, while Li's standing hypotheses insist its length tends to infinity at least like x^ε.
 
 This is an exact algebraic obstruction to *directly substituting a variable θ(x) into the existing theorem*. It proves nothing negative about a different, genuinely new endpoint analytic argument. A Lean formalization of the rational inequality is a possible bounded task, but the global prime-conjecture remains untouched.
+
+
+## Sharper asymptotic endpoint calculation: γ*(1/2+δ)/δ → 4
+
+The formula of Li's Theorem 1 actually determines the exact first-order asymptotic, not just the preceding safe upper bound.
+
+Set θ=1/2+δ and let δ↓0. For k≥2:
+- u_k/δ=2+(1/2−δ)/(δ(2k−1)).
+- p_k/δ = [5(−1/2+(8k−1)δ)]/[δ(4k−5)].
+- q_k/δ=4+2/(2k−1).
+
+If kδ→c>0, then
+  u_k/δ→2+1/(4c),
+  p_k/δ→10−5/(8c),
+  q_k/δ→4.
+Choose k=floor(1/(9δ)); then c=1/9,
+  u_k/δ→17/4=4.25,
+  p_k/δ→35/8=4.375,
+  q_k/δ→4.
+Therefore liminf Γ₀/δ≥4.
+
+For an upper bound, if p_k<0, then min(u_k,p_k,q_k)<0 and does not contribute to the maximum (our explicit choice has positive min). If p_k≥0 then (8k−1)δ≥1/2, hence k≥1/(16δ)+1/8 and q_k/δ=4+2/(2k−1)=4+O(δ). Thus limsup Γ₀/δ≤4 and hence Γ₀/δ→4.
+
+By definition,
+  k₀=max(2,floor((θ−Γ₀)/(4δ))+1)
+     =1/(8δ)+O(1).
+Therefore u_(k₀)/δ=2+(1/2−δ)/(δ(2k₀−1))→4 as well. The relevant branch γ*(θ)=max(Γ₀,u_(k₀)) yields
+
+     **lim_(δ↓0) γ*(1/2+δ)/δ = 4.**
+
+Thus for θ(x)=1/2+(log C)/(log x), every fixed C>1 satisfies
+
+     **lim_(x→∞) x^{γ*(θ(x))} = C⁴.**
+
+For Andrica-scale 1<C<2, the limiting admissible third length is less than **16**. This improves the coarse uniform <26 estimate above; both are analytic obstructions to direct use of the published fixed-exponent theorem. It does not furnish the missing endpoint estimate.
+
+Proof uses only the explicit rational functions and the floor definition from arXiv:2610.18923v2; no new prime-distribution assertion or unproved axiom.
