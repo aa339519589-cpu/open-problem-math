@@ -1,0 +1,21 @@
+{
+  "research_goal": "Andrica conjecture: kernel verify exact radical-free equivalence for adjacent odd-prime gaps, and exact experimental sieve up to 10^7 (not a global solution).",
+  "tasks": [
+    {
+      "id": "andrica-lean-arith",
+      "tool": "lean",
+      "lean_version": "v4.33.1",
+      "theorems": [
+        "Andrica.sqrt_gap_iff_square",
+        "Andrica.even_gap_square_iff",
+        "Andrica.andrica_even_gap_iff"
+      ],
+      "code": "import Mathlib\n\nnamespace Andrica\n\ntheorem sqrt_gap_iff_square (p g : ℝ) (hp : 0 ≤ p) (hg : 1 ≤ g) :\n    Real.sqrt (p + g) - Real.sqrt p < 1 ↔ (g - 1)^2 < 4 * p := by\n  have hpg : 0 ≤ p + g := by linarith\n  have hps : (Real.sqrt p)^2 = p := Real.sq_sqrt hp\n  have hpgs : (Real.sqrt (p + g))^2 = p + g := Real.sq_sqrt hpg\n  have hs0 : 0 ≤ Real.sqrt p := Real.sqrt_nonneg p\n  have hq0 : 0 ≤ Real.sqrt (p + g) := Real.sqrt_nonneg (p + g)\n  constructor\n  · intro h\n    have hsq : (Real.sqrt (p + g))^2 < (Real.sqrt p + 1)^2 := by nlinarith\n    have ht : g - 1 < 2 * Real.sqrt p := by nlinarith\n    have hnon : 0 ≤ g - 1 := by linarith\n    have hsq2 : (g - 1)^2 < (2 * Real.sqrt p)^2 := by nlinarith\n    nlinarith\n  · intro h\n    have hnon : 0 ≤ g - 1 := by linarith\n    have ht : g - 1 < 2 * Real.sqrt p := by nlinarith\n    have hq : p + g < (Real.sqrt p + 1)^2 := by nlinarith\n    have hqs : Real.sqrt (p + g) < Real.sqrt p + 1 := by nlinarith\n    linarith\n\ntheorem even_gap_square_iff (p k : ℕ) (hk : 1 ≤ k) :\n    (2 * (k : ℝ) - 1)^2 < 4 * (p : ℝ) ↔ k * (k - 1) < p := by\n  have hk_cast : ((k - 1 : ℕ) : ℝ) = (k : ℝ) - 1 := by\n    rw [Nat.cast_sub hk]\n    norm_num\n  have hmul : (((k * (k - 1) : ℕ) : ℝ)) =\n      (k : ℝ) * ((k - 1 : ℕ) : ℝ) := by norm_cast\n  have hid : (((k * (k - 1) : ℕ) : ℝ)) = (k : ℝ)^2 - (k : ℝ) := by\n    rw [hmul, hk_cast]\n    ring\n  constructor\n  · intro h\n    have hr : (((k * (k - 1) : ℕ) : ℝ)) < (p : ℝ) := by nlinarith [hid]\n    exact_mod_cast hr\n  · intro h\n    have hr : (((k * (k - 1) : ℕ) : ℝ)) + 1 ≤ (p : ℝ) := by exact_mod_cast h\n    nlinarith [hid]\n\ntheorem andrica_even_gap_iff (p k : ℕ) (hk : 1 ≤ k) :\n    Real.sqrt ((p + 2 * k : ℕ) : ℝ) - Real.sqrt (p : ℝ) < 1\n       ↔ k * (k - 1) < p := by\n  have hg : (1 : ℝ) ≤ 2 * (k : ℝ) := by\n    have hkr : (1 : ℝ) ≤ (k : ℝ) := by exact_mod_cast hk\n    linarith\n  have hc : ((p + 2 * k : ℕ) : ℝ) = (p : ℝ) + 2 * (k : ℝ) := by\n    push_cast\n    ring\n  rw [hc]\n  exact (sqrt_gap_iff_square (p : ℝ) (2 * (k : ℝ))\n    (by positivity) hg).trans (even_gap_square_iff p k hk)\n\nend Andrica\n"
+    },
+    {
+      "id": "andrica-sage-10m",
+      "tool": "sage",
+      "code": "import json, math\nfrom sage.all import prime_range\nLIMIT = 10000000\nprimes = list(prime_range(LIMIT + 1000))\nchecked = 0\nviolations = []\nrecords = []\nlast_record = 0\nmax_g = (0, 0, 0)\nfor p, q in zip(primes, primes[1:]):\n    if p > LIMIT: break\n    g = int(q-p)\n    checked += 1\n    if p > 2:\n        assert g%2==0\n        k=g//2\n        exact=(g-1)**2 < 4*int(p)\n        integer=(int(p) > k*(k-1))\n        assert exact == integer\n        if not integer: violations.append((int(p),int(q),g))\n    if g > last_record:\n        last_record = g\n        records.append((int(p),int(q),g))\n    if g > max_g[2]: max_g=(int(p),int(q),g)\nout={\"limit_start_prime\":LIMIT,\"prime_pairs_checked\":checked,\n\"violations\":violations, \"max_gap\":max_g,\"record_count\":len(records),\n\"last_records\":records[-12:],\"certificate_type\":\"finite_exact_integer_sieve_not_global_proof\"}\nprint(\"ANDRICA_FINITE_EXPERIMENT\",json.dumps(out,sort_keys=True))\n"
+    }
+  ]
+}
