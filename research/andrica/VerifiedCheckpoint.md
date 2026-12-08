@@ -69,3 +69,31 @@ Prior Sage experiment failed because local SageMath and Docker were absent; no a
 - New pending formal proof `BertrandEndpointDraft.lean`: Bertrand's postulate implies q<2p for any consecutive primes p<q, so p>2k when q=p+2k. Consequently all ℓ≤k are smaller than both endpoints and cannot divide either. This justifies the Z3 choices rℓ ≠0,k modℓ. Lean compilation still pending.
 - New route writeup `FourthMomentRoute.md`: rigorously sufficient explicit criterion S₄(x)=∑_{p∈[x,2x]}g(p)⁴<16x² for all large dyadic x, plus finite check. Ray (SSRN 7591818, Oct 2026) claims improvement in the exceptional exponent from 0.07 to 0.0575, but no local kernel proof of analytic claim. Current 0.52 gap and large-gap tail input still yield only S₄(x)≪x^(2.1175+ε) assuming Ray's bound, short of x².
 - Project status: original Andrica statement OPEN; no full Lean proof or counterexample. No paid model or extra cloud compute launched; Mac self-hosted GitHub runner only. Keep existing workflow/manifest; avoid concurrent unwarranted overwrites and accumulating expensive, unbounded Z3 tasks.
+
+## 2026-12-09 updated conceptual checkpoint — exact wheel reformulations and infinite no-go
+
+### Exact original target, still OPEN
+`∀ n : ℕ, sqrt((n+1).nth Nat.Prime) - sqrt(n.nth Nat.Prime) < 1` (Mathlib zero-indexed).
+No global Lean proof or disproof exists in this package. Number of **independently Mac Lean kernel-verified named theorems from this project is 17**; additional derivations below are currently paper-only.
+
+### Major exact arithmetic equivalence (paper proof; formal packaging pending)
+Let `P_k=∏_{ℓ prime≤k}ℓ`. Then, after directly checking p=2 and p=3, Andrica is equivalent to the **single-ended triangular shell condition**
+  `∀ k≥3, ∀ a∈((k-1)(k-2), k(k-1)], gcd(a,P_k)=1 ⇒ ∃j∈[1,k-1], gcd(a+2j,P_k)=1`.
+Why exact: In this shell every a≥k, a<k², all candidates a+2j>(k) and <(k+1)². For such numbers, being P_k-coprime is equivalent to primality. The critical-shell index k is precisely the gap-half-length at which failure starts, as verified earlier in `critical_window` and `critical_prime_window`. Small p=3 is *not* a P3-unit; check its (3,5) pair separately. Source `CriticalShellWheelEquivalence.md`, commit b5e51c15a426fb1ef5d485ef09564f88a6b47a18. THIS FORMAL EQUIVALENCE STILL REQUIRES INDEPENDENT LEAN KERNEL VERIFICATION.
+
+A related two-ended exact wheel-gap version with `2k<a≤k(k-1)` and a precise gap of 2k was archived in `EarlyJacobsthalEquivalence.md`, commit 7c02ee00142fb2128cc5f66b9f68dbdf9154c20c. It is less economical for search, using O(k²) instead of O(k) starts per k.
+
+### Concrete dead ends proved or analyzed
+- `InfiniteCRTNoGo.md`: from Ford–Green–Konyagin–Maynard–Tao (JAMS 2018) covering bound `Y(y)≫y log y log_3y/log_2y` and CRT, deduced full protected-endpoint modular covers exist for infinitely many, unbounded k, with start A arbitrarily large. This is rigorous but **not Lean kernel-verified** because deep published theorem not formalized here. It demonstrates that no magnitude-free residue impossibility proof can succeed.
+- `SieveCapacityAudit.md`: simple exact per-prime maximum-cover count rules out all abstract covers for 2≤k≤16 (k13–16 by mandatory class overlap). For large k the sum grows as k loglog k, so this union-bound route collapses. Paper proof not Lean verified.
+- `EndpointBarrierLi2026.md`: from Runbo Li arXiv:2610.18923v2 formulas, proved `lim_(δ→0+)γ*(1/2+δ)/δ=4` on paper; for target h=C√x, the nominal third Dirichlet-polynomial factor length tends `C^4<16`, contradicting the theorem's required x^ε factor. Directly plugging θ(x) into fixed-θ theorem cannot settle Andrica.
+- `EndpointMeanSquareNoGo.md`: a prime-supported Dirichlet-polynomial square and standard Montgomery–Vaughan mean value demonstrate the naive *universal* extension of the original logarithmically saving trilinear bound to bounded third factor is false (K>1). Paper proof, not Lean.
+- `FourthMomentRoute.md`: exact sufficient condition `sum_(p∈[x,2x])gap(p)^4<16x²`; extant analytic tail bounds miss the exponent.
+
+### Computing / scheduling status (no unbounded extra work created)
+Mac self-hosted workflow run `48152957774` at https://github.com/aa339519589-cpu/test-tool-audit/actions/runs/48152957774 began 2026-12-08 20:22 UTC. The 8 Z3 cover tests at k∈{12,20,30,40,60,80,120,160} remained `in_progress` at last poll and job logs were unavailable until completion. The runner uses no per-task Z3 timeout, so this is a concrete execution bottleneck; no additional heavy Z3 jobs submitted. Downstream run `48153191409` https://github.com/aa339519589-cpu/test-tool-audit/actions/runs/48153191409 remains `pending` under workflow concurrency. It contains a 2026 CRT k=87 Lean certificate (`AbstractCoverObstruction.lean`); NOT YET VERIFIED. `BertrandEndpointDraft.lean` proof for q<2p is archived but not yet compiled. Workflows run only on the user's existing MacBook Pro; no cloud hosted model, runner or paid model was launched.
+
+### Priority
+1. When existing Mac Z3 workflow completes, inspect real results, check SAT witnesses directly, and route certified conclusions into `VerifiedCheckpoint.md`. Do not interpret Z3 UNSAT as a Lean theorem.
+2. Kernel-verify the exact single-ended triangular-shell equivalence (it must match the untouched nth-prime statement) with named transitive axiom audit.
+3. Attack a genuinely magnitude-sensitive lower bound on the local wheel count `S(k,a)=#{1≤j<k : gcd(a+2j,P_k)=1}`, for all `(k-1)(k-2)<a≤k(k-1)` that are P_k-units. Its positivity is **exactly the global missing prime-existence step**, not a solved reduction.
