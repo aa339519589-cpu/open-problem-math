@@ -107,7 +107,7 @@ theorem exists_triangular_shell (p : ℕ) (hp : 7 ≤ p) :
       have ht2 : m+1-2 = m-1 := by omega
       simpa only [ht1, ht2] using hfirst
     · have ht1 : m+1-1 = m := by omega
-      simpa only [ht1] using hsplit
+      simpa only [ht1, Nat.mul_comm] using hsplit
   · have hsplit' : m*(m+1) < p := by omega
     have hsqle : (m+1)^2 ≤ (m+1)*(m+2) := by
       calc
@@ -273,15 +273,15 @@ theorem andrica_iff_critical_wheel :
     · have h2 : Real.sqrt (3:ℝ)-Real.sqrt (2:ℝ)<1 := by
         have z := (sqrt_gap_iff_square (2:ℝ) 1
           (by norm_num) (by norm_num)).mpr (by norm_num)
-        simpa using z
+        convert z using 1 <;> norm_num
       have h3 : Real.sqrt (5:ℝ)-Real.sqrt (3:ℝ)<1 := by
         have z := (sqrt_gap_iff_square (3:ℝ) 2
           (by norm_num) (by norm_num)).mpr (by norm_num)
-        simpa using z
+        convert z using 1 <;> norm_num
       have h5 : Real.sqrt (7:ℝ)-Real.sqrt (5:ℝ)<1 := by
         have z := (sqrt_gap_iff_square (5:ℝ) 2
           (by norm_num) (by norm_num)).mpr (by norm_num)
-        simpa using z
+        convert z using 1 <;> norm_num
       interval_cases n
       · simpa using h2
       · simpa using h3
@@ -361,15 +361,15 @@ theorem andrica_iff_pronic_indexed :
     · have h2 : Real.sqrt (3:ℝ)-Real.sqrt (2:ℝ)<1 := by
         have z := (sqrt_gap_iff_square (2:ℝ) 1
           (by norm_num) (by norm_num)).mpr (by norm_num)
-        simpa using z
+        convert z using 1 <;> norm_num
       have h3 : Real.sqrt (5:ℝ)-Real.sqrt (3:ℝ)<1 := by
         have z := (sqrt_gap_iff_square (3:ℝ) 2
           (by norm_num) (by norm_num)).mpr (by norm_num)
-        simpa using z
+        convert z using 1 <;> norm_num
       have h5 : Real.sqrt (7:ℝ)-Real.sqrt (5:ℝ)<1 := by
         have z := (sqrt_gap_iff_square (5:ℝ) 2
           (by norm_num) (by norm_num)).mpr (by norm_num)
-        simpa using z
+        convert z using 1 <;> norm_num
       interval_cases n
       · simpa using h2
       · simpa using h3
