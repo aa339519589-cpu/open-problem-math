@@ -273,15 +273,18 @@ theorem andrica_iff_critical_wheel :
     · have h2 : Real.sqrt (3:ℝ)-Real.sqrt (2:ℝ)<1 := by
         have z := (sqrt_gap_iff_square (2:ℝ) 1
           (by norm_num) (by norm_num)).mpr (by norm_num)
-        convert z using 1 <;> norm_num
+        convert z using 1
+        norm_num
       have h3 : Real.sqrt (5:ℝ)-Real.sqrt (3:ℝ)<1 := by
         have z := (sqrt_gap_iff_square (3:ℝ) 2
           (by norm_num) (by norm_num)).mpr (by norm_num)
-        convert z using 1 <;> norm_num
+        convert z using 1
+        norm_num
       have h5 : Real.sqrt (7:ℝ)-Real.sqrt (5:ℝ)<1 := by
         have z := (sqrt_gap_iff_square (5:ℝ) 2
           (by norm_num) (by norm_num)).mpr (by norm_num)
-        convert z using 1 <;> norm_num
+        convert z using 1
+        norm_num
       interval_cases n
       · simpa using h2
       · simpa using h3
@@ -361,15 +364,18 @@ theorem andrica_iff_pronic_indexed :
     · have h2 : Real.sqrt (3:ℝ)-Real.sqrt (2:ℝ)<1 := by
         have z := (sqrt_gap_iff_square (2:ℝ) 1
           (by norm_num) (by norm_num)).mpr (by norm_num)
-        convert z using 1 <;> norm_num
+        convert z using 1
+        norm_num
       have h3 : Real.sqrt (5:ℝ)-Real.sqrt (3:ℝ)<1 := by
         have z := (sqrt_gap_iff_square (3:ℝ) 2
           (by norm_num) (by norm_num)).mpr (by norm_num)
-        convert z using 1 <;> norm_num
+        convert z using 1
+        norm_num
       have h5 : Real.sqrt (7:ℝ)-Real.sqrt (5:ℝ)<1 := by
         have z := (sqrt_gap_iff_square (5:ℝ) 2
           (by norm_num) (by norm_num)).mpr (by norm_num)
-        convert z using 1 <;> norm_num
+        convert z using 1
+        norm_num
       interval_cases n
       · simpa using h2
       · simpa using h3
