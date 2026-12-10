@@ -1,0 +1,29 @@
+# Integral phase corrections at true division points
+
+**Status:** Independently reviewed auxiliary result. It classifies possible return parameters but does not force any prescribed nontrivial return, or solve Schanuel's conjecture. Not Lean-verified.
+
+Let \(k=\overline{\mathbb Q}\), \(\tau=2\pi i\), \(y=\exp z\), and use the constant characters and complement from the [division-point width lemma](division-point-laurent-width.md). Let \(U\) be the integer matrix of the complement basis, \(h\) its rank, and \(\gamma=y^U\). Work in the reduced output coordinates, with \(X=\operatorname{loc}_k(z,\gamma)\), \(E=k(z,\gamma)\), \(K=k(\gamma)\), and \(d=\operatorname{trdeg}_K E\). In the statements involving a recovery assume \(\tau\in E\) and fix a rational recovery \(R\) regular at the actual point. All phase counts allow arbitrary integer representatives, not just representatives in a fixed box.
+
+## True phase corrections and their rational parameter locus
+
+For a good prime \(\ell\) in the width lemma, the pullback of \(X\) by \((x,B)\mapsto(\ell x,B^\ell)\) is integral: the ring is finite locally free over the original coordinate ring, and its generic algebra is the degree-\(\ell^h\) field \(E(b_\ell)\), where \(b_\ell=\exp(Uz/\ell)\). Hence this pullback is the locus of the actual division point. The correction by \(a\in\mathbb Z^r\) in the original inputs produces \(((z+\tau a)/\ell,b_\ell \exp(2\pi i Ua/\ell))\). It returns to that division locus exactly when \((z+\tau a,\gamma)\in X\).
+
+Substitute \(x=z+\tau A,Y=\gamma\) into finitely many generators of the original ideal. Expand their finitely many coefficients in a common rational linear basis, and let \(W/\mathbb Q\) be the affine set defined by the resulting rational coefficient polynomials in \(A\). For rational \(a\), membership in \(W\) is equivalent to this return condition. Over \(\mathbb C\), \(W_{\mathbb C}\) embeds by \(a\mapsto z+\tau a\) into the fiber over the actual \(\gamma\). This fiber is obtained from the generic fiber by the embedding \(k(\gamma)\subset\mathbb C\), so it has dimension \(d\). By Noether normalization and clearing finitely many denominators (including the integrality identities), \(|W(\mathbb F_\ell)|=O(\ell^d)\) outside finitely many primes. This bounds the phases \(Ua\bmod\ell\) realized by **all** returning integer representatives, not just bounded ones.
+
+## Full cosets and the fixed recovery
+
+Let \(T_{\mathbb C}\) be the complex vector space of constant additive directions \(v\) whose translations preserve \(X_{\mathbb C}\) with its output coordinates fixed, and let \(T_{\mathbb Z}=T_{\mathbb C}\cap\mathbb Z^r\). The full return set \(W(\mathbb Z)\) is a finite union of full \(T_{\mathbb Z}\)-cosets.
+
+Indeed, for each \(a\in W_{\mathbb C}\) the rational map \(\Phi_a(x,Y)=(x+aR(x,Y),Y)\) maps \(X_{\mathbb C}\) into itself. The coefficient identities defining \(W\) give this in the complex function field by base change; it does not rely on treating a fixed complex point as generic over \(\mathbb C\). Writing \(L=\mathbb C(X_{\mathbb C})\), \(K_{\mathbb C}=\mathbb C(Y)\) for the field of the output image, one has \(L=K_{\mathbb C}(x+aR)(R)\). A rank drop is equivalent to the existence of a relative derivation \(D_a\) with \(D_a x=a\) and \(D_aR=-1\): normalize a nonzero derivation annihilating \(x+aR\). The first condition means that the constant directional derivative preserves the ideal, hence \(a\in T_{\mathbb C}\), by the finite Taylor formula. Thus the rank-drop parameters are contained in one closed affine linear subset of \(T_{\mathbb C}\).
+
+On each irreducible component of \(W_{\mathbb C}\) not contained in the rank-drop set, the generic \(\Phi_a\) is dominant. For a tangent vector \(v\) at such a smooth parameter, differentiate the identity \(G(\Phi_a)=0\). Since \(R\ne0\) and the dominant pullback is injective, \(\partial_v G\) lies in the ideal for every generator \(G\). Thus \(v\in T_{\mathbb C}\). The component therefore has constant projection modulo \(T_{\mathbb C}\) in characteristic zero. Components contained in the exceptional set already lie in \(T_{\mathbb C}\). It follows that the integers in each component lie in one \(T_{\mathbb Z}\)-coset, while an actual integer return remains a return after adding any element of \(T_{\mathbb Z}\).
+
+For the same recovery \(R\), the returning subgroup is
+\[
+ \Lambda=\{a\in T_{\mathbb Z}:D_aR=0\}.
+\]
+Equivalently, the shear \((x,Y,t)\mapsto(x+ta,Y,t)\) preserves the closure of the graph of \(R\). The equivalence uses that the graph point remains \(k\)-generic once \(t=\tau\) is retained, and that translation along a direction with \(D_aR=0\) leaves \(R\) invariant. In particular \(\Lambda\) is saturated and its rank is at most \(d-\operatorname{trdeg}_K K(\tau)\), by the fiber dimension with both \(\gamma\) and \(\tau\) fixed. If \(\tau\) is algebraic over \(K\), the relative derivations kill it and \(\Lambda=T_{\mathbb Z}\).
+
+At good primes the full phase count is exactly \(c\ell^{\operatorname{rank}UT_{\mathbb Z}}\), where \(c\) counts the projected coset representatives modulo the **saturation** of \(UT_{\mathbb Z}\). Opposite torsion cosets merge after reduction at sufficiently large good primes; distinct classes modulo saturation stay distinct by fixed separating integer linear forms. The same-recovery count is \(\ell^{\operatorname{rank}U\Lambda}\). These exact formulas are for the reduced output coordinates. If the complete output vector is retained, the constant characters impose the additional conditions \(c'\cdot a=0\bmod\ell\) for \(c'\) in the constant character lattice.
+
+The missing arithmetic is a reason that ordinary exponential behavior forces enough of these actual same-locus corrections. The coset structure by itself supplies no such lower bound.
