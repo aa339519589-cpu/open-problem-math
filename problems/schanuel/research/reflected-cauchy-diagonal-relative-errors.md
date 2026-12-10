@@ -52,3 +52,30 @@ Moreover, \(Q/Q(25)\) minimizes \(\int b(y)^2/[V_i(y)(25-y)]\,d\nu_i(y)\) among 
 It has degree at most \(3n\) and value one at 25. Both numerator arguments lie in \([-1,1]\) on the support, and \(V_i(25)/V_i(y)\le(25/y)^{2n}\) cancels the squared prefactor. Finally \(25-y\ge16\). This proves the estimate, with exponential rate \(e^{-Cn}\) where \(C=2\log((29+6\sqrt6)/25)+4\log(5+2\sqrt6)\).
 
 The primitive integer defect is \(u_0 E_i(25)/Q(25)\), with \(u_0\) the true primitive evaluated coordinate from the duality note; no bound of appropriate scale on \(u_0\) is supplied here. Relative error decay alone is not the desired arithmetic conclusion.
+
+
+## Four consecutive indices: all three errors are controlled by the N error
+
+The following extension was independently audited on the continuous side. It applies to the four indices
+\[
+ (a,b,c)=(n-1,n-1,n-1),\ (n,n-1,n-1),\ (n,n,n-1),\ (n,n,n).
+\]
+It is still a relative estimate; the arithmetic size of the four primitive evaluations is not controlled. The result uses \(a\ge c,\ b\ge a-1,\ b\ge c-1,\ a-c\le1\). Put \(d=a+b+c,\ r=a+c\).
+
+With the N measure as base, let \(\rho(s)=s^{-1/2}/\pi\), \(H(s)=2-\int d\eta(y)/(s-y)\), where \(\eta\) is the positive pushforward of \(2t^2d\mu(t)\) by \(y=-t^2\). The two differences \(E_M-E_N/\sqrt z\) and \(E_S-(W/\sqrt z)E_N\) yield vanishing moments of orders \(<a\) and \(<c\) for \(\rho(s)E_N(-s)\) and \(H(s)\rho(s)E_N(-s)\), respectively. Their required absolute moments exist because \(b\ge a-1,c-1\); the differences decay as \(o(z^{-a})\), \(o(z^{-c})\). The functions \(P+TH\) for \(\deg P<a,\deg T<c\) have at most \(a+c-1\) zeros with multiplicities on \((-1,\infty)\): divide by a product of \(a+c\) zeros and use the negative-cut weight with \(c\) zero moments, as above. The requirement \(a\ge c\) suffices for the decay; if \(c=0\) this is the usual polynomial bound. Thus \(E_N\) has at least \(r\) genuine distinct negative zeros. Their monic polynomial \(V_N\) gives the positive square formula, and \(Q\) has degree \(d\) and all roots in \((1,9)\).
+
+Write \(v(s)=(-1)^r V_N(-s)\), \(J(s)=\int Q^2/[(s+t)V_N(t)]d\nu_N(t)\), and \(d\sigma(s)=\rho(s)J(s)/|Q(-s)|\,ds\) on \(s>0\). Then \(v\) is orthogonal to degrees \(<a\) against \(\sigma\) and to degrees \(<c\) against \(H\sigma\). Set \(D_0(w)=\int v(s)/(w-s)d\sigma(s)\), \(D_1(w)=\int H(s)v(s)/(w-s)d\sigma(s)\). Dividing \(y^k-s^k\) by \(y-s\) in the two moment equations gives \(\int y^kD_0(y)d\eta(y)=0\) for \(k<c\). The Cauchy transform \(D_0\) is nonzero (its cut density is the nonzero finite signed measure \(v\,d\sigma\)); it has \(c\) distinct negative sign-change zeros in \([-9,-1]\). Write \(W_3\) for their monic polynomial, or \(1\) if \(c=0\). Dividing \(D_0\) by \(W_3\) cancels the apparent poles exactly and gives Cauchy weight \(v\,d\sigma/W_3\). Its first \(r\) moments vanish by decay on the negative ray. These moments are absolutely integrable because \(b\ge a-1\).
+
+Now
+\[
+ D_1(w)=H(w)D_0(w)+D_{03}(w),\qquad D_{03}(w)=\int\frac{D_0(y)}{w-y}d\eta(y).
+\]
+The sign is plus: in the difference quotient the kernel contributes \(-1/((s-y)(w-y))\), and the \(s\)-integral is \(-D_0(y)\). For \(y<0\) the exact square identity is \(D_0(y)=-W_3(y)I(y)/v(y)\), where \(I(y)=\int v^2/[W_3(s)(s-y)]d\sigma\). Thus \(W_3\) is orthogonal to degrees \(<c\) for the positive measure \(I(y)d\eta(y)/|v(y)|\).
+
+At \(-25\), \(v/v(-25)\) minimizes the quadratic form with weight \(d\sigma/[W_3(s)(s+25)]\) among degree \(\le r\) polynomials equal to one there. The denominator \(s+25\) is necessary to justify the finite integrals at \(b=a-1\). Test with \(((s+1)/(-24))^r T_r((s-1)/(s+1))/T_r(13/12)\). Comparing to the N positive identity uses \(Q(25)/|Q(-s)|\le(24/(s+1))^d\), \(|W_3(-25)|/W_3(s)\le(24/(s+1))^c\), and the analogous factor \(24/(s+1)\) for \(J\). After cancellation the remaining exponent is \(b-a+1\in\{0,1\}\), and the residual integral against \(\rho(s)/(s+25)\) converges. This gives
+\[
+ |E_M(25)-E_N(25)/5|\ll (2/3)^{2r} E_N(25).
+\]
+For \(D_{03}\), use the analogous normalized extremum for \(W_3\) in its positive measure, with the denominator \(25+y\) at \(y\in[-9,-1]\). For \(t=-y\), the weight comparison factors are \(|v(-25)|/|v(-t)|\le(25/t)^r\) and \(I(-t)/I(-25)\le25/t\). Use the reciprocal Chebyshev test \((t/25)^c T_c((1/t-5/9)/(4/9))/T_c(-29/25)\) normalized at \(t=25\). The uncanceled factor is \((25/t)^{a-c+1}\le625\); hence \(|D_{03}(-25)|\ll T_c(29/25)^{-2}|D_0(-25)|\). Since \(H(-25)\) is finite, the same exponential comparison applies to \(|E_S(25)-(W(25)/5)E_N(25)|\).
+
+Finally the first-level N extremum uses \(\lceil r/2\rceil=n+O(1)\) reciprocal powers and \(d-\lceil r/2\rceil=2n+O(1)\) direct Chebyshev powers, giving the previous exponent \(C\) for the N relative error and, by the two comparisons, for all three coordinates on each of these four indices. This closes only a continuous error bound. It does not supply the common primitive factors needed for an integer approximation certificate.
