@@ -1,0 +1,32 @@
+# Recovering ordinary side fields from nonplanar join directions
+
+Independently audited conditional geometric reduction for the [nonrecovering shared-output branch](ordinary-conjugate-shared-output-layer.md). No Lean compilation or proof of Schanuel's conjecture. The translated factors are algebraic-group coordinates, not separately certified ordinary exponential pairs.
+
+## The join lemma
+
+Over an algebraically closed field of characteristic zero let \(D_1,D_2\) be nonconstant irreducible projective curves whose union is not contained in a plane. They may be the same nonplanar curve. Let \(\Sigma\) be the closure of the line family joining distinct points \(a\in D_1,b\in D_2\). It has dimension two: a general line meets each curve in finitely many points, since neither side line can contain the generic point of the other unless the union is planar.
+
+For a generic join line \(\ell\), the endpoint tangent directions modulo \(\ell\) are independent. Otherwise, fix a general \(a\). Projection of \(D_2\) from the tangent line \(T_aD_1\) then has derivative zero; in characteristic zero its image is constant, so \(D_2\) is in a plane containing that tangent. If \(D_2\) is not a line, that plane must be its span for every such \(a\), making the union planar. If \(D_2\) is a line, projection of \(D_1\) from that line similarly has derivative zero, with the same conclusion. The argument applies also to the same nonplanar curve by choosing independent generic points on it.
+
+A general join line has no third distinct point on either side. Otherwise a component of collinear triples dominates the product of endpoint curves, generically finitely, since a generic line is not contained in the third curve. At a smooth generic triple write the third point as \([\alpha a+\beta b]\), \(\alpha\beta\ne0\). Varying each endpoint separately, possible after a finite separable extension, gives two tangent vectors of the third point. Modulo the join line these are nonzero multiples of the two independent endpoint tangent directions, impossible for a curve. A constant third point would require all generic joins to pass through it, which already forces a line. Thus the endpoints are generically unique, or a unique unordered pair in the equal-curve case.
+
+The incidence of a line and a point on it maps to the ambient projective space. On the generic ordered endpoint cover, the map evaluates \([sa+tb]\). Its derivative mod the line has the two independent terms \(s\,T_aD_1,t\,T_bD_2\), while moving along the line adds one dimension. Thus the generic rank is three and drops precisely at the two endpoints on a generic line. Take only the components of this rank-drop locus dominating \(\Sigma\), so singular or tangent special lines do not matter. Their image has closure \(D_1\cup D_2\), or the same curve if equal. In particular if the line family descends to an algebraically closed subfield, these direction curves descend to it; this is a critical-incidence description over the base field, not an inference from a complex conjugation symmetry alone.
+
+## The actual side fields
+
+Use the notation \(K,C,L,\bar L,E=\operatorname{acl}(KF_T)\) of the nonmaximal three-direction branch. In particular the two actual sides over \(C\) are independent curves, \(\operatorname{trdeg}_K C=1\), \(\operatorname{trdeg}_K E=2\), and \(C\not\subset E\). Suppose the fixed \(K\)-surface of the actual stable data is the algebraic-group sum of two such curve factors over \(C\), and that its logarithmic Gauss lines come from their true log-tangent direction curves with the nonplanarity above. This applies to the full-real signed sum in \(\mathbb G_a^3\times\mathbb G_m^3\); rational sign twists and actual finite power choices are also allowed **provided the resulting projected direction curves** satisfy the stated hypotheses. Nonplanarity of the untwisted curve data is not asserted to persist under an arbitrary projection.
+
+At the actual generic log-Gauss line (defined over \(E\)), the endpoints are points of a finite intersection with the \(K\)-defined direction curves. Each actual endpoint therefore belongs to \(E\). Its projective coordinates also belong to the corresponding actual side's algebraic closure: they are computed using the derivative of the curve over \(C\). The side direction is nonconstant, so at least one such coordinate ratio is not in \(C\). Thus, if \(D=E\cap\operatorname{acl}L\), we get an element of \(D\setminus C\), and by conjugation one in \(\bar D\setminus C\). Relative degrees of transcendence immediately give
+\[
+ \operatorname{acl}L=\operatorname{acl}(CD),\qquad
+ \operatorname{acl}\bar L=\operatorname{acl}(C\bar D),\qquad
+ E=\operatorname{acl}(D\bar D),
+\]
+with \(C,D,\bar D\) independent over \(K\). In particular the ordinary algebraic-field derivation moving a real parameter of \(C\) and fixing \(E\) preserves the two side fields. This conclusion uses no replacement of the original point and no selection of a particular endpoint over \(K\) in the equal-curve case. If all side outputs are already in \(C\), the side log directions lie in the additive projective plane, and the nonplanarity argument does not apply.
+
+## What is still needed to obtain smaller ordinary rank
+
+The side preservation lets one perform the earlier formal-coefficient separation in the actual fields. For a true left pair one obtains
+\(f_i=c_i+d_i,\ Y_i=A_iB_i\), with \(c_i,A_i\in C\) and \(d_i,B_i\in D\). This is an additive and multiplicative factorization, not two ordinary exponential identities. If the actual mismatch \(e^{c_i}/A_i\) belonged to \(K^\times\) for all three basis directions, then \(e^{c_i}\in C\) and \(e^{d_i}\in D\) would both be true. Each relative field has transcendence degree one, so minimality would allow at most one independent rational input modulo \(U\) on each side; the original three directions could not then come from their sum. Hence a separate ordinary compatibility condition is still required, and cannot be supplied by this reconstruction alone.
+
+One narrower sufficient test does not require matching all factors. If a nonzero rational direction simultaneously annihilates the additive and logarithmic multiplicative tangent of the same recovered curve, then its whole true input/output pair is in \(C\); adding its two ordinary polar halves to \(U\) gives rank \(n-1\) and transcendence degree \(\le n-2\). The geometric lemma itself does not guarantee such a rational direction.
