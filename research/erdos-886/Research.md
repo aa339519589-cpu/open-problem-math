@@ -1,44 +1,88 @@
 # Erdős 886 research
 
-The universal conjecture remains the target. This directory is research work;
-it is not an entry in the repository's list of solved problems.
+The target is the universal short-interval divisor conjecture in the user's statement.
+It has not been proved or disproved in this directory.
 
-## Current exact question
+## Cyclotomic jet matrix
 
-For a finite set S of positive conductors, let A_q(S) have column
-(phi(d), mu(d), 1_{2|d}mu(d/2), ..., 1_{q-1|d}mu(d/(q-1))).
-These are the degree and Euler coordinates of the cyclotomic logarithmic jet.
+For a finite conductor set S, the column of A_q(S) indexed by d is
+
+    (phi(d), mu(d), 1_{2|d} mu(d/2), ..., 1_{q-1|d} mu(d/(q-1))).
+
 Write D(S)=sum_{d in S} phi(d) and r(S)=|S|-rank_Q A_q(S).
+The first row fixes degree; the other rows fix the logarithmic jet.
 
-We test the candidate inequality
+## Exact refutation of the proposed linear bound
 
-    q r(S) <= D(S).
+The candidate q*r(S) <= D(S) is false.
 
-No assertion for all q is made before proof.
+Take q=24 and
 
-## Exact finite-q certificate
+    S={1,2,3,4,5,6,8,9,10,12,15,16,18,24,25,27,30,32,36,48,50,54}.
 
-It suffices to consider all conductors with phi(d)<q: adding any other column
-increases nullity by at most one and costs at least q in D.
+This set is downward closed under divisibility. Its totients, in the displayed
+order, are
 
-The elementary inequality phi(d)^2 >= d/2 gives a finite exhaustive conductor
-range d <= 2(q-1)^2 for the light columns. For each light conductor, make
-q-phi(d) copies of its column. A partition of these copies into q independent
-sets proves, simultaneously for every subset T of the light conductors,
+    1,1,2,2,4,2,4,6,4,4,8,8,6,8,20,18,8,16,12,16,20,18.
 
-    sum_{d in T}(q-phi(d)) <= q rank_Q A_q(T).
+Thus D=188. Define
 
-This rearranges to the candidate inequality for every finite set S at the
-certified q. Independence modulo a recorded prime suffices for independence
-over Q. The program writes the full colour classes and verifies all ranks
-and multiplicities with exact arithmetic.
+    a_m = sum_{d in S, m|d} mu(d/m) r_d.
 
-An augmentation failure is checked again over Q. A modular rank defect alone
-is not reported as a rational counterexample. Even a rational counterexample
-to this auxiliary inequality would not itself disprove Erdős 886.
+On a downward closed set this is an invertible triangular transformation,
+with inverse
 
-## Execution
+    r_d = sum_{m in S, d|m} a_m.
 
-Mathematical computation uses the existing math-local runner on the Mac.
-The companion execution repository is test-tool-audit. Source and task hashes,
-raw outputs and certificates are retained in Actions artifacts.
+The jet rows say a_m=0 for m<24. Exactly nine coordinates remain:
+
+    m=24,25,27,30,32,36,48,50,54.
+
+The degree equation becomes sum_m m*a_m=0, by
+sum_{d|m} phi(d)=m. This is one nonzero equation on nine coordinates.
+Consequently the nullity is exactly 8, the rank is 14, and
+
+    24*8 - 188 = 4 > 0.
+
+This argument verifies the dimension without trusting a numerical rank.
+It is a counterexample to the auxiliary linear inequality only.
+
+## Recorded exact computation
+
+Execution repository: aa339519589-cpu/test-tool-audit.
+Source commit: a80a0de374f86533604bb1f639be6ff06231eb71.
+Run: https://github.com/aa339519589-cpu/test-tool-audit/actions/runs/48786458470
+Job: 149987982023; runner: MacBook-Pro, math-local.
+Task execution: 11.796 seconds; exit code 0.
+Task source SHA-256:
+bea16c8201c8105ff038d866bf896782b2d178f52f402c701975e571bc2b9a61.
+Artifact: 16523296978, erdos-886-rank-cost-results.
+Artifact SHA-256:
+ab5cdacd77dbfd0999ed81ec01c2b000a1c90d26504ffca93f134e5c6861bf64.
+
+The calculation verifies full matroid-partition certificates at q=4,8,12,16.
+It finds rational, not merely modular, counterexamples at q=24,32,48,64.
+The full set of all light conductors was not itself a counterexample:
+checking the full set alone would have missed the defective subsets.
+
+## Scope of the finite certificates
+
+For a fixed q it suffices to consider phi(d)<q: adding another column
+increases nullity by at most one and increases D by at least q.
+The inequality phi(d)^2 >= d/2 gives the complete finite range
+d <= 2(q-1)^2. Make q-phi(d) copies of each light column.
+A partition into q independent sets proves q*r(T)<=D(T) for every subset T.
+
+Modular independence proves rational independence. Augmentation failures are
+checked over Q before being reported as counterexamples.
+No statement at untested q follows from the successful finite certificates.
+
+## Continuing question
+
+The false linear bound is no longer used as a premise. A possible bound of
+the form r(S)<=F(D(S)/q), and the size of the integral cube inside the kernel,
+remain relevant to this construction route. They would concern a restricted
+family of constructions, not the universal integer conjecture.
+
+Mathematical computation uses the existing Mac runners. The execution
+repository handles scheduling; this repository retains research sources.
