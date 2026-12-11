@@ -1,0 +1,22 @@
+{
+  "source_commit": "dcb5ab0440382ef71e964edffd3d7e0974d0f9ee",
+  "execution_commit": "fb12ab5762b927f33fd804107177489fce2793cc",
+  "run_id": 48839045032,
+  "job_id": 150173637422,
+  "runner": "MacBook-Pro-Local-2",
+  "labels": [
+    "self-hosted",
+    "macOS",
+    "ARM64",
+    "math-local"
+  ],
+  "sage_version": "10.9",
+  "seconds": 2.653,
+  "status": "success",
+  "input_sha256": "5dbbb09fd48d36241b1997367072f380e9f18329f224a708d9e7be7136dff940",
+  "artifact_id": 16551794749,
+  "artifact_bytes": 71515,
+  "artifact_sha256": "d2ec595872dbe9cd9c3d5c81a9c1be28cc6658de6ce067dbad1d7a02394fd28e",
+  "download_sha256_checked": true,
+  "scope": "200 finite exact kernel and projection cases; LLL witnesses not minimum claims"
+}

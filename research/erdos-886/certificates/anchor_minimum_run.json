@@ -1,0 +1,28 @@
+{
+  "source_commit": "5f0a24129d55466ee87eb3731ba04e454ffe408b",
+  "execution_commit": "6541693c51db17350b6e95a663c1bcaaf7411d1c",
+  "run_id": 48841613564,
+  "job_id": 150182810349,
+  "runner": "MacBook-Pro-Local-2",
+  "labels": [
+    "self-hosted",
+    "macOS",
+    "ARM64",
+    "math-local"
+  ],
+  "z3_version": "4.15.4",
+  "seconds": 3.561,
+  "status": "success",
+  "input_sha256": "543841b94fcf6c5b369e05564e7844c9e4f2eab5001d8a174e2488f63efd7032",
+  "artifact_id": 16552523419,
+  "artifact_bytes": 14950,
+  "artifact_sha256": "1b8fd79533dc72bfa2cc4d7a3c6e9107337723487398ea780a9b94957d486bd4",
+  "download_sha256_checked": true,
+  "scope": "Seven finite integer norm minima; Z3 UNSAT results with independently substituted upper witnesses, not Lean/DRAT verified",
+  "prior_failed_run": {
+    "run_id": 48840383810,
+    "job_id": 150178439530,
+    "execution_commit": "30110a52fa840c2c1740e3f0b6868cc26999ac5f",
+    "reason": "Default Python did not have z3; corrected by selecting existing venv without installation"
+  }
+}

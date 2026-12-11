@@ -1,0 +1,902 @@
+{
+  "results": [
+    {
+      "DA": "221470200",
+      "DB": "0",
+      "Delta": "7847847918086400000000",
+      "T": 10,
+      "anchor": 0,
+      "checks": [
+        {
+          "answer": "unsat",
+          "bound": "13841887"
+        },
+        {
+          "answer": "unsat",
+          "bound": "20762831"
+        },
+        {
+          "answer": "unsat",
+          "bound": "24223303"
+        },
+        {
+          "answer": "unsat",
+          "bound": "25953539"
+        },
+        {
+          "answer": "unsat",
+          "bound": "26818657"
+        },
+        {
+          "answer": "unsat",
+          "bound": "27251216"
+        },
+        {
+          "answer": "unsat",
+          "bound": "27467495"
+        },
+        {
+          "answer": "unsat",
+          "bound": "27575635"
+        },
+        {
+          "answer": "unsat",
+          "bound": "27629705"
+        },
+        {
+          "answer": "unsat",
+          "bound": "27656740"
+        },
+        {
+          "answer": "unsat",
+          "bound": "27670257"
+        },
+        {
+          "answer": "unsat",
+          "bound": "27677016"
+        },
+        {
+          "answer": "unsat",
+          "bound": "27680395"
+        },
+        {
+          "answer": "unsat",
+          "bound": "27682085"
+        },
+        {
+          "answer": "unsat",
+          "bound": "27682930"
+        },
+        {
+          "answer": "unsat",
+          "bound": "27683352"
+        },
+        {
+          "answer": "unsat",
+          "bound": "27683563"
+        },
+        {
+          "answer": "unsat",
+          "bound": "27683669"
+        },
+        {
+          "answer": "unsat",
+          "bound": "27683722"
+        },
+        {
+          "answer": "unsat",
+          "bound": "27683748"
+        },
+        {
+          "answer": "unsat",
+          "bound": "27683761"
+        },
+        {
+          "answer": "unsat",
+          "bound": "27683768"
+        },
+        {
+          "answer": "unsat",
+          "bound": "27683771"
+        },
+        {
+          "answer": "unsat",
+          "bound": "27683773"
+        },
+        {
+          "answer": "unsat",
+          "bound": "27683774"
+        }
+      ],
+      "lower_exclusive": "27683774",
+      "minimum_proved": true,
+      "seconds": 0.019,
+      "upper_inclusive": "27683775",
+      "witness": [
+        "0",
+        "1767",
+        "0",
+        "31031",
+        "180191",
+        "27683775"
+      ]
+    },
+    {
+      "DA": "-7194600000",
+      "DB": "-57628800000",
+      "Delta": "414408860547033600000000000",
+      "T": 100,
+      "anchor": 1,
+      "checks": [
+        {
+          "answer": "unsat",
+          "bound": "41651"
+        },
+        {
+          "answer": "unsat",
+          "bound": "62477"
+        },
+        {
+          "answer": "unsat",
+          "bound": "72890"
+        },
+        {
+          "answer": "sat",
+          "bound": "78096",
+          "witness_norm": "73316"
+        },
+        {
+          "answer": "unsat",
+          "bound": "73103"
+        },
+        {
+          "answer": "unsat",
+          "bound": "73209"
+        },
+        {
+          "answer": "unsat",
+          "bound": "73262"
+        },
+        {
+          "answer": "unsat",
+          "bound": "73289"
+        },
+        {
+          "answer": "unsat",
+          "bound": "73302"
+        },
+        {
+          "answer": "unsat",
+          "bound": "73309"
+        },
+        {
+          "answer": "unsat",
+          "bound": "73312"
+        },
+        {
+          "answer": "unsat",
+          "bound": "73314"
+        },
+        {
+          "answer": "unsat",
+          "bound": "73315"
+        }
+      ],
+      "lower_exclusive": "73315",
+      "minimum_proved": true,
+      "seconds": 0.321,
+      "upper_inclusive": "73316",
+      "witness": [
+        "0",
+        "0",
+        "-15",
+        "0",
+        "-344",
+        "-1",
+        "-33337",
+        "-73316",
+        "-50007",
+        "-70004"
+      ]
+    },
+    {
+      "DA": "-1165525200000",
+      "DB": "-58287924000000",
+      "Delta": "10875746136196349798400000000000",
+      "T": 100,
+      "anchor": 2,
+      "checks": [
+        {
+          "answer": "unsat",
+          "bound": "3645850"
+        },
+        {
+          "answer": "unsat",
+          "bound": "5468775"
+        },
+        {
+          "answer": "unsat",
+          "bound": "6380238"
+        },
+        {
+          "answer": "unsat",
+          "bound": "6835969"
+        },
+        {
+          "answer": "unsat",
+          "bound": "7063835"
+        },
+        {
+          "answer": "unsat",
+          "bound": "7177768"
+        },
+        {
+          "answer": "unsat",
+          "bound": "7234734"
+        },
+        {
+          "answer": "unsat",
+          "bound": "7263217"
+        },
+        {
+          "answer": "unsat",
+          "bound": "7277459"
+        },
+        {
+          "answer": "unsat",
+          "bound": "7284580"
+        },
+        {
+          "answer": "unsat",
+          "bound": "7288140"
+        },
+        {
+          "answer": "unsat",
+          "bound": "7289920"
+        },
+        {
+          "answer": "unsat",
+          "bound": "7290810"
+        },
+        {
+          "answer": "unsat",
+          "bound": "7291255"
+        },
+        {
+          "answer": "unsat",
+          "bound": "7291478"
+        },
+        {
+          "answer": "unsat",
+          "bound": "7291589"
+        },
+        {
+          "answer": "unsat",
+          "bound": "7291645"
+        },
+        {
+          "answer": "unsat",
+          "bound": "7291673"
+        },
+        {
+          "answer": "unsat",
+          "bound": "7291687"
+        },
+        {
+          "answer": "unsat",
+          "bound": "7291694"
+        },
+        {
+          "answer": "unsat",
+          "bound": "7291697"
+        },
+        {
+          "answer": "unsat",
+          "bound": "7291699"
+        },
+        {
+          "answer": "unsat",
+          "bound": "7291700"
+        }
+      ],
+      "lower_exclusive": "7291700",
+      "minimum_proved": true,
+      "seconds": 0.219,
+      "upper_inclusive": "7291701",
+      "witness": [
+        "-729",
+        "0",
+        "0",
+        "0",
+        "-30865",
+        "-24464",
+        "-344268",
+        "-6480000",
+        "-7291701",
+        "-6164"
+      ]
+    },
+    {
+      "DA": "-1159129721823300",
+      "DB": "-231825944364660000",
+      "Delta": "21497307392226573444422766240000000000",
+      "T": 100,
+      "anchor": 3,
+      "checks": [
+        {
+          "answer": "unsat",
+          "bound": "4833090337"
+        },
+        {
+          "answer": "unsat",
+          "bound": "7249635506"
+        },
+        {
+          "answer": "unsat",
+          "bound": "8457908090"
+        },
+        {
+          "answer": "unsat",
+          "bound": "9062044382"
+        },
+        {
+          "answer": "unsat",
+          "bound": "9364112528"
+        },
+        {
+          "answer": "unsat",
+          "bound": "9515146601"
+        },
+        {
+          "answer": "unsat",
+          "bound": "9590663638"
+        },
+        {
+          "answer": "unsat",
+          "bound": "9628422156"
+        },
+        {
+          "answer": "unsat",
+          "bound": "9647301415"
+        },
+        {
+          "answer": "unsat",
+          "bound": "9656741045"
+        },
+        {
+          "answer": "unsat",
+          "bound": "9661460860"
+        },
+        {
+          "answer": "unsat",
+          "bound": "9663820767"
+        },
+        {
+          "answer": "unsat",
+          "bound": "9665000721"
+        },
+        {
+          "answer": "unsat",
+          "bound": "9665590698"
+        },
+        {
+          "answer": "unsat",
+          "bound": "9665885686"
+        },
+        {
+          "answer": "unsat",
+          "bound": "9666033180"
+        },
+        {
+          "answer": "unsat",
+          "bound": "9666106927"
+        },
+        {
+          "answer": "unsat",
+          "bound": "9666143801"
+        },
+        {
+          "answer": "unsat",
+          "bound": "9666162238"
+        },
+        {
+          "answer": "unsat",
+          "bound": "9666171456"
+        },
+        {
+          "answer": "unsat",
+          "bound": "9666176065"
+        },
+        {
+          "answer": "unsat",
+          "bound": "9666178370"
+        },
+        {
+          "answer": "unsat",
+          "bound": "9666179522"
+        },
+        {
+          "answer": "unsat",
+          "bound": "9666180098"
+        },
+        {
+          "answer": "unsat",
+          "bound": "9666180386"
+        },
+        {
+          "answer": "unsat",
+          "bound": "9666180530"
+        },
+        {
+          "answer": "unsat",
+          "bound": "9666180602"
+        },
+        {
+          "answer": "unsat",
+          "bound": "9666180638"
+        },
+        {
+          "answer": "unsat",
+          "bound": "9666180656"
+        },
+        {
+          "answer": "unsat",
+          "bound": "9666180665"
+        },
+        {
+          "answer": "unsat",
+          "bound": "9666180670"
+        },
+        {
+          "answer": "unsat",
+          "bound": "9666180672"
+        },
+        {
+          "answer": "unsat",
+          "bound": "9666180673"
+        },
+        {
+          "answer": "unsat",
+          "bound": "9666180674"
+        }
+      ],
+      "lower_exclusive": "9666180674",
+      "minimum_proved": true,
+      "seconds": 0.023,
+      "upper_inclusive": "9666180675",
+      "witness": [
+        "0",
+        "0",
+        "0",
+        "66916714",
+        "-168326179",
+        "-6443153300",
+        "-9666180675",
+        "91726"
+      ]
+    },
+    {
+      "DA": "17142879430319976900",
+      "DB": "137156749743359815200",
+      "Delta": "-1410587324156875233668338532453991315840000000000",
+      "T": 1000,
+      "anchor": 1,
+      "checks": [
+        {
+          "answer": "unsat",
+          "bound": "105994940"
+        },
+        {
+          "answer": "unsat",
+          "bound": "158992410"
+        },
+        {
+          "answer": "sat",
+          "bound": "185491145",
+          "witness_norm": "185491088"
+        },
+        {
+          "answer": "sat",
+          "bound": "172241749",
+          "witness_norm": "172241743"
+        },
+        {
+          "answer": "sat",
+          "bound": "165617076",
+          "witness_norm": "165617043"
+        },
+        {
+          "answer": "unsat",
+          "bound": "162304726"
+        },
+        {
+          "answer": "sat",
+          "bound": "163960884",
+          "witness_norm": "163960778"
+        },
+        {
+          "answer": "sat",
+          "bound": "163132752",
+          "witness_norm": "163132738"
+        },
+        {
+          "answer": "unsat",
+          "bound": "162718732"
+        },
+        {
+          "answer": "sat",
+          "bound": "162925735",
+          "witness_norm": "162925716"
+        },
+        {
+          "answer": "sat",
+          "bound": "162822224",
+          "witness_norm": "162822223"
+        },
+        {
+          "answer": "sat",
+          "bound": "162770477",
+          "witness_norm": "162770436"
+        },
+        {
+          "answer": "unsat",
+          "bound": "162744584"
+        },
+        {
+          "answer": "sat",
+          "bound": "162757510",
+          "witness_norm": "162757501"
+        },
+        {
+          "answer": "sat",
+          "bound": "162751042",
+          "witness_norm": "162751031"
+        },
+        {
+          "answer": "sat",
+          "bound": "162747807",
+          "witness_norm": "162747807"
+        },
+        {
+          "answer": "unsat",
+          "bound": "162746195"
+        },
+        {
+          "answer": "sat",
+          "bound": "162747001",
+          "witness_norm": "162747001"
+        },
+        {
+          "answer": "unsat",
+          "bound": "162746598"
+        },
+        {
+          "answer": "sat",
+          "bound": "162746799",
+          "witness_norm": "162746785"
+        },
+        {
+          "answer": "unsat",
+          "bound": "162746691"
+        },
+        {
+          "answer": "sat",
+          "bound": "162746738",
+          "witness_norm": "162746722"
+        },
+        {
+          "answer": "unsat",
+          "bound": "162746706"
+        },
+        {
+          "answer": "unsat",
+          "bound": "162746714"
+        },
+        {
+          "answer": "unsat",
+          "bound": "162746718"
+        },
+        {
+          "answer": "unsat",
+          "bound": "162746720"
+        },
+        {
+          "answer": "unsat",
+          "bound": "162746721"
+        }
+      ],
+      "lower_exclusive": "162746721",
+      "minimum_proved": true,
+      "seconds": 0.751,
+      "upper_inclusive": "162746722",
+      "witness": [
+        "0",
+        "0",
+        "21428595",
+        "0",
+        "162746722",
+        "162746658",
+        "335502",
+        "162746707",
+        "-148792",
+        "-683736",
+        "328711",
+        "162746088",
+        "26000286"
+      ]
+    },
+    {
+      "DA": "179998650000000",
+      "DB": "8999950500000000",
+      "Delta": "25919805599377924989600000000000000000",
+      "T": 1000,
+      "anchor": 2,
+      "checks": [
+        {
+          "answer": "unsat",
+          "bound": "11948183"
+        },
+        {
+          "answer": "unsat",
+          "bound": "17922275"
+        },
+        {
+          "answer": "sat",
+          "bound": "20909321",
+          "witness_norm": "20909282"
+        },
+        {
+          "answer": "unsat",
+          "bound": "19415778"
+        },
+        {
+          "answer": "unsat",
+          "bound": "20162530"
+        },
+        {
+          "answer": "sat",
+          "bound": "20535906",
+          "witness_norm": "20494165"
+        },
+        {
+          "answer": "sat",
+          "bound": "20328347",
+          "witness_norm": "20190456"
+        },
+        {
+          "answer": "unsat",
+          "bound": "20176493"
+        },
+        {
+          "answer": "unsat",
+          "bound": "20183474"
+        },
+        {
+          "answer": "unsat",
+          "bound": "20186965"
+        },
+        {
+          "answer": "unsat",
+          "bound": "20188710"
+        },
+        {
+          "answer": "unsat",
+          "bound": "20189583"
+        },
+        {
+          "answer": "unsat",
+          "bound": "20190019"
+        },
+        {
+          "answer": "unsat",
+          "bound": "20190237"
+        },
+        {
+          "answer": "unsat",
+          "bound": "20190346"
+        },
+        {
+          "answer": "unsat",
+          "bound": "20190401"
+        },
+        {
+          "answer": "unsat",
+          "bound": "20190428"
+        },
+        {
+          "answer": "unsat",
+          "bound": "20190442"
+        },
+        {
+          "answer": "unsat",
+          "bound": "20190449"
+        },
+        {
+          "answer": "unsat",
+          "bound": "20190452"
+        },
+        {
+          "answer": "unsat",
+          "bound": "20190454"
+        },
+        {
+          "answer": "unsat",
+          "bound": "20190455"
+        }
+      ],
+      "lower_exclusive": "20190455",
+      "minimum_proved": true,
+      "seconds": 1.041,
+      "upper_inclusive": "20190456",
+      "witness": [
+        "9",
+        "0",
+        "0",
+        "0",
+        "5043",
+        "12006",
+        "2070",
+        "7154",
+        "12000021",
+        "20190456",
+        "19834568"
+      ]
+    },
+    {
+      "DA": "-1481486155555228666664100",
+      "DB": "-11851904059261429333312800",
+      "Delta": "-1404667550724172852841017599429963224638100291520000000000000",
+      "T": 10000,
+      "anchor": 1,
+      "checks": [
+        {
+          "answer": "unsat",
+          "bound": "1865432128"
+        },
+        {
+          "answer": "unsat",
+          "bound": "2798148192"
+        },
+        {
+          "answer": "unsat",
+          "bound": "3264506224"
+        },
+        {
+          "answer": "unsat",
+          "bound": "3497685240"
+        },
+        {
+          "answer": "unsat",
+          "bound": "3614274748"
+        },
+        {
+          "answer": "unsat",
+          "bound": "3672569502"
+        },
+        {
+          "answer": "unsat",
+          "bound": "3701716879"
+        },
+        {
+          "answer": "unsat",
+          "bound": "3716290567"
+        },
+        {
+          "answer": "unsat",
+          "bound": "3723577411"
+        },
+        {
+          "answer": "unsat",
+          "bound": "3727220833"
+        },
+        {
+          "answer": "unsat",
+          "bound": "3729042544"
+        },
+        {
+          "answer": "unsat",
+          "bound": "3729953400"
+        },
+        {
+          "answer": "unsat",
+          "bound": "3730408828"
+        },
+        {
+          "answer": "unsat",
+          "bound": "3730636542"
+        },
+        {
+          "answer": "unsat",
+          "bound": "3730750399"
+        },
+        {
+          "answer": "unsat",
+          "bound": "3730807327"
+        },
+        {
+          "answer": "unsat",
+          "bound": "3730835791"
+        },
+        {
+          "answer": "unsat",
+          "bound": "3730850023"
+        },
+        {
+          "answer": "unsat",
+          "bound": "3730857139"
+        },
+        {
+          "answer": "unsat",
+          "bound": "3730860697"
+        },
+        {
+          "answer": "unsat",
+          "bound": "3730862476"
+        },
+        {
+          "answer": "unsat",
+          "bound": "3730863366"
+        },
+        {
+          "answer": "unsat",
+          "bound": "3730863811"
+        },
+        {
+          "answer": "unsat",
+          "bound": "3730864033"
+        },
+        {
+          "answer": "unsat",
+          "bound": "3730864144"
+        },
+        {
+          "answer": "unsat",
+          "bound": "3730864200"
+        },
+        {
+          "answer": "unsat",
+          "bound": "3730864228"
+        },
+        {
+          "answer": "unsat",
+          "bound": "3730864242"
+        },
+        {
+          "answer": "unsat",
+          "bound": "3730864249"
+        },
+        {
+          "answer": "unsat",
+          "bound": "3730864252"
+        },
+        {
+          "answer": "unsat",
+          "bound": "3730864254"
+        },
+        {
+          "answer": "unsat",
+          "bound": "3730864255"
+        }
+      ],
+      "lower_exclusive": "3730864255",
+      "minimum_proved": true,
+      "seconds": 1.055,
+      "upper_inclusive": "3730864256",
+      "witness": [
+        "0",
+        "0",
+        "-185185245",
+        "0",
+        "-1703709323",
+        "-42855",
+        "-4192",
+        "-80289",
+        "-140458552",
+        "-7969137",
+        "-3730864256"
+      ]
+    }
+  ],
+  "scope": "Exact integer norm minimization for listed finite instances only. UNSAT is a solver result, not a DRAT or Lean certificate.",
+  "z3_version": "4.15.4"
+}
