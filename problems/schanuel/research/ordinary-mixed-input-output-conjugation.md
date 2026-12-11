@@ -23,3 +23,13 @@ If \(L\) were integral over \(K[T]\), ordinary conjugation and \(\bar L=\pm L\) 
 ## A distinct parity test
 
 If instead \(b=1\), all the algebraic inputs are real, the actual log \(L\ne0\) is purely imaginary, and the algebraic constant field of the raw \(E_0=\mathbb Q(e^A,L)\) is contained in \(\mathbb R\), put \(K_{\rm abs}=E_0\cap k\). Ordinary conjugation fixes \(K_{\rm abs}(e^A)\) pointwise and sends \(L\) to \(-L\). Thus the monic minimal polynomial satisfies \(P(-Z)=(-1)^{\deg P}P(Z)\). An odd degree would give the factor \(Z\), so the degree is even. It remains even on extending constants to \(k\) because \(E_0/K_{\rm abs}\) is regular in characteristic zero. If its actual algebraic output \(e^L\) is in the same raw field \(E_0\), it lies in the real algebraic constant field, is a unit complex number, and hence equals \(1\) or \(-1\); then \(L\in\mathbb Q(2\pi i)\). This conclusion cannot be obtained merely by adding all algebraic constants to \(E_0\).
+
+## Real exponential-ray tests
+
+If both actual bases are real, let \(P(T,Z)\) generate the height-one kernel of the true mixed tuple, in the Laurent polynomial ring in the outputs of \(A\) and polynomial ring in the inputs from \(B\). Along the real ray write
+\[
+f(x)=P(e^{xA},B)=\sum_{\gamma} P_\gamma(B)e^{\gamma x}.
+\]
+The distinct frequencies \(\gamma\) are real algebraic numbers. The actual logs forming \(B\) are algebraically independent by proper minimum rank, so the signs of the nonzero coefficients in this real normalization are well defined and can in principle be certified by exact intervals. If the coefficients have one sign change, dividing by an exponential of intermediate frequency gives a strictly monotone function. If the value at \(0\) already has the sign of the highest-frequency coefficient or is zero, this excludes any positive zero, including the required \(x=1\). More generally the exponential form of Descartes' rule bounds the total real root multiplicity by the coefficient sign variation. The order at zero is the first \(j\) for which \(\sum_\gamma\gamma^j P_\gamma(Z)\) is not identically zero. This can exhaust the root budget without any continuous approximation to the arguments. No condition on the actual sign pattern is inferred here.
+
+The dependence at the actual ray point is always simple: if both \(P(e^A,B)=0\) and \((\sum_i\alpha_i T_i\partial_{T_i}P)(e^A,B)=0\), the height-one kernel implies divisibility by \(P\). Support in \(T\) and degree in \(Z\) make the quotient constant if nonzero. All supported distinct frequencies would then be equal, which is impossible: their differences span \(A\) over \(\mathbb Q\), since a proper span would already give a smaller true mixed failure.
