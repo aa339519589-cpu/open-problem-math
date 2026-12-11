@@ -1,0 +1,9 @@
+{
+  "id": "ruzsa-fourth-moment-transfer-audit",
+  "tool": "sage",
+  "status": "ok",
+  "verification": "program_execution_only",
+  "input_sha256": "b3299021a88011e98ee79b4c13fa1e78ddf73b4d5c420d476e6899be8edb2f3e",
+  "git_commit": "6322c4a71b74ade80f32c8e75b96407bfbb6e171",
+  "seconds": 16.616
+}

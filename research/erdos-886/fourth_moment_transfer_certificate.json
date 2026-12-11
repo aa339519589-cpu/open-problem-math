@@ -1,0 +1,99 @@
+{
+  "additive_energy_examples": [
+    {
+      "cardinality": 2,
+      "difference_one": 1,
+      "energy": 6,
+      "r": 1
+    },
+    {
+      "cardinality": 4,
+      "difference_one": 2,
+      "energy": 36,
+      "r": 2
+    },
+    {
+      "cardinality": 6,
+      "difference_one": 3,
+      "energy": 90,
+      "r": 3
+    },
+    {
+      "cardinality": 8,
+      "difference_one": 4,
+      "energy": 168,
+      "r": 4
+    },
+    {
+      "cardinality": 16,
+      "difference_one": 8,
+      "energy": 720,
+      "r": 8
+    },
+    {
+      "cardinality": 32,
+      "difference_one": 16,
+      "energy": 2976,
+      "r": 16
+    },
+    {
+      "cardinality": 64,
+      "difference_one": 32,
+      "energy": 12096,
+      "r": 32
+    }
+  ],
+  "large_family": {
+    "T": "1000000000000000000000000",
+    "all_rotated_pair_sums_negative_at_power_scale": true,
+    "count": 526,
+    "epsilon": "1/11",
+    "eta_counts": {
+      "1": 11456,
+      "4": 126619
+    },
+    "first_kernel_signs": {
+      "negative": 126923,
+      "positive": 11152
+    },
+    "n_sha256_decimal": "4471f54404670b8d06e7ce20e34785a0fafa034ef935d98547a66772ea766bfa",
+    "negative_sum_does_not_establish_matrix_positivity": true,
+    "original_interval_verified": true,
+    "pairs_tested": 138075
+  },
+  "scope": "Exact audit of a proposed transfer from recent square-frequency fourth-moment kernels. The transfer matrix fails positivity; this is not a disproof of Ruzsa 886.",
+  "small_counterexample_to_kernel_positivity": {
+    "complements": [
+      14,
+      10
+    ],
+    "divisors": [
+      15,
+      21
+    ],
+    "epsilon": "1/11",
+    "kernel_products": [
+      "1",
+      "1/7"
+    ],
+    "n": 210,
+    "ones_quadratic_form": -2,
+    "prime": 7,
+    "rotated_roots": [
+      40,
+      18,
+      32,
+      30
+    ],
+    "truncated_matrix": [
+      [
+        0,
+        -1
+      ],
+      [
+        -1,
+        0
+      ]
+    ]
+  }
+}
