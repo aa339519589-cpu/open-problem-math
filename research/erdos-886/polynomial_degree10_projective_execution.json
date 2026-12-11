@@ -1,0 +1,9 @@
+{
+  "id": "ruzsa-polynomial-degree10-projective",
+  "tool": "sage",
+  "status": "ok",
+  "verification": "program_execution_only",
+  "input_sha256": "da0a362da414e7ca5be884fb90b20b001d4a3cc853fad130b43933f7c2012a83",
+  "git_commit": "932dbe4b30cf238ef84da77d9f206e64393e9398",
+  "seconds": 2.839
+}
