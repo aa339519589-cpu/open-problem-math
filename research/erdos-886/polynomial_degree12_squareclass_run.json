@@ -1,0 +1,108 @@
+{
+  "source": "d1890533ea29b47ed9e0988cd291003406b6ce32",
+  "execution": "8b6214b5244dd10b03cba403f242849274ba521c",
+  "runs": [
+    {
+      "id": 48887993155,
+      "name": "Erdos 886 polynomial square-remainder audit",
+      "status": "completed",
+      "conclusion": "success",
+      "run_number": 30,
+      "jobs_url": "https://api.github.com/repos/aa339519589-cpu/test-tool-audit/actions/runs/48887993155/jobs",
+      "logs_url": "https://api.github.com/repos/aa339519589-cpu/test-tool-audit/actions/runs/48887993155/logs",
+      "workflow_id": 449805303
+    }
+  ],
+  "jobs": [
+    {
+      "id": 150346812627,
+      "name": "exact-rank-cost",
+      "status": "completed",
+      "conclusion": "success",
+      "run_id": 48887993155,
+      "logs_url": null,
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 1
+        },
+        {
+          "name": "Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 2
+        },
+        {
+          "name": "Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 3
+        },
+        {
+          "name": "Check existing local Sage and available resources",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 4
+        },
+        {
+          "name": "Eliminate and verify polynomial five-target equations",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 5
+        },
+        {
+          "name": "Run actions/upload-artifact@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 6
+        },
+        {
+          "name": "Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 11
+        },
+        {
+          "name": "Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 12
+        },
+        {
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 13
+        }
+      ]
+    }
+  ],
+  "artifacts": [
+    {
+      "id": 16573429955,
+      "name": "erdos-886-polynomial-degree12-squareclass-results",
+      "size_in_bytes": 6257,
+      "url": "https://api.github.com/repos/aa339519589-cpu/test-tool-audit/actions/artifacts/16573429955",
+      "archive_download_url": "https://api.github.com/repos/aa339519589-cpu/test-tool-audit/actions/artifacts/16573429955/zip",
+      "expired": false,
+      "created_at": "2026-12-11T22:20:37Z",
+      "expires_at": "2027-01-10T22:20:34Z",
+      "updated_at": "2026-12-11T22:20:37Z",
+      "digest": "sha256:a744e139ba0995af0a47aa563faf05b761acb41abdac13a99fba146309e3b4ab",
+      "workflow_run": {
+        "id": 48887993155,
+        "repository_id": 1278974759,
+        "head_repository_id": 1278974759,
+        "head_branch": "research/erdos-886-global-20261211",
+        "head_sha": "8b6214b5244dd10b03cba403f242849274ba521c"
+      }
+    }
+  ],
+  "previous_failure": {
+    "run": 48887532620,
+    "job": 150345174830,
+    "reason": "Incorrect choice of a linear pivot; the residual solves for a4, not a3. Corrected and all assertions passed."
+  }
+}

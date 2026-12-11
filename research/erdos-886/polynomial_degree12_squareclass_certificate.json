@@ -1,0 +1,126 @@
+{
+  "elapsed_seconds": 0.2655789852142334,
+  "residuals": [
+    {
+      "factorization": "0",
+      "index": 0,
+      "polynomial": "0"
+    },
+    {
+      "factorization": "0",
+      "index": 1,
+      "polynomial": "0"
+    },
+    {
+      "factorization": "(-1/16) * (-9*mu^3*s^4 - 96*mu^2*s^5 - 1024*mu*s^6 - 864*s^7 - 4*mu^3*s^2*t - 32*mu^2*s^3*t - 2048*mu*s^4*t - 1760*s^5*t + 64*mu^2*s*t^2 - 1024*mu*s^2*t^2 - 768*s^3*t^2 + 128*s*t^3 + 16)",
+      "index": 2,
+      "polynomial": "9/16*mu^3*s^4 + 6*mu^2*s^5 + 64*mu*s^6 + 54*s^7 + 1/4*mu^3*s^2*t + 2*mu^2*s^3*t + 128*mu*s^4*t + 110*s^5*t - 4*mu^2*s*t^2 + 64*mu*s^2*t^2 + 48*s^3*t^2 - 8*s*t^3 - 1"
+    },
+    {
+      "factorization": "(1/16) * s * (8*mu*s^2 + 9*s^3 + 8*mu*t + 4*s*t)",
+      "index": 3,
+      "polynomial": "1/2*mu*s^3 + 9/16*s^4 + 1/2*mu*s*t + 1/4*s^2*t"
+    },
+    {
+      "factorization": "0",
+      "index": 4,
+      "polynomial": "0"
+    },
+    {
+      "factorization": "0",
+      "index": 5,
+      "polynomial": "0"
+    },
+    {
+      "factorization": "0",
+      "index": 6,
+      "polynomial": "0"
+    },
+    {
+      "factorization": "(1/16) * s * (9*mu*s^3 + 4*mu*s*t + 32*t^2)",
+      "index": 7,
+      "polynomial": "9/16*mu*s^4 + 1/4*mu*s^2*t + 2*s*t^2"
+    }
+  ],
+  "scope": "Four nonzero square targets in degree-six trace, with B having exactly one possible squarefree linear factor; necessary conditions for the degree-24 fifth-target construction.",
+  "shape_branches": [
+    {
+      "factorization": "(W - 3) * (W + 5) * (W - 1)^2",
+      "second_power_sum": "36",
+      "target": "W^4 - 18*W^2 + 32*W - 15",
+      "third_power_sum": "-96",
+      "third_square_minus_second_cube": "-37440",
+      "u": "-3",
+      "x": "-3/4"
+    },
+    {
+      "factorization": "W^4 - 15/2*W^2 + 200*W - 2655/16",
+      "second_power_sum": "15",
+      "target": "W^4 - 15/2*W^2 + 200*W - 2655/16",
+      "third_power_sum": "-600",
+      "third_square_minus_second_cube": "356625",
+      "u": "-9/10",
+      "x": "9/16"
+    }
+  ],
+  "shape_eliminant": "(-1) * (16*x - 9) * (4*x + 3)^2",
+  "shape_equations": [
+    "1/2*x*u + 1/4*x + 1/2*u + 9/16",
+    "2*x^2 + 1/4*x*u + 9/16*u"
+  ],
+  "solved": [
+    {
+      "value": "0",
+      "variable": "b4"
+    },
+    {
+      "value": "-3*s^2 + 2*t",
+      "variable": "b3"
+    },
+    {
+      "value": "-2*s^3 - 2*s*t",
+      "variable": "b2"
+    },
+    {
+      "value": "9*s^4 + 8*s^2*t - t^2",
+      "variable": "a2"
+    },
+    {
+      "value": "-12*s^5 - 4*s^3*t + 8*s*t^2",
+      "variable": "a1"
+    },
+    {
+      "value": "-4*s^2*t + t^2",
+      "variable": "b1"
+    },
+    {
+      "value": "9/16*mu*s^4 + 1/4*mu*s^2*t",
+      "variable": "b0"
+    },
+    {
+      "value": "-9/16*mu^2*s^4 - 6*mu*s^5 - 81/8*s^6 - 1/4*mu^2*s^2*t - 2*mu*s^3*t - 15/4*s^4*t + 4*mu*s*t^2 + 17/2*s^2*t^2 - t^3",
+      "variable": "a0"
+    },
+    {
+      "value": "-3/2*s^2 + t",
+      "variable": "a4"
+    },
+    {
+      "value": "16*s^3 + 16*s*t",
+      "variable": "a3"
+    },
+    {
+      "value": "-12*s^2 + 8*t",
+      "variable": "e2"
+    },
+    {
+      "value": "-128*s^3 - 128*s*t",
+      "variable": "e3"
+    },
+    {
+      "value": "-108*s^4 - 112*s^2*t + 16*t^2",
+      "variable": "e4"
+    }
+  ],
+  "target": "w^4 + (-12*s^2 + 8*t)*w^2 + (128*s^3 + 128*s*t)*w - 108*s^4 - 112*s^2*t + 16*t^2"
+}
