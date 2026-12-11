@@ -219,6 +219,3 @@ theorem product_divides_delta {ι : Type*} [DecidableEq ι]
   exact sum_root_multiplicities_le s c x A B hc hx hD t
 
 end Ruzsa886Trace
-
-#print axioms Ruzsa886Trace.sum_root_multiplicities_le
-#print axioms Ruzsa886Trace.product_divides_delta
