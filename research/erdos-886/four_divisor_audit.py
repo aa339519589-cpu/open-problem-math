@@ -47,7 +47,15 @@ U=PolynomialRing(QQ,'z')
 z=U.gen()
 elimination=(400-60*z)**2-16*z*(z*z+96*z)
 assert elimination == -16*(z-4)*(z-25)*(z-100)
-assert QQ(51,50)**8 < 2
+assert (QQ(51)/50)**8 < 2
+
+# Differential identity used in the separate polynomial trace argument.
+V=PolynomialRing(QQ,names=('aa','aa1','cc','xx','xx1'))
+aa,aa1,cc,xx,xx1=V.gens()
+bb=xx*xx-2*cc*aa-cc*cc
+bb1=2*xx*xx1-2*cc*aa1
+delta=bb1*bb1-4*aa*aa1*bb1+4*bb*aa1*aa1
+assert delta == 4*xx*(xx*xx1*xx1-2*(aa+cc)*aa1*xx1+xx*aa1*aa1)
 
 result={
   'symbolic_ring':'QQ[T,a,b,c], d=b+c-a',
@@ -56,6 +64,7 @@ result={
            'epsilon':'7/30','strict_interval_certificate':'(10*T^2)^15 < n^4; written proof gives d-sqrt(n)<10*T^2'},
   'fixed_family_trace_targets':[0,4,25,100],
   'fixed_family_elimination':str(elimination.factor()),
+  'differential_identity':'Delta=4*x*(x*xprime^2-2*(A+c)*Aprime*xprime+x*Aprime^2)',
   'asymptotic_lower_bound':'E_{epsilon,4}(X) >= X^(1/2-3*epsilon/2-o(1)) for 0<epsilon<1/4 (written argument)',
   'refuted_auxiliary_claim':'fourth factorial moment <= X^(1-4*epsilon+o(1)) when 1/5<epsilon<1/4',
   'scope':'Symbolic identities and one exact integer instance. No finite search is used to claim a universal theorem. Erdos 886 remains unresolved here.'
