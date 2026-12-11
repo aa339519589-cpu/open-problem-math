@@ -1,0 +1,4151 @@
+{
+  "constraints": "D(c_i)=0 and 2*x_i*D(x_i)=2*c_i*D(A)+D(B)",
+  "definition_arithmetic": "D(k)=k*sum(v_p(k)*psi_p/p); integer psi_p",
+  "definition_logarithmic": "D(k)=k*sum(v_p(k)*z_p); integer z_p",
+  "projection": "(D(A),D(B)); Delta=DB^2-4*A*DA*DB+4*B*DA^2",
+  "results": [
+    {
+      "A": "548",
+      "B": "10000",
+      "T": 5,
+      "all_value_rank": 5,
+      "annihilator_dimension": 0,
+      "constraint_rank": 5,
+      "kernel_dimension": 0,
+      "mode": "arithmetic",
+      "n": "72576",
+      "prime_count": 5,
+      "primes": [
+        2,
+        3,
+        5,
+        13,
+        137
+      ],
+      "projection_rank": 0,
+      "targets": [
+        0,
+        4,
+        25,
+        100
+      ],
+      "xs": [
+        "100",
+        "120",
+        "195",
+        "360"
+      ],
+      "zero_projection_certificate": {
+        "constraint_matrix": [
+          [
+            "1",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "1",
+            "0",
+            "0"
+          ],
+          [
+            "5",
+            "0",
+            "2",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "588",
+            "300",
+            "-70",
+            "0",
+            "-1"
+          ],
+          [
+            "-4740",
+            "2535",
+            "721",
+            "585",
+            "-20"
+          ],
+          [
+            "1620",
+            "1080",
+            "274",
+            "0",
+            "-5"
+          ]
+        ],
+        "row_space_coefficients": [
+          [
+            "-6100/7",
+            "10520/7",
+            "0",
+            "0",
+            "72/7",
+            "0",
+            "-20/7"
+          ],
+          [
+            "20000",
+            "8000",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ]
+        ],
+        "value_rows": [
+          [
+            "548",
+            "0",
+            "0",
+            "0",
+            "4"
+          ],
+          [
+            "20000",
+            "0",
+            "8000",
+            "0",
+            "0"
+          ]
+        ]
+      }
+    },
+    {
+      "A": "548",
+      "B": "10000",
+      "T": 5,
+      "all_value_rank": 5,
+      "annihilator_dimension": 0,
+      "constraint_rank": 5,
+      "kernel_dimension": 0,
+      "mode": "logarithmic",
+      "n": "72576",
+      "prime_count": 5,
+      "primes": [
+        2,
+        3,
+        5,
+        13,
+        137
+      ],
+      "projection_rank": 0,
+      "targets": [
+        0,
+        4,
+        25,
+        100
+      ],
+      "xs": [
+        "100",
+        "120",
+        "195",
+        "360"
+      ],
+      "zero_projection_certificate": {
+        "constraint_matrix": [
+          [
+            "1",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "1",
+            "0",
+            "0"
+          ],
+          [
+            "1",
+            "0",
+            "1",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "1176",
+            "900",
+            "-350",
+            "0",
+            "-137"
+          ],
+          [
+            "-1896",
+            "1521",
+            "721",
+            "1521",
+            "-548"
+          ],
+          [
+            "648",
+            "648",
+            "274",
+            "0",
+            "-137"
+          ]
+        ],
+        "row_space_coefficients": [
+          [
+            "-12200/7",
+            "52600/7",
+            "0",
+            "0",
+            "72/7",
+            "0",
+            "-100/7"
+          ],
+          [
+            "40000",
+            "40000",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ]
+        ],
+        "value_rows": [
+          [
+            "1096",
+            "0",
+            "0",
+            "0",
+            "548"
+          ],
+          [
+            "40000",
+            "0",
+            "40000",
+            "0",
+            "0"
+          ]
+        ]
+      }
+    },
+    {
+      "A": "1560",
+      "B": "14400",
+      "T": 6,
+      "all_value_rank": 7,
+      "annihilator_dimension": 0,
+      "constraint_rank": 5,
+      "kernel_dimension": 2,
+      "lll_witness": {
+        "DA": "41040",
+        "DB": "144000",
+        "Delta": "60158453760000",
+        "norm_infinity": "720",
+        "prime_values": [
+          "0",
+          "15",
+          "0",
+          "277",
+          "360",
+          "360",
+          "720"
+        ]
+      },
+      "mode": "arithmetic",
+      "n": "604800",
+      "prime_count": 7,
+      "primes": [
+        2,
+        3,
+        5,
+        13,
+        29,
+        41,
+        61
+      ],
+      "projection_rank": 2,
+      "targets": [
+        0,
+        4,
+        25,
+        100
+      ],
+      "xs": [
+        "120",
+        "164",
+        "305",
+        "580"
+      ]
+    },
+    {
+      "A": "1560",
+      "B": "14400",
+      "T": 6,
+      "all_value_rank": 7,
+      "annihilator_dimension": 0,
+      "constraint_rank": 5,
+      "kernel_dimension": 2,
+      "lll_witness": {
+        "DA": "42430440",
+        "DB": "-1054339200",
+        "Delta": "383964459362795520000",
+        "norm_infinity": "63808",
+        "prime_values": [
+          "0",
+          "-36609",
+          "0",
+          "63808",
+          "11046",
+          "-13290",
+          "5736"
+        ]
+      },
+      "mode": "logarithmic",
+      "n": "604800",
+      "prime_count": 7,
+      "primes": [
+        2,
+        3,
+        5,
+        13,
+        29,
+        41,
+        61
+      ],
+      "projection_rank": 2,
+      "targets": [
+        0,
+        4,
+        25,
+        100
+      ],
+      "xs": [
+        "120",
+        "164",
+        "305",
+        "580"
+      ]
+    },
+    {
+      "A": "3380",
+      "B": "19600",
+      "T": 7,
+      "all_value_rank": 6,
+      "annihilator_dimension": 0,
+      "constraint_rank": 5,
+      "kernel_dimension": 1,
+      "lll_witness": {
+        "DA": "308129640",
+        "DB": "1228718400",
+        "Delta": "2326375924968775680000",
+        "norm_infinity": "892073",
+        "prime_values": [
+          "0",
+          "39585",
+          "0",
+          "219414",
+          "592557",
+          "892073"
+        ]
+      },
+      "mode": "arithmetic",
+      "n": "2851200",
+      "prime_count": 6,
+      "primes": [
+        2,
+        3,
+        5,
+        7,
+        13,
+        29
+      ],
+      "projection_rank": 1,
+      "targets": [
+        0,
+        4,
+        25,
+        100
+      ],
+      "xs": [
+        "140",
+        "216",
+        "435",
+        "840"
+      ]
+    },
+    {
+      "A": "3380",
+      "B": "19600",
+      "T": 7,
+      "all_value_rank": 6,
+      "annihilator_dimension": 0,
+      "constraint_rank": 5,
+      "kernel_dimension": 1,
+      "lll_witness": {
+        "DA": "813154119960",
+        "DB": "3242587857600",
+        "Delta": "16201628708154468812513280000",
+        "norm_infinity": "120289071",
+        "prime_values": [
+          "0",
+          "34821605",
+          "0",
+          "82719078",
+          "120289071",
+          "81178643"
+        ]
+      },
+      "mode": "logarithmic",
+      "n": "2851200",
+      "prime_count": 6,
+      "primes": [
+        2,
+        3,
+        5,
+        7,
+        13,
+        29
+      ],
+      "projection_rank": 1,
+      "targets": [
+        0,
+        4,
+        25,
+        100
+      ],
+      "xs": [
+        "140",
+        "216",
+        "435",
+        "840"
+      ]
+    },
+    {
+      "A": "6320",
+      "B": "25600",
+      "T": 8,
+      "all_value_rank": 6,
+      "annihilator_dimension": 1,
+      "constraint_rank": 5,
+      "kernel_dimension": 2,
+      "lll_witness": {
+        "DA": "36812880",
+        "DB": "0",
+        "Delta": "138771264910786560000",
+        "norm_infinity": "460161",
+        "prime_values": [
+          "0",
+          "5628",
+          "0",
+          "-13816",
+          "18176",
+          "1312",
+          "460161"
+        ]
+      },
+      "mode": "arithmetic",
+      "n": "9979200",
+      "prime_count": 7,
+      "primes": [
+        2,
+        3,
+        5,
+        13,
+        19,
+        23,
+        79
+      ],
+      "projection_rank": 1,
+      "targets": [
+        0,
+        4,
+        25,
+        100
+      ],
+      "xs": [
+        "160",
+        "276",
+        "585",
+        "1140"
+      ]
+    },
+    {
+      "A": "6320",
+      "B": "25600",
+      "T": 8,
+      "all_value_rank": 6,
+      "annihilator_dimension": 1,
+      "constraint_rank": 5,
+      "kernel_dimension": 2,
+      "lll_witness": {
+        "DA": "16521583731120",
+        "DB": "0",
+        "Delta": "27951383448003487790740930560000",
+        "norm_infinity": "2614174641",
+        "prime_values": [
+          "0",
+          "650382623",
+          "0",
+          "-93841166",
+          "620899597",
+          "217165357",
+          "2614174641"
+        ]
+      },
+      "mode": "logarithmic",
+      "n": "9979200",
+      "prime_count": 7,
+      "primes": [
+        2,
+        3,
+        5,
+        13,
+        19,
+        23,
+        79
+      ],
+      "projection_rank": 1,
+      "targets": [
+        0,
+        4,
+        25,
+        100
+      ],
+      "xs": [
+        "160",
+        "276",
+        "585",
+        "1140"
+      ]
+    },
+    {
+      "A": "10740",
+      "B": "32400",
+      "T": 9,
+      "all_value_rank": 7,
+      "annihilator_dimension": 0,
+      "constraint_rank": 5,
+      "kernel_dimension": 2,
+      "lll_witness": {
+        "DA": "220400",
+        "DB": "5529600",
+        "Delta": "-46030329354240000",
+        "norm_infinity": "3964",
+        "prime_values": [
+          "0",
+          "128",
+          "0",
+          "419",
+          "1325",
+          "2192",
+          "-3964"
+        ]
+      },
+      "mode": "arithmetic",
+      "n": "28828800",
+      "prime_count": 7,
+      "primes": [
+        2,
+        3,
+        5,
+        37,
+        43,
+        151,
+        179
+      ],
+      "projection_rank": 2,
+      "targets": [
+        0,
+        4,
+        25,
+        100
+      ],
+      "xs": [
+        "180",
+        "344",
+        "755",
+        "1480"
+      ]
+    },
+    {
+      "A": "10740",
+      "B": "32400",
+      "T": 9,
+      "all_value_rank": 7,
+      "annihilator_dimension": 0,
+      "constraint_rank": 5,
+      "kernel_dimension": 2,
+      "lll_witness": {
+        "DA": "-413726280",
+        "DB": "-10368648000",
+        "Delta": "-161997974230573301760000",
+        "norm_infinity": "80005",
+        "prime_values": [
+          "0",
+          "-80005",
+          "0",
+          "-21255",
+          "-57795",
+          "-27240",
+          "41483"
+        ]
+      },
+      "mode": "logarithmic",
+      "n": "28828800",
+      "prime_count": 7,
+      "primes": [
+        2,
+        3,
+        5,
+        37,
+        43,
+        151,
+        179
+      ],
+      "projection_rank": 2,
+      "targets": [
+        0,
+        4,
+        25,
+        100
+      ],
+      "xs": [
+        "180",
+        "344",
+        "755",
+        "1480"
+      ]
+    },
+    {
+      "A": "17048",
+      "B": "40000",
+      "T": 10,
+      "all_value_rank": 6,
+      "annihilator_dimension": 0,
+      "constraint_rank": 5,
+      "kernel_dimension": 1,
+      "lll_witness": {
+        "DA": "221470200",
+        "DB": "0",
+        "Delta": "7847847918086400000000",
+        "norm_infinity": "27683775",
+        "prime_values": [
+          "0",
+          "1767",
+          "0",
+          "31031",
+          "180191",
+          "27683775"
+        ]
+      },
+      "mode": "arithmetic",
+      "n": "72648576",
+      "prime_count": 6,
+      "primes": [
+        2,
+        3,
+        5,
+        7,
+        31,
+        2131
+      ],
+      "projection_rank": 1,
+      "targets": [
+        0,
+        4,
+        25,
+        100
+      ],
+      "xs": [
+        "200",
+        "420",
+        "945",
+        "1860"
+      ]
+    },
+    {
+      "A": "17048",
+      "B": "40000",
+      "T": 10,
+      "all_value_rank": 6,
+      "annihilator_dimension": 0,
+      "constraint_rank": 5,
+      "kernel_dimension": 1,
+      "lll_witness": {
+        "DA": "14630542882200",
+        "DB": "0",
+        "Delta": "34248445604462893292294400000000",
+        "norm_infinity": "858197025",
+        "prime_values": [
+          "0",
+          "38909929",
+          "0",
+          "292848413",
+          "383987021",
+          "858197025"
+        ]
+      },
+      "mode": "logarithmic",
+      "n": "72648576",
+      "prime_count": 6,
+      "primes": [
+        2,
+        3,
+        5,
+        7,
+        31,
+        2131
+      ],
+      "projection_rank": 1,
+      "targets": [
+        0,
+        4,
+        25,
+        100
+      ],
+      "xs": [
+        "200",
+        "420",
+        "945",
+        "1860"
+      ]
+    },
+    {
+      "A": "25700",
+      "B": "48400",
+      "T": 11,
+      "all_value_rank": 7,
+      "annihilator_dimension": 0,
+      "constraint_rank": 5,
+      "kernel_dimension": 2,
+      "lll_witness": {
+        "DA": "-1138500",
+        "DB": "29066400",
+        "Delta": "3653653249128960000",
+        "norm_infinity": "11385",
+        "prime_values": [
+          "0",
+          "1050",
+          "0",
+          "-4625",
+          "3303",
+          "-7013",
+          "-11385"
+        ]
+      },
+      "mode": "arithmetic",
+      "n": "165110400",
+      "prime_count": 7,
+      "primes": [
+        2,
+        3,
+        5,
+        7,
+        11,
+        19,
+        257
+      ],
+      "projection_rank": 2,
+      "targets": [
+        0,
+        4,
+        25,
+        100
+      ],
+      "xs": [
+        "220",
+        "504",
+        "1155",
+        "2280"
+      ]
+    },
+    {
+      "A": "25700",
+      "B": "48400",
+      "T": 11,
+      "all_value_rank": 7,
+      "annihilator_dimension": 0,
+      "constraint_rank": 5,
+      "kernel_dimension": 2,
+      "lll_witness": {
+        "DA": "1306074000",
+        "DB": "-5838201600",
+        "Delta": "1114145312752967362560000",
+        "norm_infinity": "156125",
+        "prime_values": [
+          "0",
+          "-73525",
+          "0",
+          "156125",
+          "-60312",
+          "98088",
+          "50820"
+        ]
+      },
+      "mode": "logarithmic",
+      "n": "165110400",
+      "prime_count": 7,
+      "primes": [
+        2,
+        3,
+        5,
+        7,
+        11,
+        19,
+        257
+      ],
+      "projection_rank": 2,
+      "targets": [
+        0,
+        4,
+        25,
+        100
+      ],
+      "xs": [
+        "220",
+        "504",
+        "1155",
+        "2280"
+      ]
+    },
+    {
+      "A": "37200",
+      "B": "57600",
+      "T": 12,
+      "all_value_rank": 7,
+      "annihilator_dimension": 0,
+      "constraint_rank": 5,
+      "kernel_dimension": 2,
+      "lll_witness": {
+        "DA": "3931200",
+        "DB": "2880000",
+        "Delta": "1875994546176000000",
+        "norm_infinity": "14400",
+        "prime_values": [
+          "0",
+          "75",
+          "0",
+          "2501",
+          "7200",
+          "7200",
+          "14400"
+        ]
+      },
+      "mode": "arithmetic",
+      "n": "345945600",
+      "prime_count": 7,
+      "primes": [
+        2,
+        3,
+        5,
+        31,
+        137,
+        149,
+        277
+      ],
+      "projection_rank": 2,
+      "targets": [
+        0,
+        4,
+        25,
+        100
+      ],
+      "xs": [
+        "240",
+        "596",
+        "1385",
+        "2740"
+      ]
+    },
+    {
+      "A": "37200",
+      "B": "57600",
+      "T": 12,
+      "all_value_rank": 7,
+      "annihilator_dimension": 0,
+      "constraint_rank": 5,
+      "kernel_dimension": 2,
+      "lll_witness": {
+        "DA": "-103022647200",
+        "DB": "-458432755200",
+        "Delta": "-4582069884151880404008960000",
+        "norm_infinity": "3979451",
+        "prime_values": [
+          "0",
+          "-3979451",
+          "0",
+          "1210025",
+          "-1402776",
+          "-1805400",
+          "-1462176"
+        ]
+      },
+      "mode": "logarithmic",
+      "n": "345945600",
+      "prime_count": 7,
+      "primes": [
+        2,
+        3,
+        5,
+        31,
+        137,
+        149,
+        277
+      ],
+      "projection_rank": 2,
+      "targets": [
+        0,
+        4,
+        25,
+        100
+      ],
+      "xs": [
+        "240",
+        "596",
+        "1385",
+        "2740"
+      ]
+    },
+    {
+      "A": "52100",
+      "B": "67600",
+      "T": 13,
+      "all_value_rank": 7,
+      "annihilator_dimension": 0,
+      "constraint_rank": 5,
+      "kernel_dimension": 2,
+      "lll_witness": {
+        "DA": "990300",
+        "DB": "53882400",
+        "Delta": "-10852086971082240000",
+        "norm_infinity": "9903",
+        "prime_values": [
+          "0",
+          "9",
+          "0",
+          "5181",
+          "1763",
+          "1781",
+          "9903"
+        ]
+      },
+      "mode": "arithmetic",
+      "n": "678585600",
+      "prime_count": 7,
+      "primes": [
+        2,
+        3,
+        5,
+        13,
+        29,
+        109,
+        521
+      ],
+      "projection_rank": 2,
+      "targets": [
+        0,
+        4,
+        25,
+        100
+      ],
+      "xs": [
+        "260",
+        "696",
+        "1635",
+        "3240"
+      ]
+    },
+    {
+      "A": "52100",
+      "B": "67600",
+      "T": 13,
+      "all_value_rank": 7,
+      "annihilator_dimension": 0,
+      "constraint_rank": 5,
+      "kernel_dimension": 2,
+      "lll_witness": {
+        "DA": "44122708500",
+        "DB": "-140759018400",
+        "Delta": "1820741606192709533698560000",
+        "norm_infinity": "1041117",
+        "prime_values": [
+          "0",
+          "103402",
+          "0",
+          "-1041117",
+          "115648",
+          "282906",
+          "846885"
+        ]
+      },
+      "mode": "logarithmic",
+      "n": "678585600",
+      "prime_count": 7,
+      "primes": [
+        2,
+        3,
+        5,
+        13,
+        29,
+        109,
+        521
+      ],
+      "projection_rank": 2,
+      "targets": [
+        0,
+        4,
+        25,
+        100
+      ],
+      "xs": [
+        "260",
+        "696",
+        "1635",
+        "3240"
+      ]
+    },
+    {
+      "A": "71000",
+      "B": "78400",
+      "T": 14,
+      "all_value_rank": 7,
+      "annihilator_dimension": 0,
+      "constraint_rank": 5,
+      "kernel_dimension": 2,
+      "lll_witness": {
+        "DA": "-65499000",
+        "DB": "436195200",
+        "Delta": "9459550815929303040000",
+        "norm_infinity": "86853",
+        "prime_values": [
+          "0",
+          "-3225",
+          "0",
+          "19473",
+          "67475",
+          "-65499",
+          "86853"
+        ]
+      },
+      "mode": "arithmetic",
+      "n": "1260230400",
+      "prime_count": 7,
+      "primes": [
+        2,
+        3,
+        5,
+        7,
+        67,
+        71,
+        127
+      ],
+      "projection_rank": 2,
+      "targets": [
+        0,
+        4,
+        25,
+        100
+      ],
+      "xs": [
+        "280",
+        "804",
+        "1905",
+        "3780"
+      ]
+    },
+    {
+      "A": "71000",
+      "B": "78400",
+      "T": 14,
+      "all_value_rank": 7,
+      "annihilator_dimension": 0,
+      "constraint_rank": 5,
+      "kernel_dimension": 2,
+      "lll_witness": {
+        "DA": "-238662879000",
+        "DB": "-184373750400",
+        "Delta": "5365780223473804324700160000",
+        "norm_infinity": "3361449",
+        "prime_values": [
+          "0",
+          "-166975",
+          "0",
+          "-1175853",
+          "-1452475",
+          "-3361449",
+          "-1502553"
+        ]
+      },
+      "mode": "logarithmic",
+      "n": "1260230400",
+      "prime_count": 7,
+      "primes": [
+        2,
+        3,
+        5,
+        7,
+        67,
+        71,
+        127
+      ],
+      "projection_rank": 2,
+      "targets": [
+        0,
+        4,
+        25,
+        100
+      ],
+      "xs": [
+        "280",
+        "804",
+        "1905",
+        "3780"
+      ]
+    },
+    {
+      "A": "94548",
+      "B": "90000",
+      "T": 15,
+      "all_value_rank": 7,
+      "annihilator_dimension": 0,
+      "constraint_rank": 5,
+      "kernel_dimension": 2,
+      "lll_witness": {
+        "DA": "391500",
+        "DB": "180000",
+        "Delta": "28526852160000000",
+        "norm_infinity": "24746",
+        "prime_values": [
+          "0",
+          "3",
+          "0",
+          "45",
+          "225",
+          "900",
+          "24746"
+        ]
+      },
+      "mode": "arithmetic",
+      "n": "2234808576",
+      "prime_count": 7,
+      "primes": [
+        2,
+        3,
+        5,
+        23,
+        109,
+        439,
+        7879
+      ],
+      "projection_rank": 2,
+      "targets": [
+        0,
+        4,
+        25,
+        100
+      ],
+      "xs": [
+        "300",
+        "920",
+        "2195",
+        "4360"
+      ]
+    },
+    {
+      "A": "94548",
+      "B": "90000",
+      "T": 15,
+      "all_value_rank": 7,
+      "annihilator_dimension": 0,
+      "constraint_rank": 5,
+      "kernel_dimension": 2,
+      "lll_witness": {
+        "DA": "1320341546700",
+        "DB": "1064284740000",
+        "Delta": "96147060582085761651264000000",
+        "norm_infinity": "8052082",
+        "prime_values": [
+          "0",
+          "5912693",
+          "0",
+          "6868512",
+          "6973650",
+          "6961500",
+          "8052082"
+        ]
+      },
+      "mode": "logarithmic",
+      "n": "2234808576",
+      "prime_count": 7,
+      "primes": [
+        2,
+        3,
+        5,
+        23,
+        109,
+        439,
+        7879
+      ],
+      "projection_rank": 2,
+      "targets": [
+        0,
+        4,
+        25,
+        100
+      ],
+      "xs": [
+        "300",
+        "920",
+        "2195",
+        "4360"
+      ]
+    },
+    {
+      "A": "123440",
+      "B": "102400",
+      "T": 16,
+      "all_value_rank": 6,
+      "annihilator_dimension": 1,
+      "constraint_rank": 5,
+      "kernel_dimension": 2,
+      "lll_witness": {
+        "DA": "2604759120",
+        "DB": "0",
+        "Delta": "2779041821992212234240000",
+        "norm_infinity": "32559489",
+        "prime_values": [
+          "0",
+          "29712",
+          "0",
+          "-297212",
+          "49708",
+          "79072",
+          "32559489"
+        ]
+      },
+      "mode": "arithmetic",
+      "n": "3809332800",
+      "prime_count": 7,
+      "primes": [
+        2,
+        3,
+        5,
+        29,
+        83,
+        167,
+        1543
+      ],
+      "projection_rank": 1,
+      "targets": [
+        0,
+        4,
+        25,
+        100
+      ],
+      "xs": [
+        "320",
+        "1044",
+        "2505",
+        "4980"
+      ]
+    },
+    {
+      "A": "123440",
+      "B": "102400",
+      "T": 16,
+      "all_value_rank": 6,
+      "annihilator_dimension": 1,
+      "constraint_rank": 5,
+      "kernel_dimension": 2,
+      "lll_witness": {
+        "DA": "1615571022065333040",
+        "DB": "0",
+        "Delta": "1069084560317327284801782647240966799360000",
+        "norm_infinity": "13087905233841",
+        "prime_values": [
+          "0",
+          "3544129251203",
+          "0",
+          "-1159209376346",
+          "2970164962057",
+          "2892383041837",
+          "13087905233841"
+        ]
+      },
+      "mode": "logarithmic",
+      "n": "3809332800",
+      "prime_count": 7,
+      "primes": [
+        2,
+        3,
+        5,
+        29,
+        83,
+        167,
+        1543
+      ],
+      "projection_rank": 1,
+      "targets": [
+        0,
+        4,
+        25,
+        100
+      ],
+      "xs": [
+        "320",
+        "1044",
+        "2505",
+        "4980"
+      ]
+    },
+    {
+      "A": "158420",
+      "B": "115600",
+      "T": 17,
+      "all_value_rank": 7,
+      "annihilator_dimension": 0,
+      "constraint_rank": 5,
+      "kernel_dimension": 2,
+      "lll_witness": {
+        "DA": "-434131320",
+        "DB": "-1312046400",
+        "Delta": "-273794153133467473920000",
+        "norm_infinity": "121947",
+        "prime_values": [
+          "0",
+          "-486",
+          "0",
+          "-5488",
+          "-96474",
+          "-57500",
+          "-121947"
+        ]
+      },
+      "mode": "arithmetic",
+      "n": "6274195200",
+      "prime_count": 7,
+      "primes": [
+        2,
+        3,
+        5,
+        7,
+        17,
+        47,
+        89
+      ],
+      "projection_rank": 2,
+      "targets": [
+        0,
+        4,
+        25,
+        100
+      ],
+      "xs": [
+        "340",
+        "1176",
+        "2835",
+        "5640"
+      ]
+    },
+    {
+      "A": "158420",
+      "B": "115600",
+      "T": 17,
+      "all_value_rank": 7,
+      "annihilator_dimension": 0,
+      "constraint_rank": 5,
+      "kernel_dimension": 2,
+      "lll_witness": {
+        "DA": "-735074186280",
+        "DB": "-376598443200",
+        "Delta": "74430374240948729891973120000",
+        "norm_infinity": "2320017",
+        "prime_values": [
+          "0",
+          "-336796",
+          "0",
+          "-962712",
+          "-1628886",
+          "-1979980",
+          "-2320017"
+        ]
+      },
+      "mode": "logarithmic",
+      "n": "6274195200",
+      "prime_count": 7,
+      "primes": [
+        2,
+        3,
+        5,
+        7,
+        17,
+        47,
+        89
+      ],
+      "projection_rank": 2,
+      "targets": [
+        0,
+        4,
+        25,
+        100
+      ],
+      "xs": [
+        "340",
+        "1176",
+        "2835",
+        "5640"
+      ]
+    },
+    {
+      "A": "200280",
+      "B": "129600",
+      "T": 18,
+      "all_value_rank": 7,
+      "annihilator_dimension": 1,
+      "constraint_rank": 5,
+      "kernel_dimension": 3,
+      "lll_witness": {
+        "DA": "-31555840",
+        "DB": "-105926400",
+        "Delta": "-2161602005698437120000",
+        "norm_infinity": "78067",
+        "prime_values": [
+          "0",
+          "-613",
+          "0",
+          "-613",
+          "1198",
+          "-747",
+          "-25304",
+          "78067"
+        ]
+      },
+      "mode": "arithmetic",
+      "n": "10027987200",
+      "prime_count": 8,
+      "primes": [
+        2,
+        3,
+        5,
+        7,
+        13,
+        47,
+        317,
+        1669
+      ],
+      "projection_rank": 2,
+      "targets": [
+        0,
+        4,
+        25,
+        100
+      ],
+      "xs": [
+        "360",
+        "1316",
+        "3185",
+        "6340"
+      ]
+    },
+    {
+      "A": "200280",
+      "B": "129600",
+      "T": 18,
+      "all_value_rank": 7,
+      "annihilator_dimension": 1,
+      "constraint_rank": 5,
+      "kernel_dimension": 3,
+      "lll_witness": {
+        "DA": "2095963847040",
+        "DB": "1280861164800",
+        "Delta": "126648499563185244704317440000",
+        "norm_infinity": "7994371",
+        "prime_values": [
+          "0",
+          "2470797",
+          "0",
+          "2611308",
+          "5928",
+          "2599452",
+          "5230344",
+          "7994371"
+        ]
+      },
+      "mode": "logarithmic",
+      "n": "10027987200",
+      "prime_count": 8,
+      "primes": [
+        2,
+        3,
+        5,
+        7,
+        13,
+        47,
+        317,
+        1669
+      ],
+      "projection_rank": 2,
+      "targets": [
+        0,
+        4,
+        25,
+        100
+      ],
+      "xs": [
+        "360",
+        "1316",
+        "3185",
+        "6340"
+      ]
+    },
+    {
+      "A": "249860",
+      "B": "144400",
+      "T": 19,
+      "all_value_rank": 7,
+      "annihilator_dimension": 2,
+      "constraint_rank": 5,
+      "kernel_dimension": 4,
+      "lll_witness": {
+        "DA": "-11279040",
+        "DB": "31555200",
+        "Delta": "429194438757918720000",
+        "norm_infinity": "2076",
+        "prime_values": [
+          "0",
+          "-36",
+          "0",
+          "-352",
+          "2076",
+          "-280",
+          "-601",
+          "-103",
+          "232"
+        ]
+      },
+      "mode": "arithmetic",
+      "n": "15607468800",
+      "prime_count": 9,
+      "primes": [
+        2,
+        3,
+        5,
+        13,
+        19,
+        31,
+        59,
+        61,
+        79
+      ],
+      "projection_rank": 2,
+      "targets": [
+        0,
+        4,
+        25,
+        100
+      ],
+      "xs": [
+        "380",
+        "1464",
+        "3555",
+        "7080"
+      ]
+    },
+    {
+      "A": "249860",
+      "B": "144400",
+      "T": 19,
+      "all_value_rank": 7,
+      "annihilator_dimension": 2,
+      "constraint_rank": 5,
+      "kernel_dimension": 4,
+      "lll_witness": {
+        "DA": "-2292078466860",
+        "DB": "911138296800",
+        "Delta": "5121724844441655762398968320000",
+        "norm_infinity": "3669380",
+        "prime_values": [
+          "0",
+          "-2517816",
+          "0",
+          "-1834691",
+          "3154911",
+          "-3669380",
+          "-2045693",
+          "-1547299",
+          "537588"
+        ]
+      },
+      "mode": "logarithmic",
+      "n": "15607468800",
+      "prime_count": 9,
+      "primes": [
+        2,
+        3,
+        5,
+        13,
+        19,
+        31,
+        59,
+        61,
+        79
+      ],
+      "projection_rank": 2,
+      "targets": [
+        0,
+        4,
+        25,
+        100
+      ],
+      "xs": [
+        "380",
+        "1464",
+        "3555",
+        "7080"
+      ]
+    },
+    {
+      "A": "308048",
+      "B": "160000",
+      "T": 20,
+      "all_value_rank": 6,
+      "annihilator_dimension": 1,
+      "constraint_rank": 5,
+      "kernel_dimension": 2,
+      "lll_witness": {
+        "DA": "90418453200",
+        "DB": "0",
+        "Delta": "5232317874611577753600000000",
+        "norm_infinity": "29138461",
+        "prime_values": [
+          "0",
+          "103359",
+          "0",
+          "3815475",
+          "14659357",
+          "29138461",
+          "33450"
+        ]
+      },
+      "mode": "arithmetic",
+      "n": "23723352576",
+      "prime_count": 7,
+      "primes": [
+        2,
+        3,
+        5,
+        13,
+        131,
+        263,
+        1481
+      ],
+      "projection_rank": 1,
+      "targets": [
+        0,
+        4,
+        25,
+        100
+      ],
+      "xs": [
+        "400",
+        "1620",
+        "3945",
+        "7860"
+      ]
+    },
+    {
+      "A": "308048",
+      "B": "160000",
+      "T": 20,
+      "all_value_rank": 6,
+      "annihilator_dimension": 1,
+      "constraint_rank": 5,
+      "kernel_dimension": 2,
+      "lll_witness": {
+        "DA": "59976694696821598800",
+        "DB": "0",
+        "Delta": "2302210500323678779646127970680423321600000000",
+        "norm_infinity": "97349592753113",
+        "prime_values": [
+          "0",
+          "22853488300877",
+          "0",
+          "97349592753112",
+          "74228225884423",
+          "73491365441923",
+          "97349592753113"
+        ]
+      },
+      "mode": "logarithmic",
+      "n": "23723352576",
+      "prime_count": 7,
+      "primes": [
+        2,
+        3,
+        5,
+        13,
+        131,
+        263,
+        1481
+      ],
+      "projection_rank": 1,
+      "targets": [
+        0,
+        4,
+        25,
+        100
+      ],
+      "xs": [
+        "400",
+        "1620",
+        "3945",
+        "7860"
+      ]
+    },
+    {
+      "A": "375780",
+      "B": "176400",
+      "T": 21,
+      "all_value_rank": 7,
+      "annihilator_dimension": 2,
+      "constraint_rank": 5,
+      "kernel_dimension": 4,
+      "lll_witness": {
+        "DA": "7646940",
+        "DB": "1764000",
+        "Delta": "20984561387112960000",
+        "norm_infinity": "2205",
+        "prime_values": [
+          "0",
+          "60",
+          "0",
+          "-105",
+          "133",
+          "780",
+          "-7",
+          "2205",
+          "2189"
+        ]
+      },
+      "mode": "arithmetic",
+      "n": "35302608000",
+      "prime_count": 9,
+      "primes": [
+        2,
+        3,
+        5,
+        7,
+        13,
+        31,
+        67,
+        223,
+        6263
+      ],
+      "projection_rank": 2,
+      "targets": [
+        0,
+        4,
+        25,
+        100
+      ],
+      "xs": [
+        "420",
+        "1784",
+        "4355",
+        "8680"
+      ]
+    },
+    {
+      "A": "375780",
+      "B": "176400",
+      "T": 21,
+      "all_value_rank": 7,
+      "annihilator_dimension": 2,
+      "constraint_rank": 5,
+      "kernel_dimension": 4,
+      "lll_witness": {
+        "DA": "8200843097160",
+        "DB": "3162590222400",
+        "Delta": "8469531369867406028741591040000",
+        "norm_infinity": "14611951",
+        "prime_values": [
+          "0",
+          "7211571",
+          "0",
+          "1752687",
+          "5446644",
+          "9153066",
+          "5446644",
+          "10803765",
+          "14611951"
+        ]
+      },
+      "mode": "logarithmic",
+      "n": "35302608000",
+      "prime_count": 9,
+      "primes": [
+        2,
+        3,
+        5,
+        7,
+        13,
+        31,
+        67,
+        223,
+        6263
+      ],
+      "projection_rank": 2,
+      "targets": [
+        0,
+        4,
+        25,
+        100
+      ],
+      "xs": [
+        "420",
+        "1784",
+        "4355",
+        "8680"
+      ]
+    },
+    {
+      "A": "454040",
+      "B": "193600",
+      "T": 22,
+      "all_value_rank": 7,
+      "annihilator_dimension": 1,
+      "constraint_rank": 5,
+      "kernel_dimension": 3,
+      "lll_witness": {
+        "DA": "3990360",
+        "DB": "-873628800",
+        "Delta": "6344397400220098560000",
+        "norm_infinity": "99759",
+        "prime_values": [
+          "0",
+          "-81",
+          "0",
+          "-24819",
+          "65788",
+          "2840",
+          "-13529",
+          "99759"
+        ]
+      },
+      "mode": "arithmetic",
+      "n": "51538032000",
+      "prime_count": 8,
+      "primes": [
+        2,
+        3,
+        5,
+        11,
+        29,
+        53,
+        163,
+        11351
+      ],
+      "projection_rank": 2,
+      "targets": [
+        0,
+        4,
+        25,
+        100
+      ],
+      "xs": [
+        "440",
+        "1956",
+        "4785",
+        "9540"
+      ]
+    },
+    {
+      "A": "454040",
+      "B": "193600",
+      "T": 22,
+      "all_value_rank": 7,
+      "annihilator_dimension": 1,
+      "constraint_rank": 5,
+      "kernel_dimension": 3,
+      "lll_witness": {
+        "DA": "-5888399810040",
+        "DB": "-6417722678400",
+        "Delta": "-41781891105408110023284572160000",
+        "norm_infinity": "16574697",
+        "prime_values": [
+          "0",
+          "-1428616",
+          "0",
+          "-16574697",
+          "11433721",
+          "-3647970",
+          "-5566394",
+          "-12968901"
+        ]
+      },
+      "mode": "logarithmic",
+      "n": "51538032000",
+      "prime_count": 8,
+      "primes": [
+        2,
+        3,
+        5,
+        11,
+        29,
+        53,
+        163,
+        11351
+      ],
+      "projection_rank": 2,
+      "targets": [
+        0,
+        4,
+        25,
+        100
+      ],
+      "xs": [
+        "440",
+        "1956",
+        "4785",
+        "9540"
+      ]
+    },
+    {
+      "A": "543860",
+      "B": "211600",
+      "T": 23,
+      "all_value_rank": 7,
+      "annihilator_dimension": 2,
+      "constraint_rank": 5,
+      "kernel_dimension": 4,
+      "lll_witness": {
+        "DA": "4318020",
+        "DB": "828000",
+        "Delta": "8003484470684160000",
+        "norm_infinity": "522",
+        "prime_values": [
+          "0",
+          "12",
+          "0",
+          "45",
+          "-117",
+          "522",
+          "-11",
+          "-16",
+          "225"
+        ]
+      },
+      "mode": "arithmetic",
+      "n": "73945872000",
+      "prime_count": 9,
+      "primes": [
+        2,
+        3,
+        5,
+        23,
+        29,
+        71,
+        89,
+        349,
+        383
+      ],
+      "projection_rank": 2,
+      "targets": [
+        0,
+        4,
+        25,
+        100
+      ],
+      "xs": [
+        "460",
+        "2136",
+        "5235",
+        "10440"
+      ]
+    },
+    {
+      "A": "543860",
+      "B": "211600",
+      "T": 23,
+      "all_value_rank": 7,
+      "annihilator_dimension": 2,
+      "constraint_rank": 5,
+      "kernel_dimension": 4,
+      "lll_witness": {
+        "DA": "665536166220",
+        "DB": "-6520758280800",
+        "Delta": "9815921100395900413114083840000",
+        "norm_infinity": "15408219",
+        "prime_values": [
+          "0",
+          "216921",
+          "0",
+          "-15408219",
+          "146864",
+          "611864",
+          "-348041",
+          "271235",
+          "611863"
+        ]
+      },
+      "mode": "logarithmic",
+      "n": "73945872000",
+      "prime_count": 9,
+      "primes": [
+        2,
+        3,
+        5,
+        23,
+        29,
+        71,
+        89,
+        349,
+        383
+      ],
+      "projection_rank": 2,
+      "targets": [
+        0,
+        4,
+        25,
+        100
+      ],
+      "xs": [
+        "460",
+        "2136",
+        "5235",
+        "10440"
+      ]
+    },
+    {
+      "A": "646320",
+      "B": "230400",
+      "T": 24,
+      "all_value_rank": 7,
+      "annihilator_dimension": 1,
+      "constraint_rank": 5,
+      "kernel_dimension": 3,
+      "lll_witness": {
+        "DA": "-305313680",
+        "DB": "-205363200",
+        "Delta": "-76189242171093811200000",
+        "norm_infinity": "134596",
+        "prime_values": [
+          "0",
+          "-1337",
+          "0",
+          "-1675",
+          "-485",
+          "263",
+          "-134596",
+          "-71960"
+        ]
+      },
+      "mode": "arithmetic",
+      "n": "104432328000",
+      "prime_count": 8,
+      "primes": [
+        2,
+        3,
+        5,
+        7,
+        83,
+        163,
+        569,
+        2693
+      ],
+      "projection_rank": 2,
+      "targets": [
+        0,
+        4,
+        25,
+        100
+      ],
+      "xs": [
+        "480",
+        "2324",
+        "5705",
+        "11380"
+      ]
+    },
+    {
+      "A": "646320",
+      "B": "230400",
+      "T": 24,
+      "all_value_rank": 7,
+      "annihilator_dimension": 1,
+      "constraint_rank": 5,
+      "kernel_dimension": 3,
+      "lll_witness": {
+        "DA": "79041897649680",
+        "DB": "52392130560000",
+        "Delta": "-4948282025997765554534895452160000",
+        "norm_infinity": "113698200",
+        "prime_values": [
+          "0",
+          "113698200",
+          "0",
+          "41635900",
+          "21753320",
+          "19882580",
+          "61236420",
+          "8597099"
+        ]
+      },
+      "mode": "logarithmic",
+      "n": "104432328000",
+      "prime_count": 8,
+      "primes": [
+        2,
+        3,
+        5,
+        7,
+        83,
+        163,
+        569,
+        2693
+      ],
+      "projection_rank": 2,
+      "targets": [
+        0,
+        4,
+        25,
+        100
+      ],
+      "xs": [
+        "480",
+        "2324",
+        "5705",
+        "11380"
+      ]
+    },
+    {
+      "A": "762548",
+      "B": "250000",
+      "T": 25,
+      "all_value_rank": 6,
+      "annihilator_dimension": 2,
+      "constraint_rank": 5,
+      "kernel_dimension": 3,
+      "lll_witness": {
+        "DA": "1378263600",
+        "DB": "0",
+        "Delta": "1899610551084960000000000",
+        "norm_infinity": "436794",
+        "prime_values": [
+          "0",
+          "2004",
+          "0",
+          "-3275",
+          "41163",
+          "24121",
+          "436794",
+          "329442"
+        ]
+      },
+      "mode": "arithmetic",
+      "n": "145369800576",
+      "prime_count": 8,
+      "primes": [
+        2,
+        3,
+        5,
+        7,
+        59,
+        103,
+        379,
+        503
+      ],
+      "projection_rank": 1,
+      "targets": [
+        0,
+        4,
+        25,
+        100
+      ],
+      "xs": [
+        "500",
+        "2520",
+        "6195",
+        "12360"
+      ]
+    },
+    {
+      "A": "762548",
+      "B": "250000",
+      "T": 25,
+      "all_value_rank": 6,
+      "annihilator_dimension": 2,
+      "constraint_rank": 5,
+      "kernel_dimension": 3,
+      "lll_witness": {
+        "DA": "11177038784789614800",
+        "DB": "0",
+        "Delta": "124926195996691309144664297932379040000000000",
+        "norm_infinity": "7328744410050",
+        "prime_values": [
+          "0",
+          "3022288516778",
+          "0",
+          "995633841217",
+          "3262962200805",
+          "4293983035147",
+          "7328744410050",
+          "7328744410050"
+        ]
+      },
+      "mode": "logarithmic",
+      "n": "145369800576",
+      "prime_count": 8,
+      "primes": [
+        2,
+        3,
+        5,
+        7,
+        59,
+        103,
+        379,
+        503
+      ],
+      "projection_rank": 1,
+      "targets": [
+        0,
+        4,
+        25,
+        100
+      ],
+      "xs": [
+        "500",
+        "2520",
+        "6195",
+        "12360"
+      ]
+    },
+    {
+      "A": "893720",
+      "B": "270400",
+      "T": 26,
+      "all_value_rank": 7,
+      "annihilator_dimension": 1,
+      "constraint_rank": 5,
+      "kernel_dimension": 3,
+      "lll_witness": {
+        "DA": "534600",
+        "DB": "731203200",
+        "Delta": "-1396581215348367360000",
+        "norm_infinity": "17577",
+        "prime_values": [
+          "0",
+          "48",
+          "0",
+          "17577",
+          "-3512",
+          "-3046",
+          "7618",
+          "13365"
+        ]
+      },
+      "mode": "arithmetic",
+      "n": "199683792000",
+      "prime_count": 8,
+      "primes": [
+        2,
+        3,
+        5,
+        13,
+        149,
+        223,
+        227,
+        22343
+      ],
+      "projection_rank": 2,
+      "targets": [
+        0,
+        4,
+        25,
+        100
+      ],
+      "xs": [
+        "520",
+        "2724",
+        "6705",
+        "13380"
+      ]
+    },
+    {
+      "A": "893720",
+      "B": "270400",
+      "T": 26,
+      "all_value_rank": 7,
+      "annihilator_dimension": 1,
+      "constraint_rank": 5,
+      "kernel_dimension": 3,
+      "lll_witness": {
+        "DA": "46824654979320",
+        "DB": "38551184880000",
+        "Delta": "-4081718343448851708519224156160000",
+        "norm_infinity": "71285475",
+        "prime_values": [
+          "0",
+          "15291043",
+          "0",
+          "71285475",
+          "-4114766",
+          "10972087",
+          "12548487",
+          "52392981"
+        ]
+      },
+      "mode": "logarithmic",
+      "n": "199683792000",
+      "prime_count": 8,
+      "primes": [
+        2,
+        3,
+        5,
+        13,
+        149,
+        223,
+        227,
+        22343
+      ],
+      "projection_rank": 2,
+      "targets": [
+        0,
+        4,
+        25,
+        100
+      ],
+      "xs": [
+        "520",
+        "2724",
+        "6705",
+        "13380"
+      ]
+    },
+    {
+      "A": "1041060",
+      "B": "291600",
+      "T": 27,
+      "all_value_rank": 7,
+      "annihilator_dimension": 0,
+      "constraint_rank": 5,
+      "kernel_dimension": 2,
+      "lll_witness": {
+        "DA": "2113417000",
+        "DB": "3693988800",
+        "Delta": "-27300190638514525378560000",
+        "norm_infinity": "1511608",
+        "prime_values": [
+          "0",
+          "6334",
+          "0",
+          "9713",
+          "438550",
+          "1511608",
+          "-1410128"
+        ]
+      },
+      "mode": "arithmetic",
+      "n": "270951408000",
+      "prime_count": 7,
+      "primes": [
+        2,
+        3,
+        5,
+        19,
+        367,
+        1447,
+        17351
+      ],
+      "projection_rank": 2,
+      "targets": [
+        0,
+        4,
+        25,
+        100
+      ],
+      "xs": [
+        "540",
+        "2936",
+        "7235",
+        "14440"
+      ]
+    },
+    {
+      "A": "1041060",
+      "B": "291600",
+      "T": 27,
+      "all_value_rank": 7,
+      "annihilator_dimension": 0,
+      "constraint_rank": 5,
+      "kernel_dimension": 2,
+      "lll_witness": {
+        "DA": "63184945268700",
+        "DB": "182623911098400",
+        "Delta": "-43394810521129330668987713840640000",
+        "norm_infinity": "104380379",
+        "prime_values": [
+          "0",
+          "104380379",
+          "0",
+          "15370236",
+          "39912750",
+          "31921452",
+          "-43687484"
+        ]
+      },
+      "mode": "logarithmic",
+      "n": "270951408000",
+      "prime_count": 7,
+      "primes": [
+        2,
+        3,
+        5,
+        19,
+        367,
+        1447,
+        17351
+      ],
+      "projection_rank": 2,
+      "targets": [
+        0,
+        4,
+        25,
+        100
+      ],
+      "xs": [
+        "540",
+        "2936",
+        "7235",
+        "14440"
+      ]
+    },
+    {
+      "A": "1205840",
+      "B": "313600",
+      "T": 28,
+      "all_value_rank": 7,
+      "annihilator_dimension": 1,
+      "constraint_rank": 5,
+      "kernel_dimension": 3,
+      "lll_witness": {
+        "DA": "-10602480",
+        "DB": "3276672000",
+        "Delta": "167719370026668687360000",
+        "norm_infinity": "194246",
+        "prime_values": [
+          "0",
+          "84",
+          "0",
+          "36570",
+          "-194246",
+          "-5768",
+          "34776",
+          "-132531"
+        ]
+      },
+      "mode": "arithmetic",
+      "n": "363512448000",
+      "prime_count": 8,
+      "primes": [
+        2,
+        3,
+        5,
+        7,
+        37,
+        173,
+        263,
+        15073
+      ],
+      "projection_rank": 2,
+      "targets": [
+        0,
+        4,
+        25,
+        100
+      ],
+      "xs": [
+        "560",
+        "3156",
+        "7785",
+        "15540"
+      ]
+    },
+    {
+      "A": "1205840",
+      "B": "313600",
+      "T": 28,
+      "all_value_rank": 7,
+      "annihilator_dimension": 1,
+      "constraint_rank": 5,
+      "kernel_dimension": 3,
+      "lll_witness": {
+        "DA": "-116872365393840",
+        "DB": "-15110834188800",
+        "Delta": "8615796172197453189646687272960000",
+        "norm_infinity": "96921951",
+        "prime_values": [
+          "0",
+          "-24099603",
+          "0",
+          "-24092529",
+          "-235192",
+          "-135178",
+          "-23594057",
+          "-96921951"
+        ]
+      },
+      "mode": "logarithmic",
+      "n": "363512448000",
+      "prime_count": 8,
+      "primes": [
+        2,
+        3,
+        5,
+        7,
+        37,
+        173,
+        263,
+        15073
+      ],
+      "projection_rank": 2,
+      "targets": [
+        0,
+        4,
+        25,
+        100
+      ],
+      "xs": [
+        "560",
+        "3156",
+        "7785",
+        "15540"
+      ]
+    },
+    {
+      "A": "1389380",
+      "B": "336400",
+      "T": 29,
+      "all_value_rank": 7,
+      "annihilator_dimension": 2,
+      "constraint_rank": 5,
+      "kernel_dimension": 4,
+      "lll_witness": {
+        "DA": "8701740",
+        "DB": "1044000",
+        "Delta": "51401270324943360000",
+        "norm_infinity": "703",
+        "prime_values": [
+          "0",
+          "9",
+          "0",
+          "45",
+          "-137",
+          "703",
+          "18",
+          "398",
+          "69"
+        ]
+      },
+      "mode": "arithmetic",
+      "n": "482594112000",
+      "prime_count": 9,
+      "primes": [
+        2,
+        3,
+        5,
+        29,
+        47,
+        127,
+        139,
+        547,
+        557
+      ],
+      "projection_rank": 2,
+      "targets": [
+        0,
+        4,
+        25,
+        100
+      ],
+      "xs": [
+        "580",
+        "3384",
+        "8355",
+        "16680"
+      ]
+    },
+    {
+      "A": "1389380",
+      "B": "336400",
+      "T": 29,
+      "all_value_rank": 7,
+      "annihilator_dimension": 2,
+      "constraint_rank": 5,
+      "kernel_dimension": 4,
+      "lll_witness": {
+        "DA": "40089924953340",
+        "DB": "-23388413858400",
+        "Delta": "7373603368356626617773156887040000",
+        "norm_infinity": "34762803",
+        "prime_values": [
+          "0",
+          "7788834",
+          "0",
+          "-34762803",
+          "-2595433",
+          "14427272",
+          "6578443",
+          "14427271",
+          "6401258"
+        ]
+      },
+      "mode": "logarithmic",
+      "n": "482594112000",
+      "prime_count": 9,
+      "primes": [
+        2,
+        3,
+        5,
+        29,
+        47,
+        127,
+        139,
+        547,
+        557
+      ],
+      "projection_rank": 2,
+      "targets": [
+        0,
+        4,
+        25,
+        100
+      ],
+      "xs": [
+        "580",
+        "3384",
+        "8355",
+        "16680"
+      ]
+    },
+    {
+      "A": "1593048",
+      "B": "360000",
+      "T": 30,
+      "all_value_rank": 7,
+      "annihilator_dimension": 1,
+      "constraint_rank": 5,
+      "kernel_dimension": 3,
+      "lll_witness": {
+        "DA": "-6426000",
+        "DB": "-720000",
+        "Delta": "29980257788160000000",
+        "norm_infinity": "201373",
+        "prime_values": [
+          "0",
+          "-3",
+          "0",
+          "-29",
+          "-23",
+          "-360",
+          "-3600",
+          "-201373"
+        ]
+      },
+      "mode": "arithmetic",
+      "n": "634450392576",
+      "prime_count": 8,
+      "primes": [
+        2,
+        3,
+        5,
+        19,
+        47,
+        181,
+        1789,
+        66377
+      ],
+      "projection_rank": 2,
+      "targets": [
+        0,
+        4,
+        25,
+        100
+      ],
+      "xs": [
+        "600",
+        "3620",
+        "8945",
+        "17860"
+      ]
+    },
+    {
+      "A": "1593048",
+      "B": "360000",
+      "T": 30,
+      "all_value_rank": 7,
+      "annihilator_dimension": 1,
+      "constraint_rank": 5,
+      "kernel_dimension": 3,
+      "lll_witness": {
+        "DA": "39038716547400",
+        "DB": "300494836800000",
+        "Delta": "-72557074773473599319042615040000000",
+        "norm_infinity": "417353940",
+        "prime_values": [
+          "0",
+          "417353940",
+          "0",
+          "6354825",
+          "6354825",
+          "23381634",
+          "14075400",
+          "-392848265"
+        ]
+      },
+      "mode": "logarithmic",
+      "n": "634450392576",
+      "prime_count": 8,
+      "primes": [
+        2,
+        3,
+        5,
+        19,
+        47,
+        181,
+        1789,
+        66377
+      ],
+      "projection_rank": 2,
+      "targets": [
+        0,
+        4,
+        25,
+        100
+      ],
+      "xs": [
+        "600",
+        "3620",
+        "8945",
+        "17860"
+      ]
+    },
+    {
+      "A": "1818260",
+      "B": "384400",
+      "T": 31,
+      "all_value_rank": 7,
+      "annihilator_dimension": 3,
+      "constraint_rank": 5,
+      "kernel_dimension": 5,
+      "lll_witness": {
+        "DA": "-59491140",
+        "DB": "28941600",
+        "Delta": "17964361394089044480000",
+        "norm_infinity": "5720",
+        "prime_values": [
+          "0",
+          "-24",
+          "0",
+          "-36",
+          "28",
+          "-42",
+          "1167",
+          "-16",
+          "-5720",
+          "-3073"
+        ]
+      },
+      "mode": "arithmetic",
+      "n": "826517260800",
+      "prime_count": 10,
+      "primes": [
+        2,
+        3,
+        5,
+        7,
+        13,
+        23,
+        31,
+        53,
+        229,
+        397
+      ],
+      "projection_rank": 2,
+      "targets": [
+        0,
+        4,
+        25,
+        100
+      ],
+      "xs": [
+        "620",
+        "3864",
+        "9555",
+        "19080"
+      ]
+    },
+    {
+      "A": "1818260",
+      "B": "384400",
+      "T": 31,
+      "all_value_rank": 7,
+      "annihilator_dimension": 3,
+      "constraint_rank": 5,
+      "kernel_dimension": 5,
+      "lll_witness": {
+        "DA": "-76906185005580",
+        "DB": "27580081116000",
+        "Delta": "24520921310069725368523353315840000",
+        "norm_infinity": "35874195",
+        "prime_values": [
+          "0",
+          "-9457288",
+          "0",
+          "-5520738",
+          "-409296",
+          "-4702144",
+          "35874195",
+          "-2172924",
+          "-21148292",
+          "-21148291"
+        ]
+      },
+      "mode": "logarithmic",
+      "n": "826517260800",
+      "prime_count": 10,
+      "primes": [
+        2,
+        3,
+        5,
+        7,
+        13,
+        23,
+        31,
+        53,
+        229,
+        397
+      ],
+      "projection_rank": 2,
+      "targets": [
+        0,
+        4,
+        25,
+        100
+      ],
+      "xs": [
+        "620",
+        "3864",
+        "9555",
+        "19080"
+      ]
+    },
+    {
+      "A": "3707300",
+      "B": "547600",
+      "T": 37,
+      "all_value_rank": 7,
+      "annihilator_dimension": 2,
+      "constraint_rank": 5,
+      "kernel_dimension": 4,
+      "lll_witness": {
+        "DA": "272027700",
+        "DB": "19980000",
+        "Delta": "81489178065969216000000",
+        "norm_infinity": "7969",
+        "prime_values": [
+          "0",
+          "75",
+          "0",
+          "675",
+          "-3875",
+          "7969",
+          "2650",
+          "2600",
+          "3550"
+        ]
+      },
+      "mode": "arithmetic",
+      "n": "3436018185600",
+      "prime_count": 9,
+      "primes": [
+        2,
+        3,
+        5,
+        37,
+        101,
+        131,
+        227,
+        229,
+        283
+      ],
+      "projection_rank": 2,
+      "targets": [
+        0,
+        4,
+        25,
+        100
+      ],
+      "xs": [
+        "740",
+        "5496",
+        "13635",
+        "27240"
+      ]
+    },
+    {
+      "A": "3707300",
+      "B": "547600",
+      "T": 37,
+      "all_value_rank": 7,
+      "annihilator_dimension": 2,
+      "constraint_rank": 5,
+      "kernel_dimension": 4,
+      "lll_witness": {
+        "DA": "274904684619900",
+        "DB": "220714474279200",
+        "Delta": "-734234038216935813070243673679360000",
+        "norm_infinity": "201528921",
+        "prime_values": [
+          "0",
+          "15827969",
+          "0",
+          "201528921",
+          "-9923511",
+          "37076132",
+          "21369027",
+          "24229481",
+          "37076131"
+        ]
+      },
+      "mode": "logarithmic",
+      "n": "3436018185600",
+      "prime_count": 9,
+      "primes": [
+        2,
+        3,
+        5,
+        37,
+        101,
+        131,
+        227,
+        229,
+        283
+      ],
+      "projection_rank": 2,
+      "targets": [
+        0,
+        4,
+        25,
+        100
+      ],
+      "xs": [
+        "740",
+        "5496",
+        "13635",
+        "27240"
+      ]
+    },
+    {
+      "A": "11457620",
+      "B": "960400",
+      "T": 49,
+      "all_value_rank": 7,
+      "annihilator_dimension": 1,
+      "constraint_rank": 5,
+      "kernel_dimension": 3,
+      "lll_witness": {
+        "DA": "19369560",
+        "DB": "84550872000",
+        "Delta": "-75048591379232141475840000",
+        "norm_infinity": "968478",
+        "prime_values": [
+          "0",
+          "273",
+          "0",
+          "154065",
+          "-421268",
+          "146874",
+          "-26327",
+          "968478"
+        ]
+      },
+      "mode": "arithmetic",
+      "n": "32819263776000",
+      "prime_count": 8,
+      "primes": [
+        2,
+        3,
+        5,
+        7,
+        19,
+        401,
+        1597,
+        572881
+      ],
+      "projection_rank": 2,
+      "targets": [
+        0,
+        4,
+        25,
+        100
+      ],
+      "xs": [
+        "980",
+        "9624",
+        "23955",
+        "47880"
+      ]
+    },
+    {
+      "A": "11457620",
+      "B": "960400",
+      "T": 49,
+      "all_value_rank": 7,
+      "annihilator_dimension": 1,
+      "constraint_rank": 5,
+      "kernel_dimension": 3,
+      "lll_witness": {
+        "DA": "4900407552111960",
+        "DB": "-2331007396401600",
+        "Delta": "615768525256524975624684288786278400000",
+        "norm_infinity": "606780351",
+        "prime_values": [
+          "0",
+          "292938542",
+          "0",
+          "-606780351",
+          "234153625",
+          "-93890252",
+          "-81478454",
+          "427698558"
+        ]
+      },
+      "mode": "logarithmic",
+      "n": "32819263776000",
+      "prime_count": 8,
+      "primes": [
+        2,
+        3,
+        5,
+        7,
+        19,
+        401,
+        1597,
+        572881
+      ],
+      "projection_rank": 2,
+      "targets": [
+        0,
+        4,
+        25,
+        100
+      ],
+      "xs": [
+        "980",
+        "9624",
+        "23955",
+        "47880"
+      ]
+    },
+    {
+      "A": "33431600",
+      "B": "1638400",
+      "T": 64,
+      "all_value_rank": 6,
+      "annihilator_dimension": 2,
+      "constraint_rank": 5,
+      "kernel_dimension": 3,
+      "lll_witness": {
+        "DA": "-493873556432400",
+        "DB": "0",
+        "Delta": "1598495717740950240727988699136000000",
+        "norm_infinity": "1234683891081",
+        "prime_values": [
+          "0",
+          "-20699844",
+          "0",
+          "-10177512",
+          "-6279728",
+          "2042290592",
+          "-603403784",
+          "-1234683891081"
+        ]
+      },
+      "mode": "arithmetic",
+      "n": "279417969230400",
+      "prime_count": 8,
+      "primes": [
+        2,
+        3,
+        5,
+        29,
+        47,
+        101,
+        1367,
+        83579
+      ],
+      "projection_rank": 1,
+      "targets": [
+        0,
+        4,
+        25,
+        100
+      ],
+      "xs": [
+        "1280",
+        "16404",
+        "40905",
+        "81780"
+      ]
+    },
+    {
+      "A": "33431600",
+      "B": "1638400",
+      "T": 64,
+      "all_value_rank": 6,
+      "annihilator_dimension": 2,
+      "constraint_rank": 5,
+      "kernel_dimension": 3,
+      "lll_witness": {
+        "DA": "7767811678724975316728631600",
+        "DB": "0",
+        "Delta": "395437003742485670445832049844194045496171398486547234816000000",
+        "norm_infinity": "232349384376607022001",
+        "prime_values": [
+          "0",
+          "34474807295684484068",
+          "0",
+          "40835625515430832916",
+          "40835625515430832916",
+          "-21838337532211560672",
+          "80992531909099893832",
+          "232349384376607022001"
+        ]
+      },
+      "mode": "logarithmic",
+      "n": "279417969230400",
+      "prime_count": 8,
+      "primes": [
+        2,
+        3,
+        5,
+        29,
+        47,
+        101,
+        1367,
+        83579
+      ],
+      "projection_rank": 1,
+      "targets": [
+        0,
+        4,
+        25,
+        100
+      ],
+      "xs": [
+        "1280",
+        "16404",
+        "40905",
+        "81780"
+      ]
+    },
+    {
+      "A": "199700048",
+      "B": "4000000",
+      "T": 100,
+      "all_value_rank": 6,
+      "annihilator_dimension": 2,
+      "constraint_rank": 5,
+      "kernel_dimension": 3,
+      "lll_witness": {
+        "DA": "-159879961630800",
+        "DB": "0",
+        "Delta": "408985634097057283128138240000000000",
+        "norm_infinity": "9992497601925",
+        "prime_values": [
+          "0",
+          "-816378",
+          "0",
+          "-1795574",
+          "-1424076",
+          "320072892",
+          "-426814594",
+          "-9992497601925"
+        ]
+      },
+      "mode": "arithmetic",
+      "n": "9970027291800576",
+      "prime_count": 8,
+      "primes": [
+        2,
+        3,
+        5,
+        23,
+        29,
+        2221,
+        3331,
+        12481253
+      ],
+      "projection_rank": 1,
+      "targets": [
+        0,
+        4,
+        25,
+        100
+      ],
+      "xs": [
+        "2000",
+        "40020",
+        "99945",
+        "199860"
+      ]
+    },
+    {
+      "A": "199700048",
+      "B": "4000000",
+      "T": 100,
+      "all_value_rank": 6,
+      "annihilator_dimension": 2,
+      "constraint_rank": 5,
+      "kernel_dimension": 3,
+      "lll_witness": {
+        "DA": "9846938990221447735754098750800",
+        "DB": "0",
+        "Delta": "1551395319634294156591000690924739912483690300831329928010240000000000",
+        "norm_infinity": "49308646086161420130225",
+        "prime_values": [
+          "0",
+          "13267249246391686339178",
+          "0",
+          "5662749666198000308165",
+          "5662749666198000308165",
+          "-1890049578369694903556",
+          "11384598736933075838122",
+          "49308646086161420130225"
+        ]
+      },
+      "mode": "logarithmic",
+      "n": "9970027291800576",
+      "prime_count": 8,
+      "primes": [
+        2,
+        3,
+        5,
+        23,
+        29,
+        2221,
+        3331,
+        12481253
+      ],
+      "projection_rank": 1,
+      "targets": [
+        0,
+        4,
+        25,
+        100
+      ],
+      "xs": [
+        "2000",
+        "40020",
+        "99945",
+        "199860"
+      ]
+    },
+    {
+      "A": "207814820",
+      "B": "4080400",
+      "T": 101,
+      "all_value_rank": 7,
+      "annihilator_dimension": 1,
+      "constraint_rank": 5,
+      "kernel_dimension": 3,
+      "lll_witness": {
+        "DA": "1456200",
+        "DB": "11892628800",
+        "Delta": "-14395610452771878543360000",
+        "norm_infinity": "147186",
+        "prime_values": [
+          "0",
+          "3",
+          "0",
+          "-17",
+          "147186",
+          "1946",
+          "-1450",
+          "72810"
+        ]
+      },
+      "mode": "arithmetic",
+      "n": "10796749851888000",
+      "prime_count": 8,
+      "primes": [
+        2,
+        3,
+        5,
+        7,
+        101,
+        971,
+        1699,
+        10390741
+      ],
+      "projection_rank": 2,
+      "targets": [
+        0,
+        4,
+        25,
+        100
+      ],
+      "xs": [
+        "2020",
+        "40824",
+        "101955",
+        "203880"
+      ]
+    },
+    {
+      "A": "207814820",
+      "B": "4080400",
+      "T": 101,
+      "all_value_rank": 7,
+      "annihilator_dimension": 1,
+      "constraint_rank": 5,
+      "kernel_dimension": 3,
+      "lll_witness": {
+        "DA": "-569704315008130260",
+        "DB": "510043950537693600",
+        "Delta": "246839920911990941201747795046902817139200000",
+        "norm_infinity": "62499258717",
+        "prime_values": [
+          "0",
+          "-126886864",
+          "0",
+          "-453005306",
+          "62499258717",
+          "-765737978",
+          "-1237544904",
+          "-2741403693"
+        ]
+      },
+      "mode": "logarithmic",
+      "n": "10796749851888000",
+      "prime_count": 8,
+      "primes": [
+        2,
+        3,
+        5,
+        7,
+        101,
+        971,
+        1699,
+        10390741
+      ],
+      "projection_rank": 2,
+      "targets": [
+        0,
+        4,
+        25,
+        100
+      ],
+      "xs": [
+        "2020",
+        "40824",
+        "101955",
+        "203880"
+      ]
+    },
+    {
+      "A": "487812548",
+      "B": "6250000",
+      "T": 125,
+      "all_value_rank": 6,
+      "annihilator_dimension": 3,
+      "constraint_rank": 5,
+      "kernel_dimension": 4,
+      "lll_witness": {
+        "DA": "457543900335600",
+        "DB": "0",
+        "Delta": "5233660518357836644815684000000000000",
+        "norm_infinity": "114385975083900",
+        "prime_values": [
+          "0",
+          "1399533",
+          "0",
+          "-11846070",
+          "45366",
+          "-1730327",
+          "6350",
+          "893120",
+          "114385975083900"
+        ]
+      },
+      "mode": "arithmetic",
+      "n": "59490270495000576",
+      "prime_count": 9,
+      "primes": [
+        2,
+        3,
+        5,
+        13,
+        19,
+        89,
+        137,
+        521,
+        121953137
+      ],
+      "projection_rank": 1,
+      "targets": [
+        0,
+        4,
+        25,
+        100
+      ],
+      "xs": [
+        "2500",
+        "62520",
+        "156195",
+        "312360"
+      ]
+    },
+    {
+      "A": "487812548",
+      "B": "6250000",
+      "T": 125,
+      "all_value_rank": 6,
+      "annihilator_dimension": 3,
+      "constraint_rank": 5,
+      "kernel_dimension": 4,
+      "lll_witness": {
+        "DA": "87552992895306483864036687325200",
+        "DB": "0",
+        "Delta": "191638164123139691004149159879101479188759389677635758263876000000000000",
+        "norm_infinity": "179480813386757086584900",
+        "prime_values": [
+          "0",
+          "38434337144007707102013",
+          "0",
+          "-12792798381824646862420",
+          "25650155908075725039906",
+          "-12792798381824646862419",
+          "25650155908075725039906",
+          "51162576381405922649364",
+          "179480813386757086584900"
+        ]
+      },
+      "mode": "logarithmic",
+      "n": "59490270495000576",
+      "prime_count": 9,
+      "primes": [
+        2,
+        3,
+        5,
+        13,
+        19,
+        89,
+        137,
+        521,
+        121953137
+      ],
+      "projection_rank": 1,
+      "targets": [
+        0,
+        4,
+        25,
+        100
+      ],
+      "xs": [
+        "2500",
+        "62520",
+        "156195",
+        "312360"
+      ]
+    },
+    {
+      "A": "8587968560",
+      "B": "26214400",
+      "T": 256,
+      "all_value_rank": 6,
+      "annihilator_dimension": 3,
+      "constraint_rank": 5,
+      "kernel_dimension": 4,
+      "lll_witness": {
+        "DA": "32016928705600169520",
+        "DB": "0",
+        "Delta": "107487819070385332839080876745974038438871040000",
+        "norm_infinity": "1450233595046",
+        "prime_values": [
+          "0",
+          "1398039945",
+          "0",
+          "9781281629",
+          "23862391",
+          "1450233595046",
+          "-19862720",
+          "21636878",
+          "2044293889"
+        ]
+      },
+      "mode": "arithmetic",
+      "n": "18438300996880564800",
+      "prime_count": 9,
+      "primes": [
+        2,
+        3,
+        5,
+        7,
+        79,
+        389,
+        809,
+        3121,
+        275963
+      ],
+      "projection_rank": 1,
+      "targets": [
+        0,
+        4,
+        25,
+        100
+      ],
+      "xs": [
+        "5120",
+        "262164",
+        "655305",
+        "1310580"
+      ]
+    },
+    {
+      "A": "8587968560",
+      "B": "26214400",
+      "T": 256,
+      "all_value_rank": 6,
+      "annihilator_dimension": 3,
+      "constraint_rank": 5,
+      "kernel_dimension": 4,
+      "lll_witness": {
+        "DA": "685566376209509321606504687148705840",
+        "DB": "0",
+        "Delta": "49283203720967720140577071550286725998833061191233707904666968978893632962560000",
+        "norm_infinity": "39914350606886090044471745",
+        "prime_values": [
+          "0",
+          "10356981673215942953660037",
+          "0",
+          "16413723645786824246036389",
+          "6570604321104332582970307",
+          "39914350606886090044471745",
+          "-1514185493142720323094088",
+          "13128421485234657954551234",
+          "39914350606886090044471744"
+        ]
+      },
+      "mode": "logarithmic",
+      "n": "18438300996880564800",
+      "prime_count": 9,
+      "primes": [
+        2,
+        3,
+        5,
+        7,
+        79,
+        389,
+        809,
+        3121,
+        275963
+      ],
+      "projection_rank": 1,
+      "targets": [
+        0,
+        4,
+        25,
+        100
+      ],
+      "xs": [
+        "5120",
+        "262164",
+        "655305",
+        "1310580"
+      ]
+    },
+    {
+      "A": "1999970000048",
+      "B": "400000000",
+      "T": 1000,
+      "all_value_rank": 6,
+      "annihilator_dimension": 3,
+      "constraint_rank": 5,
+      "kernel_dimension": 4,
+      "lll_witness": {
+        "DA": "-159998799996160030800",
+        "DB": "0",
+        "Delta": "40959385600337950515105320581531117824000000000000",
+        "norm_infinity": "9999924999760001925",
+        "prime_values": [
+          "0",
+          "-120000573",
+          "0",
+          "125286",
+          "10745652372",
+          "50049",
+          "6232130806",
+          "-23000079",
+          "-9999924999760001925"
+        ]
+      },
+      "mode": "arithmetic",
+      "n": "999970000272999180000576",
+      "prime_count": 9,
+      "primes": [
+        2,
+        3,
+        5,
+        163,
+        359,
+        409,
+        619,
+        333331,
+        124998125003
+      ],
+      "projection_rank": 1,
+      "targets": [
+        0,
+        4,
+        25,
+        100
+      ],
+      "xs": [
+        "20000",
+        "4000020",
+        "9999945",
+        "19999860"
+      ]
+    },
+    {
+      "A": "1999970000048",
+      "B": "400000000",
+      "T": 1000,
+      "all_value_rank": 6,
+      "annihilator_dimension": 3,
+      "constraint_rank": 5,
+      "kernel_dimension": 4,
+      "lll_witness": {
+        "DA": "98762469161209902344366572179024215256533050800",
+        "DB": "0",
+        "Delta": "15606440503710299186473111092503183749994434212507425626035979944981114156575120244408609024000000000000",
+        "norm_infinity": "49381975309049419506058690901730225",
+        "prime_values": [
+          "0",
+          "13717119343310695901960656113220523",
+          "0",
+          "5486625521335330305458162124454992",
+          "-1371674898644016469892248891183123",
+          "5486625521335330305458162124454993",
+          "-1371674898644016469892248891183123",
+          "10973843619263398536286991771131777",
+          "49381975309049419506058690901730225"
+        ]
+      },
+      "mode": "logarithmic",
+      "n": "999970000272999180000576",
+      "prime_count": 9,
+      "primes": [
+        2,
+        3,
+        5,
+        163,
+        359,
+        409,
+        619,
+        333331,
+        124998125003
+      ],
+      "projection_rank": 1,
+      "targets": [
+        0,
+        4,
+        25,
+        100
+      ],
+      "xs": [
+        "20000",
+        "4000020",
+        "9999945",
+        "19999860"
+      ]
+    },
+    {
+      "A": "2007981948020",
+      "B": "400800400",
+      "T": 1001,
+      "all_value_rank": 7,
+      "annihilator_dimension": 3,
+      "constraint_rank": 5,
+      "kernel_dimension": 5,
+      "lll_witness": {
+        "DA": "39665569020",
+        "DB": "109771323105444000",
+        "Delta": "-34972142032420971895933537323560117760000",
+        "norm_infinity": "1983278451",
+        "prime_values": [
+          "0",
+          "5115",
+          "0",
+          "-10697",
+          "-12669",
+          "1780256615",
+          "-958543",
+          "369765",
+          "-400202",
+          "1983278451"
+        ]
+      },
+      "mode": "arithmetic",
+      "n": "1007997875893548395280000",
+      "prime_count": 10,
+      "primes": [
+        2,
+        3,
+        5,
+        7,
+        11,
+        13,
+        23857,
+        55667,
+        60727,
+        100399097401
+      ],
+      "projection_rank": 2,
+      "targets": [
+        0,
+        4,
+        25,
+        100
+      ],
+      "xs": [
+        "20020",
+        "4008024",
+        "10019955",
+        "20039880"
+      ]
+    },
+    {
+      "A": "2007981948020",
+      "B": "400800400",
+      "T": 1001,
+      "all_value_rank": 7,
+      "annihilator_dimension": 3,
+      "constraint_rank": 5,
+      "kernel_dimension": 5,
+      "lll_witness": {
+        "DA": "131387846376216949793081960460",
+        "DB": "-22286572191642473087973600",
+        "Delta": "51194662612759160203598222395715195405619849312798745812380736000000",
+        "norm_infinity": "65432782653137823",
+        "prime_values": [
+          "0",
+          "19754679139554572",
+          "0",
+          "-3710209971853256",
+          "-3710300569627378",
+          "-20382071730945333",
+          "16671861759092077",
+          "-6794476890427729",
+          "16671771161317954",
+          "65432782653137823"
+        ]
+      },
+      "mode": "logarithmic",
+      "n": "1007997875893548395280000",
+      "prime_count": 10,
+      "primes": [
+        2,
+        3,
+        5,
+        7,
+        11,
+        13,
+        23857,
+        55667,
+        60727,
+        100399097401
+      ],
+      "projection_rank": 2,
+      "targets": [
+        0,
+        4,
+        25,
+        100
+      ],
+      "xs": [
+        "20020",
+        "4008024",
+        "10019955",
+        "20039880"
+      ]
+    },
+    {
+      "A": "562949450104880",
+      "B": "6710886400",
+      "T": 4096,
+      "all_value_rank": 6,
+      "annihilator_dimension": 6,
+      "constraint_rank": 5,
+      "kernel_dimension": 7,
+      "lll_witness": {
+        "DA": "-755578299489106756925520",
+        "DB": "0",
+        "Delta": "15324941707081487781510610528375604233854389449905930240000",
+        "norm_infinity": "168066515226",
+        "prime_values": [
+          "0",
+          "-2013263820",
+          "0",
+          "-18232",
+          "15672352730",
+          "7703359791",
+          "-168066515226",
+          "-55754762864",
+          "208581739",
+          "-123944",
+          "-1680",
+          "18032081"
+        ]
+      },
+      "mode": "arithmetic",
+      "n": "79228020843346694159072232000",
+      "prime_count": 12,
+      "primes": [
+        2,
+        3,
+        5,
+        19,
+        29,
+        59,
+        139,
+        419,
+        2179,
+        294337,
+        5592407,
+        120823271
+      ],
+      "projection_rank": 1,
+      "targets": [
+        0,
+        4,
+        25,
+        100
+      ],
+      "xs": [
+        "81920",
+        "67108884",
+        "167772105",
+        "335544180"
+      ]
+    },
+    {
+      "A": "562949450104880",
+      "B": "6710886400",
+      "T": 4096,
+      "all_value_rank": 6,
+      "annihilator_dimension": 6,
+      "constraint_rank": 5,
+      "kernel_dimension": 7,
+      "lll_witness": {
+        "DA": "619959556647885721437131790892532094528492816999614591280",
+        "DB": "0",
+        "Delta": "10317312775268337121159577635686502467958025450128579611834924552941220036885917447685830211418865631004422488387003351040000",
+        "norm_infinity": "367090127738458271665128062147093432666427",
+        "prime_values": [
+          "0",
+          "311228345402265322544193539444844058465613",
+          "0",
+          "119703406692465397286136855364784923806304",
+          "-23940543492867175194546177658448356013049",
+          "-23940543492867175194546177658448356013048",
+          "367090127738458271665128062147093432666427",
+          "367090127738458271665128062147093432666427",
+          "-23940543492867175194546177658448356013049",
+          "119703406692465397286136855364784923806303",
+          "239406025695534275647149039396955846685407",
+          "367090127738458271665128062147093432666427"
+        ]
+      },
+      "mode": "logarithmic",
+      "n": "79228020843346694159072232000",
+      "prime_count": 12,
+      "primes": [
+        2,
+        3,
+        5,
+        19,
+        29,
+        59,
+        139,
+        419,
+        2179,
+        294337,
+        5592407,
+        120823271
+      ],
+      "projection_rank": 1,
+      "targets": [
+        0,
+        4,
+        25,
+        100
+      ],
+      "xs": [
+        "81920",
+        "67108884",
+        "167772105",
+        "335544180"
+      ]
+    },
+    {
+      "A": "19999997000000048",
+      "B": "40000000000",
+      "T": 10000,
+      "all_value_rank": 6,
+      "annihilator_dimension": 4,
+      "constraint_rank": 5,
+      "kernel_dimension": 5,
+      "lll_witness": {
+        "DA": "-479999963999998848000092400",
+        "DB": "0",
+        "Delta": "36863994470400030412827463679147888605937665366041600000000000000",
+        "norm_infinity": "11208000840464",
+        "prime_values": [
+          "0",
+          "-36000002322",
+          "0",
+          "45451",
+          "8799881957633",
+          "-11208000840464",
+          "1156981308296",
+          "-3446666983",
+          "-200000706",
+          "-779912508197"
+        ]
+      },
+      "mode": "arithmetic",
+      "n": "99999970000002729999918000000576",
+      "prime_count": 10,
+      "primes": [
+        2,
+        3,
+        5,
+        7,
+        373,
+        467,
+        2837,
+        952381,
+        33333331,
+        2676659127409
+      ],
+      "projection_rank": 1,
+      "targets": [
+        0,
+        4,
+        25,
+        100
+      ],
+      "xs": [
+        "200000",
+        "400000020",
+        "999999945",
+        "1999999860"
+      ]
+    },
+    {
+      "A": "19999997000000048",
+      "B": "40000000000",
+      "T": 10000,
+      "all_value_rank": 6,
+      "annihilator_dimension": 4,
+      "constraint_rank": 5,
+      "kernel_dimension": 5,
+      "lll_witness": {
+        "DA": "20156204585538437389775988911405694216805243037142700407409200",
+        "DB": "0",
+        "Delta": "65003613327052916895098616713708480855049323989259627330435911353988464740573054827430833977325025028120888265960999142400000000000000",
+        "norm_infinity": "503905190224238259007682035765626101827160513",
+        "prime_values": [
+          "0",
+          "201562071050642501889832073566712773739493580",
+          "0",
+          "100780988662144421767604207653318971227173097",
+          "-100781015873021904761373595387257747130234319",
+          "503905190224238259007682035765626101827160512",
+          "-100781015873021904761373595387257747130234318",
+          "201562004535166326528977803040576718357407415",
+          "302343114134541889644975056687909296772789120",
+          "503905190224238259007682035765626101827160513"
+        ]
+      },
+      "mode": "logarithmic",
+      "n": "99999970000002729999918000000576",
+      "prime_count": 10,
+      "primes": [
+        2,
+        3,
+        5,
+        7,
+        373,
+        467,
+        2837,
+        952381,
+        33333331,
+        2676659127409
+      ],
+      "projection_rank": 1,
+      "targets": [
+        0,
+        4,
+        25,
+        100
+      ],
+      "xs": [
+        "200000",
+        "400000020",
+        "999999945",
+        "1999999860"
+      ]
+    },
+    {
+      "A": "20056055823243380",
+      "B": "40056019600",
+      "T": 10007,
+      "all_value_rank": 7,
+      "annihilator_dimension": 5,
+      "constraint_rank": 5,
+      "kernel_dimension": 7,
+      "lll_witness": {
+        "DA": "14401760328501138180",
+        "DB": "14381620092000",
+        "Delta": "16616095418193529642518848203351791876313704960000",
+        "norm_infinity": "13809304",
+        "prime_values": [
+          "0",
+          "405",
+          "0",
+          "-322",
+          "190289",
+          "251227",
+          "44697",
+          "1796445",
+          "22411",
+          "13809304",
+          "39943",
+          "10947323"
+        ]
+      },
+      "mode": "arithmetic",
+      "n": "100561343796263673265355664451200",
+      "prime_count": 12,
+      "primes": [
+        2,
+        3,
+        5,
+        7,
+        743,
+        1129,
+        3209,
+        10007,
+        14783,
+        19231,
+        1059683,
+        52145119399
+      ],
+      "projection_rank": 2,
+      "targets": [
+        0,
+        4,
+        25,
+        100
+      ],
+      "xs": [
+        "200140",
+        "400560216",
+        "1001400435",
+        "2002800840"
+      ]
+    },
+    {
+      "A": "20056055823243380",
+      "B": "40056019600",
+      "T": 10007,
+      "all_value_rank": 7,
+      "annihilator_dimension": 5,
+      "constraint_rank": 5,
+      "kernel_dimension": 7,
+      "lll_witness": {
+        "DA": "-428618098373441778126542017139899134540",
+        "DB": "-3632433825965885050523074899636000",
+        "Delta": "-95467927486055273707668458978019815795833102499503854514059386772977541581716335183360000",
+        "norm_infinity": "45341921916348935610705",
+        "prime_values": [
+          "0",
+          "-3328271604210444189761",
+          "0",
+          "-1751723973429655114998",
+          "-2802758149839719838738",
+          "-3678615983600918522242",
+          "-2802758149839719838738",
+          "-45341921916348935610705",
+          "-3678615983600918522242",
+          "-10685503225332753467192",
+          "1051034176410064723741",
+          "-10685503225332753467191"
+        ]
+      },
+      "mode": "logarithmic",
+      "n": "100561343796263673265355664451200",
+      "prime_count": 12,
+      "primes": [
+        2,
+        3,
+        5,
+        7,
+        743,
+        1129,
+        3209,
+        10007,
+        14783,
+        19231,
+        1059683,
+        52145119399
+      ],
+      "projection_rank": 2,
+      "targets": [
+        0,
+        4,
+        25,
+        100
+      ],
+      "xs": [
+        "200140",
+        "400560216",
+        "1001400435",
+        "2002800840"
+      ]
+    }
+  ],
+  "scope": "Exact finite linear algebra and witness checks for a known four-divisor polynomial family. LLL witnesses are not claimed shortest. No asymptotic conclusion or solution of Erdos 886."
+}

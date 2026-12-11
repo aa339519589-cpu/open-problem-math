@@ -208,3 +208,18 @@ Quot.sound. The [result](certificates/trace_divisibility_certificate.json)
 and [run record](certificates/trace_divisibility_run.json) retain the
 verification provenance. This does not add a moving-target or integer
 transfer theorem.
+
+## Integer trace correction and derivative-size obstruction
+
+[arithmetic_trace_obstruction.md](arithmetic_trace_obstruction.md) proves
+an integer resultant divisibility lemma with the target-difference
+Vandermonde factor retained. For the anchored four-pair trace constraints
+at T=10^k, it also proves that every nondegenerate arithmetic derivative
+has prime-value norm >>n(T)^(1/4)/log n(T). Thus a uniform
+subpolynomial-norm transfer lemma for these constraints is false. This
+is a restriction on the specified derivative argument, not a disproof
+of the original conjecture or an exclusion of all arithmetic methods.
+
+The 78-case exact matrix and projection audit is retained in
+[certificates/arithmetic_derivative_certificate.json](certificates/arithmetic_derivative_certificate.json),
+with its [run provenance](certificates/arithmetic_derivative_run.json).
