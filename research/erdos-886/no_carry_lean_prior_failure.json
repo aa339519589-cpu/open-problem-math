@@ -1,0 +1,13 @@
+{
+  "run_id": 48894163921,
+  "job_id": 150368210901,
+  "source_commit": "f1a72c095e5f274660ed99529bb734e3ad108cc6",
+  "execution_commit": "6c94a88aaa380562dc0673c115b9b134d3a5ffd3",
+  "input_sha256": "3590ebb8fa2c1f7eddb1d0444918bdf2d7da01d8520d28c744d72b93cd4999f2",
+  "status": "adapter_error_after_successful_Lean_compilation",
+  "reason": "The input included four #print axioms commands and the adapter appended the same four; its exact output-line count assertion rejected eight lines for four declarations.",
+  "correction": "Remove redundant print commands from input only. No proof text, theorem statement, adapter, toolchain, runner or audit policy changed.",
+  "artifact_id": 16577873580,
+  "artifact_sha256_from_logs": "2e014c391c18e1c12242cb328616cdb59a50212682ee9e4ccd2b93c38a3819ea",
+  "artifact_download_digest_verified": false
+}

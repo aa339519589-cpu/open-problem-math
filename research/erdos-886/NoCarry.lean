@@ -73,7 +73,3 @@ theorem power_sum_zero_forces_coefficients (b : ℤ) (a : ℕ → ℤ) (n : ℕ)
 
 end Ruzsa886NoCarry
 
-#print axioms Ruzsa886NoCarry.balanced_digit_zero
-#print axioms Ruzsa886NoCarry.horner_zero_forces_coefficients
-#print axioms Ruzsa886NoCarry.horner_eq_power_sum
-#print axioms Ruzsa886NoCarry.power_sum_zero_forces_coefficients
