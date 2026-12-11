@@ -1,0 +1,22 @@
+{
+  "source_commit": "860449ecaa482443e01ada4963a912abaa2bbfff",
+  "execution_commit": "87e0cab879e1011e072f6d858e708c6abc2e0b7e",
+  "run_id": 48843356189,
+  "job_id": 150188999445,
+  "runner": "MacBook-Pro-Local-2",
+  "labels": [
+    "self-hosted",
+    "macOS",
+    "ARM64",
+    "math-local"
+  ],
+  "sage_version": "10.9",
+  "seconds": 2.804,
+  "status": "success",
+  "input_sha256": "be46278d0dc6bcddce603c7e26761404e80b3716563a81b3f1f0126b9b5e4a83",
+  "artifact_id": 16553189413,
+  "artifact_bytes": 46889,
+  "artifact_sha256": "5e59b9d58d77bee555214309adbb01585c645ea0644c70be85e53ed53cee2188",
+  "download_sha256_checked": true,
+  "scope": "Three finite moment-fiber specializations; exact coprimality, ranks, and original open-window inequalities. Does not prove universal rank boundedness."
+}

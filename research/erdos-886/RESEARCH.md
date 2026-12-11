@@ -240,3 +240,31 @@ The [symbolic and integer certificate](certificates/elliptic_target_certificate.
 and [Mac run record](certificates/elliptic_target_run.json) verify the
 algebraic maps and finite witnesses. The asymptotic argument uses the
 specified published theorems and has not been formalized in Lean.
+
+
+## Adaptive anchors and exact finite derivative minima
+
+[anchor_derivative_findings.md](anchor_derivative_findings.md) records all
+four trace anchors and 200 exact kernel/projection checks. Seven selected
+integer prime-value infinity norms were minimized by Z3, with each upper
+witness directly substituted in the original constraints. The minima rely
+on the specified Sage kernel bases and Z3 UNSAT results, not Lean or DRAT.
+Changing anchors really can increase the projection dimension, so the
+first-anchor asymptotic obstruction is not silently applied to all anchors.
+
+## Multiplicative rank and integer specialization
+
+[multiplicative_rank_reduction.md](multiplicative_rank_reduction.md) proves
+the exact bound |S|<=ceil(1/(2epsilon))^k, where k is the multiplicative
+rank of ratios in the original divisor cluster. Uniform boundedness of
+this rank is still unproved. An elementary coprimality argument preserves
+the whole exponent lattice of T,T-1,...,T-D+1 on an explicit arithmetic
+progression. Applied to Boolean moment fibers, it shows that any uniform
+rank bound must be at least c/(epsilon^2 log(1/epsilon)) as epsilon tends
+to zero, for every c<log(2)/8. The three previously certified large fibers
+give ranks at least 151, 11151 and 864249 at epsilon 1/100, 1/1000 and
+1/10000, respectively, infinitely often.
+
+The [finite audit](certificates/rank_specialization_certificate.json) checks
+three smaller explicit families directly in the original open interval.
+Its [run record](certificates/rank_specialization_run.json) gives provenance.
