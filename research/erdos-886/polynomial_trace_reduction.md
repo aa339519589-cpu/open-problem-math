@@ -149,8 +149,13 @@ in this case.
 
 Combining the cases proves at most five unordered complementary pairs at
 the polynomial fourth-root contact threshold, for arbitrary polynomial
-degree. This is a written proof; the exact symbolic audit checks identity
-(2), not the full multiplicity argument. No novelty claim is made.
+degree. The shared-root multiplicity inequality and product divisibility (3) have
+also passed Lean kernel verification and a named axiom audit in
+[TraceDivisibility.lean](TraceDivisibility.lean). The only reported axioms
+are propext, Classical.choice, and Quot.sound. The target normalization,
+degree count and zero-differential branch remain written arguments. The
+[run record](certificates/trace_divisibility_run.json) pins the source,
+execution and artifact hashes. No novelty claim is made.
 
 ## 4. The exact obstruction to using this for the original question
 

@@ -1,0 +1,36 @@
+{
+  "source_commit": "ad504f7181f803853313d7c56b8f9db0efa07c06",
+  "execution_commit": "e0cc49602084b6bdb49f0d9054ec1c1882a25dc9",
+  "run_id": 48823704539,
+  "job_id": 150119135959,
+  "runner": "MacBook-Pro-Lean",
+  "status": "success",
+  "verification": "lean_kernel_and_named_axiom_audit",
+  "input_sha256": "593936ef8a27f5243a056708b2bdf6dbdfd5b660e4152fd3c8f349eb9f5f08f7",
+  "artifact_id": 16543704581,
+  "artifact_sha256": "1c98dd799ad788cde82e4e6c7c449dcf96b7f75e684169c416062a52be2d368f",
+  "artifact_size_bytes": 3571,
+  "mathlib_commit": "d13f23b723b8a846827a245b89c10fc7d3f11612",
+  "theorems": [
+    "Ruzsa886Trace.sum_root_multiplicities_le",
+    "Ruzsa886Trace.product_divides_delta"
+  ],
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "scope": "The shared-root multiplicity sum and product-divisibility core. The target shift, polynomial degree estimate and zero-differential case are written arguments; no assertion about the original integer conjecture.",
+  "preceding_attempts": [
+    {
+      "run_id": 48821107002,
+      "status": "failure",
+      "reason": "Two Lean elaboration errors, corrected."
+    },
+    {
+      "run_id": 48822819906,
+      "status": "failure",
+      "reason": "Both declarations compiled with the allowed axiom set, but duplicate handwritten and adapter-generated axiom lines failed the adapter count assertion. Handwritten print commands removed; adapter unchanged."
+    }
+  ]
+}

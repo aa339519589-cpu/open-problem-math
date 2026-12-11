@@ -1,0 +1,210 @@
+# Erdős 886 research
+
+The target is the universal short-interval divisor conjecture in the user's statement.
+It has not been proved or disproved in this directory.
+
+## Cyclotomic jet matrix
+
+For a finite conductor set S, the column of A_q(S) indexed by d is
+
+    (phi(d), mu(d), 1_{2|d} mu(d/2), ..., 1_{q-1|d} mu(d/(q-1))).
+
+Write D(S)=sum_{d in S} phi(d) and r(S)=|S|-rank_Q A_q(S).
+The first row fixes degree; the other rows fix the logarithmic jet.
+
+## Exact refutation of the proposed linear bound
+
+The candidate q*r(S) <= D(S) is false.
+
+Take q=24 and
+
+    S={1,2,3,4,5,6,8,9,10,12,15,16,18,24,25,27,30,32,36,48,50,54}.
+
+This set is downward closed under divisibility. Its totients, in the displayed
+order, are
+
+    1,1,2,2,4,2,4,6,4,4,8,8,6,8,20,18,8,16,12,16,20,18.
+
+Thus D=188. Define
+
+    a_m = sum_{d in S, m|d} mu(d/m) r_d.
+
+On a downward closed set this is an invertible triangular transformation,
+with inverse
+
+    r_d = sum_{m in S, d|m} a_m.
+
+The jet rows say a_m=0 for m<24. Exactly nine coordinates remain:
+
+    m=24,25,27,30,32,36,48,50,54.
+
+The degree equation becomes sum_m m*a_m=0, by
+sum_{d|m} phi(d)=m. This is one nonzero equation on nine coordinates.
+Consequently the nullity is exactly 8, the rank is 14, and
+
+    24*8 - 188 = 4 > 0.
+
+This argument verifies the dimension without trusting a numerical rank.
+It is a counterexample to the auxiliary linear inequality only.
+
+## Recorded exact computation
+
+Execution repository: aa339519589-cpu/test-tool-audit.
+Source commit: a80a0de374f86533604bb1f639be6ff06231eb71.
+Run: https://github.com/aa339519589-cpu/test-tool-audit/actions/runs/48786458470
+Job: 149987982023; runner: MacBook-Pro, math-local.
+Task execution: 11.796 seconds; exit code 0.
+Task source SHA-256:
+bea16c8201c8105ff038d866bf896782b2d178f52f402c701975e571bc2b9a61.
+Artifact: 16523296978, erdos-886-rank-cost-results.
+Artifact SHA-256:
+ab5cdacd77dbfd0999ed81ec01c2b000a1c90d26504ffca93f134e5c6861bf64.
+
+The calculation verifies full matroid-partition certificates at q=4,8,12,16.
+It finds rational, not merely modular, counterexamples at q=24,32,48,64.
+The full set of all light conductors was not itself a counterexample:
+checking the full set alone would have missed the defective subsets.
+
+## Scope of the finite certificates
+
+For a fixed q it suffices to consider phi(d)<q: adding another column
+increases nullity by at most one and increases D by at least q.
+The inequality phi(d)^2 >= d/2 gives the complete finite range
+d <= 2(q-1)^2. Make q-phi(d) copies of each light column.
+A partition into q independent sets proves q*r(T)<=D(T) for every subset T.
+
+Modular independence proves rational independence. Augmentation failures are
+checked over Q before being reported as counterexamples.
+No statement at untested q follows from the successful finite certificates.
+
+## General bound now established for exact cyclotomic jets
+
+The false linear bound is no longer used. The self-contained proof in
+[cyclotomic_footprint_theorem.md](cyclotomic_footprint_theorem.md) establishes,
+for arbitrary conductor sets,
+
+    dim W <= 4 (D/q)^2.
+
+It uses a Cartesian footprint argument on the prime-power factors of a
+root-of-unity group. A stronger intermediate conclusion produces distinct
+m_1,...,m_s>=q whose union of divisor sets has totient weight at most D.
+The proof includes arbitrary multiplicities and gives, for monic divisors
+of a cyclotomic product of total degree Delta with identical q-jets,
+
+    number of divisors <= (1+Delta/q)^{4(Delta/q)^2}.
+
+This concerns exact polynomial jets. It does not establish the original
+pointwise assertion for arbitrary integers or accidental numerical
+closeness at varying evaluation points.
+
+The Mac exact audit produced 2548 footprint certificates, including
+nonclosed supports. These checks supplement the written proof. The general subgroup
+incidence/counting lemma has now passed Lean kernel verification; the
+Cartesian footprint and volume steps remain written proofs.
+
+## Integer examples and the coefficient-lattice calculation
+
+[signed_fiber.py](signed_fiber.py) gives exact integer divisors at T=10^6.
+The four examples have 8, 26, 41 and 325 positive divisors in the required
+intervals, with epsilon respectively 1/16, 1/20, 1/22 and 1/30.
+The archived examples now have all-parameter certificates: each remains valid for
+every integer T>=10^6 at its stated fixed epsilon. Their thresholds and exact
+checks are in [infinite_family_lower_bounds.md](infinite_family_lower_bounds.md).
+That file also proves a stronger elementary comparison: at epsilon=1/30,
+at least 20,058,300 displayed divisors occur for every sufficiently large
+parameter in a degree-28 polynomial family. This rules out the naive
+higher-moment estimate X^{1-r*epsilon+o(1)} already for r=31.
+
+General polynomial jet fibers transfer to integer examples. A power-sum
+pigeonhole construction consequently gives an asymptotic lower requirement
+exp(c/(epsilon^2*log(1/epsilon))) as epsilon tends to zero. It does not yield
+unboundedness at any fixed epsilon.
+
+[fixed_coefficient_obstruction.md](fixed_coefficient_obstruction.md) proves
+a general inversion-norm bound for Laurent polynomials. In the uniform
+sign valuation relaxation it gives the 1/4 barrier for the specified
+fixed-coefficient denominator argument.
+
+The n-dependent coefficient calculation must not be interpreted as a
+solution merely because it finds a first-minimum threshold below 1/4.
+[jet_lattice_interpretation.md](jet_lattice_interpretation.md) records the
+missing nonvanishing issue and the two-point multiplicity check.
+
+## Reproducible evidence
+
+[certificates/exact_certificates.zip](certificates/exact_certificates.zip)
+contains exact mathematical certificates and result tables from the four
+new runs. [evidence.json](evidence.json) records their pinned source commits,
+run IDs, input hashes and artifact hashes.
+
+Mathematical computation uses the existing Mac runners. The execution
+repository handles scheduling; this repository retains research sources.
+
+## Further cyclotomic refinement
+
+[gcd_sum_cyclotomic_refinement.md](gcd_sum_cyclotomic_refinement.md) applies
+the Bondarenko-Seip GCD-sum theorem to the footprint incidence system.
+It improves the asymptotic dimension estimate to (D/q)^{1+o(1)} and the
+logarithm of fiber cardinality to (Delta/q)^{1+o(1)}. This uses an external
+analytic theorem and remains a written corollary. The elementary quadratic
+incidence bound is the part independently checked by Lean.
+
+The new infinite-family audit is recorded in
+[certificates/infinite_family_run.json](certificates/infinite_family_run.json),
+with its exact mathematical output in
+[certificates/infinite_family_certificates.json](certificates/infinite_family_certificates.json).
+
+## Amplification and improved lower-bound constant
+
+[amplification_and_tail_obstruction.md](amplification_and_tail_obstruction.md)
+proves a multiplicative amplification lemma and states the precise
+power-saving exceptional-set bound that would suffice for the original
+conjecture. It also proves that a proposed loss coefficient A(r) cannot
+grow faster than O(sqrt(log r*log log r)). No lower bound for A(r) is assumed.
+
+[sharper_lower_bound.md](sharper_lower_bound.md) replaces power moments by
+integer-valued binomial moments and uses every difference of a moment
+fiber. With the cited Boolean-cube sumset theorem, it proves that for every
+c<log(2)*log(3)/8 and every sufficiently small fixed epsilon, infinitely
+many square integers have at least exp(c/(epsilon^2*log(1/epsilon)))
+required divisors. This is still a fixed-epsilon finite lower bound.
+
+The exact numerical audit passed on the Mac runner and is recorded in
+[certificates/sharper_pigeonhole_run.json](certificates/sharper_pigeonhole_run.json).
+Its [integer certificate](certificates/sharper_pigeonhole_certificate.json)
+guarantees at least 2^237, 2^17653, and 2^1368392 positive divisors, respectively,
+at the fixed values epsilon=1/100, 1/1000, and 1/10000, along infinite square
+polynomial sequences. These counts do not grow along their fixed-parameter
+sequences.
+
+## Fourth-moment obstruction and polynomial traces
+
+[four_divisor_tail_obstruction.md](four_divisor_tail_obstruction.md) proves
+E_{epsilon,4}(X)>=X^{1/2-3epsilon/2-o(1)} for every fixed 0<epsilon<1/4,
+using three independent offsets and controlling parameter collisions.
+Consequently the proposed fourth factorial-moment bound
+X^{1-4epsilon+o(1)} fails throughout 1/5<epsilon<1/4.
+
+[polynomial_trace_reduction.md](polynomial_trace_reduction.md) proves an
+at-most-five bound for unordered complementary polynomial factor pairs at
+fourth-root contact. The proof controls shared-root multiplicities in a
+common differential polynomial. The moving-target and integer-transfer
+steps are explicitly not inferred from that polynomial statement.
+
+The [symbolic certificate](certificates/four_divisor_certificate.json) and
+[Mac run record](certificates/four_divisor_run.json) verify the displayed
+identities and one exact integer instance. They do not replace the written
+asymptotic and multiplicity arguments.
+
+## Formal verification of the trace divisibility core
+
+[TraceDivisibility.lean](TraceDivisibility.lean) proves both the sum of all
+shared-root multiplicities and the resulting product divisibility by the
+common differential polynomial. Its hypotheses are the square-value
+identities with distinct constant targets; common-root control is derived
+inside the proof. The two named declarations passed the existing local
+Lean kernel and axiom audit, with only propext, Classical.choice and
+Quot.sound. The [result](certificates/trace_divisibility_certificate.json)
+and [run record](certificates/trace_divisibility_run.json) retain the
+verification provenance. This does not add a moving-target or integer
+transfer theorem.

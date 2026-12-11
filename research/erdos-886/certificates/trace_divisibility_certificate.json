@@ -1,0 +1,17 @@
+{
+  "id": "ruzsa-trace-divisibility-kernel",
+  "tool": "lean",
+  "status": "ok",
+  "verification": "lean_kernel_and_named_axiom_audit",
+  "input_sha256": "593936ef8a27f5243a056708b2bdf6dbdfd5b660e4152fd3c8f349eb9f5f08f7",
+  "git_commit": "e0cc49602084b6bdb49f0d9054ec1c1882a25dc9",
+  "theorems": [
+    "Ruzsa886Trace.sum_root_multiplicities_le",
+    "Ruzsa886Trace.product_divides_delta"
+  ],
+  "axiom_report": [
+    "'Ruzsa886Trace.sum_root_multiplicities_le' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Ruzsa886Trace.product_divides_delta' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  ],
+  "seconds": 10.692
+}
