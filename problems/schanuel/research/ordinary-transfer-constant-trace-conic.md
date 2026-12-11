@@ -55,3 +55,21 @@ If \(s\) has a pole of order \(e\), take \(z=s^{-1/e}\), so \(\delta_C z=0\) and
 Sum with the infinity multiplicities to see that \((\operatorname{tr}G)\eta\) is exact. Let \(b_m=(B_{23}-B_{32})/2\); then \(\operatorname{tr}G=2(b_m-1)\), and \(b_m=-\kappa\bar b_m\) by the actual conjugation relation. Consequently both \((b_m-1)\eta\) and \((\bar b_m-1)\eta\) have zero residues. Because \(\kappa\in K\) is constant, comparing at any nonzero integer residue of \(\eta\) forces \(\kappa=-1\), impossible.
 
 Together with the skew case, this rules out constant \(\mu\in K\) in the stated full-span configuration. The step that extracts the residue of \(\kappa(\bar b_m-1)\eta\) does not work for a nonconstant \(\kappa\in C\). The proof does not show that the actual trace must be constant and does not solve Schanuel's conjecture.
+
+
+## Nonconstant trace in \(C\): exclusion of all conics
+
+The determinant separation, conic equation, descent to \(C(x)\), and divisor bound above hold unchanged when \(\mu\in C\); only the last step of the constant-trace proof uses that \(\kappa\in K\). We show separately that a nonzero \(S\) forces \(\kappa\in K\) in this case too.
+
+On \(C(x)\) use the involution \(*\) conjugating coefficients in \(C\) but fixing \(x\). This is **not** the ordinary conjugation sending the actual left \(s\) to the right \(t\). It is well defined since \(S^*=\kappa^{-1}S\) and \(Q^*=\kappa^{-1}Q\). The \(C/K\) derivation \(\delta_C\) anticommutes with coefficient conjugation because \(\bar\eta=-\eta\). Thus \((\delta_C Q)^*\equiv-\kappa^{-1}\delta_CQ\pmod Q\) (the derivative of \(\kappa^{-1}\) multiplies \(Q\)). Also \((\det S)^*=\kappa^{-3}\det S\), \(\omega_0^*=\kappa\omega_0\). The relative differential equation gives
+\[
+ s^*=-\kappa^{-1}s+d_0,\qquad d_0\in C .
+\]
+
+**An infinite place at which \(s\) has a pole.** The pole support is \(*\)-stable. Two exchanged infinity points with poles would give \(ds\) at least two poles of order at least two and no zeros (its possible zeros are only at infinity), impossible in genus zero. At a fixed infinity point take \(z=s^{-1/e}\), \(x=v z^{-d}+\cdots\). The preceding local calculation makes \(v\in K^2\). For a fixed real linear form \(\ell\) with \(\ell(v)\ne0\), the nonzero value of \(s^d/(\ell x)^e\) at the point is \(\ell(v)^{-e}\in K\). Apply \(*\): the value is conjugated and multiplied by the leading scaling factor \((-\kappa^{-1})^d\) relative to the old value. Hence \(\kappa^d\in K\), so \(\kappa\in K\).
+
+**Two transverse infinity points, both with finite \(s\).** Write their values as \(u_1,u_2\), \(\Delta=u_1-u_2\), and take \(\epsilon=1\) if \(*\) fixes the points and \(-1\) if it swaps them. The two eigenvalues of \(JA\) on the directions are distinct and their difference transforms by \(A^*=\kappa^{-1}A\), with the permutation sign \(\epsilon\). Since \(\delta_C u_i=-\lambda_i(G)\), this gives \(\delta_C\Delta=\epsilon\kappa\overline{\delta_C\Delta}\ne0\). Evaluation of the affine formula for \(s^*\) gives \(\Delta=-\epsilon\kappa\bar\Delta\). Applying the anticommuting derivation and cancelling the first identity yields \((\delta_C\kappa)\bar\Delta=0\). Thus \(\kappa\in K\).
+
+**One tangent infinity point, finite \(s=u\).** Choose \(z=(s-u)^{1/e}\) and \(x=vz^{-2}+wz^{-1}+\cdots\). The vectors \(v,w\) are independent: in a chart \(X_j\ne0\), \(X_0/X_j\) has a double zero at the tangent point, and the other coordinate ratio has nonzero linear term by smoothness and tangency. Set \(N=G+(\delta_Cu)I=JA\), a nonzero nilpotent with kernel \(Cv\). The PDE is \(e z^{e-1}\delta_z x=N\partial_z x\), with \(\delta_z\) fixing \(z\). For \(e\ge2\), the \(z^{-2}\) coefficient forces \(Nw=0\), impossible. Thus \(e=1\); the \(z^{-1}\) coefficient gives \(\delta_Cw=0\). The tangent point is fixed by \(*\); \(z^*=-\kappa^{-1}z\). Comparing \(z^{-1}\) in \(x^*=x\) yields \(w=-\kappa\bar w\) with \(w\in K^2\setminus\{0\}\), hence \(\kappa\in K\).
+
+All three cases return to the constant case already excluded. Therefore if \(p\) spans \(C^3\) and \(\mu\in C\), the only remaining shape is skew with \(\mu\in C\setminus K\). This does not eliminate that skew shape, or traces outside \(C\).
