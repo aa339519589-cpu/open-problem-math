@@ -1,0 +1,156 @@
+{
+  "differential_factorization": "(73728) * x^2 * (x^2 - 21) * (x^2 - 11) * (x^2 + 3)",
+  "discriminant_factorization": "(2048) * (k - 135) * (k - 1017)^2 * (k - 377)^2 * (k - 153)^2 * (k + 135)^2",
+  "exceptional_factorizations": {
+    "-135": "(36864) * X^2",
+    "1017": "(2304) * (X^2 - 21)^2",
+    "135": "(36) * X^2 * (15*X^2 + 154)",
+    "153": "(576) * (X^2 + 3)^2",
+    "377": "(1024) * (X^2 - 11)^2"
+  },
+  "exceptional_targets": [
+    1017,
+    377,
+    153,
+    -135,
+    135
+  ],
+  "external_inputs_not_machine_proved": [
+    "Riemann-Hurwitz formula",
+    "Faltings finiteness"
+  ],
+  "fixed_C_eventual_count": "1 + 1_{C>3 sqrt(15)} + 1_{C>12} + 1_{C>16} + 1_{C>24}, for every fixed C>0",
+  "generic_cover": {
+    "degree": 4,
+    "genus": 3,
+    "genus_justification": "Riemann-Hurwitz; independence follows from disjoint nonempty branch supports",
+    "simple_geometric_branch_points": 6
+  },
+  "generic_targets_spot_checked": [
+    -133,
+    -1,
+    1,
+    133,
+    137,
+    151,
+    155,
+    375,
+    379,
+    1015,
+    1019,
+    1115,
+    1000001
+  ],
+  "integer_orbit_checks": [
+    {
+      "X": "135",
+      "five_pairs_exact": true,
+      "j": 0,
+      "n_digits": 16,
+      "strict_C25_window": true,
+      "z": "523"
+    },
+    {
+      "X": "1063",
+      "five_pairs_exact": true,
+      "j": 1,
+      "n_digits": 24,
+      "strict_C25_window": true,
+      "z": "4117"
+    },
+    {
+      "X": "8369",
+      "five_pairs_exact": true,
+      "j": 2,
+      "n_digits": 31,
+      "strict_C25_window": true,
+      "z": "32413"
+    },
+    {
+      "X": "65889",
+      "five_pairs_exact": true,
+      "j": 3,
+      "n_digits": 38,
+      "strict_C25_window": true,
+      "z": "255187"
+    },
+    {
+      "X": "518743",
+      "five_pairs_exact": true,
+      "j": 4,
+      "n_digits": 45,
+      "strict_C25_window": true,
+      "z": "2009083"
+    },
+    {
+      "X": "4084055",
+      "five_pairs_exact": true,
+      "j": 5,
+      "n_digits": 52,
+      "strict_C25_window": true,
+      "z": "15817477"
+    },
+    {
+      "X": "32153697",
+      "five_pairs_exact": true,
+      "j": 6,
+      "n_digits": 59,
+      "strict_C25_window": true,
+      "z": "124530733"
+    },
+    {
+      "X": "253145521",
+      "five_pairs_exact": true,
+      "j": 7,
+      "n_digits": 67,
+      "strict_C25_window": true,
+      "z": "980428387"
+    },
+    {
+      "X": "1993010471",
+      "five_pairs_exact": true,
+      "j": 8,
+      "n_digits": 74,
+      "strict_C25_window": true,
+      "z": "7718896363"
+    },
+    {
+      "X": "15690938247",
+      "five_pairs_exact": true,
+      "j": 9,
+      "n_digits": 81,
+      "strict_C25_window": true,
+      "z": "60770742517"
+    },
+    {
+      "X": "123534495505",
+      "five_pairs_exact": true,
+      "j": 10,
+      "n_digits": 88,
+      "strict_C25_window": true,
+      "z": "478447043773"
+    },
+    {
+      "X": "972585025793",
+      "five_pairs_exact": true,
+      "j": 11,
+      "n_digits": 95,
+      "strict_C25_window": true,
+      "z": "3766805607667"
+    }
+  ],
+  "no_effective_threshold_claimed": true,
+  "rational_parametrization": {
+    "A_pole_degree": 8,
+    "B_pole_degree": 8,
+    "X": "(135*t^2 - 1046*t + 2025)/(t^2 - 15)",
+    "differential_product_quotient": "(-1046/9*t^2 + 900*t - 5230/3)/(t^6 - 45*t^4 + 675*t^2 - 3375)",
+    "geometric_pole_count": 2,
+    "product_pole_degree": 18,
+    "quadratic_differential_pole_degree": 24,
+    "quadratic_differential_zero_degree": 20,
+    "z": "(-523*t^2 + 4050*t - 7845)/(t^2 - 15)"
+  },
+  "resultant_factorization": "(50625) * (k - 135)^2 * (k + 345767/225)^2",
+  "scope": "Symbolic audit of a rational-curve trace bound and the eventual divisor classification for one fixed Pell family. Not a proof of Erdos 886."
+}

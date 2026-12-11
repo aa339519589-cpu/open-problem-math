@@ -1,0 +1,19 @@
+{
+  "scope": "Exact symbolic and finite orbit audit only. Genus and finiteness arguments are written proofs using named external theorems; no proof of Erdos 886.",
+  "source_repository": "aa339519589-cpu/open-problem-math",
+  "source_commit": "7bf20ddedd225a5864707be94ab0e71fbfd267ea",
+  "execution_repository": "aa339519589-cpu/test-tool-audit",
+  "execution_commit": "2af3da88d6148f54aff980d71e3ec31746e5bf62",
+  "run_id": 48871221995,
+  "run_url": "https://github.com/aa339519589-cpu/test-tool-audit/actions/runs/48871221995",
+  "job_id": 150287933352,
+  "runner": "MacBook-Pro",
+  "runner_label": "math-local",
+  "sage_version": "10.9",
+  "seconds": 2.872,
+  "input_sha256": "68eb35940ff1481413f9e0b1ed81fae0913ba9e5ff4b52095f6d985ba053f74e",
+  "artifact_id": 16567733237,
+  "artifact_bytes": 8092,
+  "artifact_sha256": "fa95f30ae4e4f9ae5c507699d0e653a18c319dddebbdcd9e964bb86bdfd59333",
+  "artifact_downloaded_and_hash_verified": true
+}
