@@ -16,7 +16,7 @@ C_0=L(y,h),\qquad E=C_0(t_1,\ldots,t_d)
 \]
 with the \(t_i\) free input coordinates algebraically independent. To see the exact constant field, the finite algebraic extension \(L(y,h)\) is closed under the coordinate derivations, so the linear system already yields \(E=L(y,h)(t_1,\ldots,t_d)\); a purely transcendental extension adds no relative algebraic constants. The affine fibers of the map to the Gauss locus therefore have the same direction on all generic constant sheets, since the rows \(c,D_jc\) are in \(L\).
 
-The rational directions \(q\in\mathbb Q^n\) whose real ordinary pairs \((q\cdot b,e^{q\cdot b})\) belong to \(C\) are exactly
+The rational directions \(q\in\mathbb Q^n\) whose actual ordinary pairs \((q\cdot b,e^{q\cdot b})\) belong to \(C\) are exactly
 \[
 R=\mathbb Q^n\cap\operatorname{span}_C(c,D_1c,\ldots,D_gc),
 \]
@@ -43,4 +43,4 @@ At the actual match, the full differential \(d(b-\ell)\) has rank \(n-1\), with 
 
 In the product of the additive and multiplicative coordinate groups, let \(X\) be the \(k\)-locus of \((b,y)\). A positive-dimensional toric factor in its connected stabilizer would have a nonzero integral cocharacter \(m\); its invariant tangent gives \(c\cdot m=0\), impossible. The additive stabilizer is precisely the annihilator \(A_{\rm stab}\subset k^n\) of the \(k\)-linear span of the coefficient cone: necessity follows by differentiation, sufficiency because any such translation direction also annihilates every \(D_jc\) and preserves each generic affine fiber with fixed \(y\). Thus degeneracy of this restricted Gauss map need not give a positive-dimensional stabilizer; the linear span of the Gauss cone, not just its dimension, governs it.
 
-The full stabilizer is \(A_{\rm stab}\) times a finite toric subgroup \(S\). For a member \((v,\zeta)\) with \(m\zeta=1\) in multiplicative notation, multiplication by \(m\) puts \((mv,1)\) in \(A_{\rm stab}\), hence \(v\in A_{\rm stab}\) and \((0,\zeta)\) also stabilizes. No two distinct actual matches can be related by this stabilizer: their additive difference would belong to both \(A_{\rm stab}(\mathbb C)\) and \(\tau\mathbb Q^n\), which intersect trivially by rational independence of \(c\).
+The full stabilizer is \(A_{\rm stab}\) times a finite toric subgroup \(S\). For a member \((v,\zeta)\) with \(\zeta^m=1\), multiplication by \(m\) puts \((mv,1)\) in \(A_{\rm stab}\), hence \(v\in A_{\rm stab}\) and \((0,\zeta)\) also stabilizes. No two distinct actual matches can be related by this stabilizer: their additive difference would belong to both \(A_{\rm stab}(\mathbb C)\) and \(\tau\mathbb Q^n\), which intersect trivially by rational independence of \(c\).
