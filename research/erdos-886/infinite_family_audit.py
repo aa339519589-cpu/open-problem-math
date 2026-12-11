@@ -63,12 +63,12 @@ for denominator in [100,1000,10000]:
         ranges=ZZ(1)
         for j in range(1,q):
             ranges *= (D//2)*ZZ(D)**j + 1
-        total=binomial(D,D//2)
+        total=ZZ(binomial(D,D//2))
         guaranteed=(total+ranges-1)//ranges
         if guaranteed<=1: continue
         bits=int((guaranteed-1).nbits()-1)
         if best is None or bits>best['certified_K_lower_bound_log2_floor']:
-            best={'epsilon_denominator':denominator,'D':int(D),'q':q,
+            best={'epsilon_denominator':denominator,'D':int(D),'q':q,'q_search_range':[2,100],
                   'polynomial_n_degree':int(2*D),
                   'certified_K_lower_bound_log2_floor':bits,
                   'fiber_count_bits':int(guaranteed.nbits()),
