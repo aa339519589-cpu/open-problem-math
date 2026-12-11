@@ -1,0 +1,13 @@
+{
+  "source_commit": "04bdf091b8d6b4ce433f0dad94384687db7dc260",
+  "execution_commit": "a8489599f7cf87e654c265180c5e750732670c85",
+  "run_id": 48859843472,
+  "job_id": 150247458759,
+  "runner": "MacBook-Pro",
+  "sage_version": "10.9",
+  "artifact_id": 16562339492,
+  "artifact_sha256": "43680b8341250511fe733fff2aab2df7dafb68f22d6785b172102bcb3a2111ac",
+  "artifact_bytes": 4642,
+  "artifact_download_hash_verified": true,
+  "scope": "Exact pigeonhole lower bounds and degree inequalities only. The nonconstructive rational completion and squarefree-density conclusions rely on the separate written proof; huge fibers and completing rational roots were not enumerated."
+}

@@ -1,0 +1,47 @@
+{
+  "large_existence_certificates": [
+    {
+      "D": 806,
+      "central_binomial_lower_bound": "binomial(D,D/2)>=2^D/(D+1)",
+      "cluster_multiplicative_rank_at_least": 444,
+      "denominator_bit_length": 362,
+      "denominator_sha256_big_endian": "0be65fd47d25480f6583658d574e8583104be1a0b09280113a4e80ce7c1c98ab",
+      "epsilon": "1/100",
+      "exact_inequality": "(D+1)*product(ranges)*2^b<=2^D",
+      "fiber_cardinality_at_least_power_of_two": 444,
+      "n_degree": 898,
+      "optimization_status": "heuristic parameter choice; final lower bound checked exactly",
+      "q": 9,
+      "range_formula": "binomial(D,j+1)-2*binomial(D/2,j+1)+1, 1<=j<q"
+    },
+    {
+      "D": 65884,
+      "central_binomial_lower_bound": "binomial(D,D/2)>=2^D/(D+1)",
+      "cluster_multiplicative_rank_at_least": 35449,
+      "denominator_bit_length": 30435,
+      "denominator_sha256_big_endian": "27f10faec6bb229f940b1544df8f708b05b9d864511c00eb94f03aa6340dbbce",
+      "epsilon": "1/1000",
+      "exact_inequality": "(D+1)*product(ranges)*2^b<=2^D",
+      "fiber_cardinality_at_least_power_of_two": 35449,
+      "n_degree": 70998,
+      "optimization_status": "heuristic parameter choice; final lower bound checked exactly",
+      "q": 71,
+      "range_formula": "binomial(D,j+1)-2*binomial(D/2,j+1)+1, 1<=j<q"
+    },
+    {
+      "D": 5436490,
+      "central_binomial_lower_bound": "binomial(D,D/2)>=2^D/(D+1)",
+      "cluster_multiplicative_rank_at_least": 2877405,
+      "denominator_bit_length": 2559085,
+      "denominator_sha256_big_endian": "b796dd0384a56dea8dbefa1910be88bbba4383191e6e281084da357f1dbcf203",
+      "epsilon": "1/10000",
+      "exact_inequality": "(D+1)*product(ranges)*2^b<=2^D",
+      "fiber_cardinality_at_least_power_of_two": 2877405,
+      "n_degree": 5769998,
+      "optimization_status": "heuristic parameter choice; final lower bound checked exactly",
+      "q": 577,
+      "range_formula": "binomial(D,j+1)-2*binomial(D/2,j+1)+1, 1<=j<q"
+    }
+  ],
+  "scope": "Exact existence bounds for squarefree sequences via the written rational split-completion theorem; no enumeration of the large fibers or completions, and no fixed-epsilon unboundedness."
+}

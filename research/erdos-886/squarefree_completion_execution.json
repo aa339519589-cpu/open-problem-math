@@ -1,0 +1,9 @@
+{
+  "id": "ruzsa-squarefree-completion-audit",
+  "tool": "sage",
+  "status": "ok",
+  "verification": "program_execution_only",
+  "input_sha256": "d4cf113dc3f0ec9e2e987715c3fde6320fdbb71a8998fa6700a5e18350399890",
+  "git_commit": "a8489599f7cf87e654c265180c5e750732670c85",
+  "seconds": 2.614
+}
