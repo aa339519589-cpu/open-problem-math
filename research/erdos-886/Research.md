@@ -83,7 +83,7 @@ The false linear bound is no longer used. The self-contained proof in
 [cyclotomic_footprint_theorem.md](cyclotomic_footprint_theorem.md) establishes,
 for arbitrary conductor sets,
 
-    dim W <= 8 (D/q)^6.
+    dim W <= 4 (D/q)^2.
 
 It uses a Cartesian footprint argument on the prime-power factors of a
 root-of-unity group. A stronger intermediate conclusion produces distinct
@@ -91,15 +91,16 @@ m_1,...,m_s>=q whose union of divisor sets has totient weight at most D.
 The proof includes arbitrary multiplicities and gives, for monic divisors
 of a cyclotomic product of total degree Delta with identical q-jets,
 
-    number of divisors <= (1+Delta/q)^{8(Delta/q)^6}.
+    number of divisors <= (1+Delta/q)^{4(Delta/q)^2}.
 
 This concerns exact polynomial jets. It does not establish the original
 pointwise assertion for arbitrary integers or accidental numerical
 closeness at varying evaluation points.
 
 The Mac exact audit produced 2548 footprint certificates, including
-nonclosed supports. These checks supplement the written proof; they are
-not a Lean formalization of it.
+nonclosed supports. These checks supplement the written proof. The general subgroup
+incidence/counting lemma has now passed Lean kernel verification; the
+Cartesian footprint and volume steps remain written proofs.
 
 ## Integer examples and the coefficient-lattice calculation
 

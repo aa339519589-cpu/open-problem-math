@@ -17,7 +17,7 @@ For r=(r_d)_{d in S}, extend r_d by zero outside S and set
 Let W be any rational linear space of such vectors satisfying a_m=0 for m<q.
 (The equal-degree equation may be imposed in addition.) Then
 
-    dim W <= 8 (D/q)^6.
+    dim W <= 4 (D/q)^2.
 
 If W is nonzero, necessarily D>=q. No downward-closure assumption is made on S.
 
@@ -110,29 +110,50 @@ or unverified coding-theory theorem is needed.
 
 ## 4. Count the possible leading conductors
 
-Write C=D/q and s=dim W>0. By (1), each m_i is between q and D.
-Let V=union_i G_{m_i}, so |V|<=D, and let
-h(zeta)=#{i:zeta in G_{m_i}}. Cauchy-Schwarz gives
+Write s=dim W>0 and V=union_i G_{m_i}; by (1), |V|<=D.
+Use normalized subgroup incidence
 
-    sum_{i,j} gcd(m_i,m_j)
-      = sum_{zeta in V} h(zeta)^2
-      >= (sum_i m_i)^2 / |V|
-      >= s^2 q/C.
+    h(zeta)=sum_i 1_{G_{m_i}}(zeta)/m_i.
 
-Call an ordered pair (i,j) good if gcd(m_i,m_j)>=q/(2C).
-The contribution of the other pairs is at most s^2 q/(2C).
-Since every individual gcd is at most D=Cq, the number of good pairs is
-at least s^2/(2C^2).
+Then sum_{zeta in V} h(zeta)=s, and
 
-Fix i and a good j. In lowest terms write m_j/m_i=b/a.
-Then
+    E := sum_{zeta in V} h(zeta)^2
+       = sum_{i,j} gcd(m_i,m_j)/(m_i m_j)
+       = sum_{i,j} 1/lcm(m_i,m_j).
 
-    a=m_i/gcd(m_i,m_j)<=2C^2,
-    b=m_j/gcd(m_i,m_j)<=2C^2.
+Cauchy-Schwarz gives s^2<=D E.
 
-There are at most floor(2C^2)^2<=4C^4 possible ordered pairs (a,b), and each
-determines m_j uniquely. Hence there are at most 4sC^4 good ordered pairs.
-Combining the two estimates yields s<=8C^6.
+We claim that for fixed m in the set and every positive integer X,
+
+    sum_{b in {m_i}, lcm(m,b)<=X} 1/lcm(m,b) <= X/(m q).
+
+Every occurring least common multiple is L=m k with 1<=k<=floor(X/m).
+For fixed L, the possible b are distinct divisors of L with b>=q.
+The map b -> L/b injects this fiber into {1,...,floor(L/q)}.
+The fiber therefore has at most L/q members and contributes at most 1/q.
+There are at most X/m fibers, proving the claim.
+
+Summing over m and using m>=q bounds the small-lcm contribution by X s/q^2.
+Each of the at most s^2 remaining ordered pairs contributes less than 1/X.
+Consequently
+
+    E <= X s/q^2 + s^2/X.
+
+Set X=2D. Combining with s^2<=D E gives
+
+    s^2 <= 2D^2 s/q^2 + s^2/2,
+
+hence s q^2<=4D^2, as claimed.
+
+This counting step, including the normalized incidence Cauchy-Schwarz
+identity, is formalized in [FootprintCount.lean](FootprintCount.lean).
+The final theorem root_union_quadratic_bound applies to arbitrary finite
+sets A_m with |A_m|=m and |A_m intersection A_b|=gcd(m,b).
+Its six named lemmas passed Lean kernel compilation and the named-axiom
+audit on the existing Mac math-lean runner. The Fourier/Cartesian
+footprint argument in Sections 2-3 and the volume argument below remain
+written proofs, not Lean-formalized claims. See
+[certificates/lean_quadratic_bound.json](certificates/lean_quadratic_bound.json).
 
 ## 5. Repeated factors and actual polynomial divisor fibers
 
@@ -151,7 +172,7 @@ through degree q-1. Their exponent vectors u lie in the box 0<=u_d<=e_d.
 All differences lie in the kernel from Section 1, together with the
 equal-degree equation. Thus the dimension s of their affine span is at most
 
-    8 (D/q)^6 <= 8 (Delta/q)^6.
+    4 (D/q)^2 <= 4 (Delta/q)^2.
 
 Use the norm ||z||=sum_d phi(d)|z_d| on that linear span.
 For distinct u,v, cancel common factors and write F_u/F_v=P/Q, where P,Q
@@ -167,7 +188,7 @@ They lie in the ball of radius Delta+q centered at any one fiber point.
 Comparing s-dimensional volumes gives
 
     |F| <= (1+Delta/q)^s
-         <= (1+Delta/q)^{8(Delta/q)^6}.                         (2)
+         <= (1+Delta/q)^{4(Delta/q)^2}.                         (2)
 
 For s=0 the collection has at most one element and (2) is immediate.
 This treats arbitrary multiplicities; no fixed bound on e_d is required.

@@ -1,0 +1,35 @@
+{
+  "id": "ruzsa-lcm-energy-kernel",
+  "tool": "lean",
+  "status": "ok",
+  "verification": "lean_kernel_and_named_axiom_audit",
+  "input_sha256": "d9e5ac7338f551012d084321526a46f949ed90de9da19418be5da3a0e0e3fff5",
+  "git_commit": "968a7a6d4c561e0b323053318c0d831a954933ba",
+  "theorems": [
+    "Ruzsa886.large_divisor_count",
+    "Ruzsa886.truncated_lcm_row",
+    "Ruzsa886.lcm_energy_upper",
+    "Ruzsa886.cardinal_bound_from_lcm_energy",
+    "Ruzsa886.incidence_lcm_energy",
+    "Ruzsa886.root_union_quadratic_bound"
+  ],
+  "axiom_report": [
+    "'Ruzsa886.large_divisor_count' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Ruzsa886.truncated_lcm_row' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Ruzsa886.lcm_energy_upper' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Ruzsa886.cardinal_bound_from_lcm_energy' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Ruzsa886.incidence_lcm_energy' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Ruzsa886.root_union_quadratic_bound' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  ],
+  "seconds": 11.667,
+  "source_commit": "f45dfe9ff7e6b584b6b6fd9a2af0322903f6d6c9",
+  "source_path": "research/erdos-886/FootprintCount.lean",
+  "run_url": "https://github.com/aa339519589-cpu/test-tool-audit/actions/runs/48801840815",
+  "job_id": 150041644379,
+  "runner": "MacBook-Pro-Lean",
+  "runner_label": "math-lean",
+  "mathlib_revision": "d13f23b723b8a846827a245b89c10fc7d3f11612",
+  "artifact_id": 16529448623,
+  "artifact_sha256": "0365c49ae462451b7371b53adcbeddb5b00eb5fd82eae5490c19dfbc705f7e71",
+  "scope": "General finite set incidence and counting lemma; not a Lean formalization of the entire cyclotomic footprint theorem or of Erdos 886."
+}
