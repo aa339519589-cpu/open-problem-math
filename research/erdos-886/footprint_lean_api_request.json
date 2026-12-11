@@ -1,0 +1,10 @@
+{
+  "research_goal": "Read the pinned local Mathlib API needed to formalize the general root-union packing inequality. This task reports diagnostics only.",
+  "tasks": [
+    {
+      "id": "ruzsa-footprint-api",
+      "tool": "sage",
+      "code": "from pathlib import Path\nimport os, subprocess, json\nproject=Path(os.environ[\"LEAN_PROJECT\"])\nqueries=[\n    r\"(theorem|lemma) sum_mul_sq_le_sq_mul_sq\",\n    r\"(theorem|lemma) sum_sq_le_card_mul_sum_sq\",\n    r\"(theorem|lemma) card_le_card_of_injOn\",\n    r\"(theorem|lemma) card_biUnion\",\n]\nhits=[]\nfor pattern in queries:\n    run=subprocess.run([\"rg\",\"-n\",pattern,str(project/\"Mathlib\")],capture_output=True,text=True)\n    text=run.stdout\n    hits.append({\"query\":pattern,\"matches\":text})\n    print(\"SOURCE_MATCH\",pattern,text[:9000],flush=True)\nPath(\"mathlib_api.json\").write_text(json.dumps(hits,indent=2))\nlean=r\"\"\"import Mathlib\n#check Finset.sum_mul_sq_le_sq_mul_sq\n#check Finset.sum_sq_le_card_mul_sum_sq\n#check Finset.card_le_card_of_injOn\n#check Finset.card_le_card_of_inj_on\n#check Finset.sum_comm\n#check Finset.sum_filter\n#check Finset.sum_boole\n#check Finset.card_biUnion_le\n#check Finset.sum_card_bipartiteAbove_eq_sum_card_bipartiteBelow\n#check Nat.gcd_pos_of_pos_left\n#check Nat.eq_of_mul_eq_mul_left\n#check Nat.div_mul_cancel\n#check Nat.le_div_iff_mul_le\n#check Nat.mul_div_cancel'\n#check Nat.gcd_dvd_left\n#check Finset.card_product\n#check Finset.sum_fiberwise\n\"\"\"\nf=Path.cwd()/\"FootprintApiProbe.lean\";f.write_text(lean)\nr=subprocess.run([\"lake\",\"env\",\"lean\",str(f)],cwd=project,capture_output=True,text=True)\nPath(\"lean_api.txt\").write_text(r.stdout+r.stderr)\nprint(\"LEAN_API_DIAGNOSTICS\",r.stdout+r.stderr,flush=True)\nprint(\"DIAGNOSTIC_ONLY\",json.dumps({\"lean_returncode\":r.returncode,\"not_a_theorem_verification\":True}),flush=True)\n"
+    }
+  ]
+}
