@@ -6,8 +6,8 @@ one fixed epsilon. No novelty claim is made.
 
 ## Exact centering lemma
 
-Let D be positive and even, let a_1,...,a_D be distinct nonnegative
-integers, and put
+Let D be positive and even, let q>=1 be an integer, and let a_1,...,a_D
+be distinct nonnegative integers. Put
 
     P(T) = product_i (T-a_i).
 
@@ -185,3 +185,24 @@ d-sqrt(N)=(d^2-N)/(d+sqrt(N))<
 The same task checks three large existence bounds by exact integer
 products. The large fibers themselves are supplied by the pigeonhole
 proof, not enumerated by the computation.
+
+
+### Recorded exact results
+
+D | q | epsilon | number of displayed upper divisors | ratio rank
+---|---|---|---|---
+16 | 2 | 1/11 | 526 | 14
+18 | 3 | 1/9 | 47 | 15
+20 | 3 | 1/9 | 98 | 17
+
+The following existence bounds hold along infinite sequences; no large
+fiber is represented as if it had been enumerated.
+
+epsilon | D | q | guaranteed upper divisors | guaranteed ratio rank
+---|---|---|---|---
+1/100 | 1076 | 11 | at least 2^531 | at least 531
+1/1000 | 81834 | 82 | at least 2^40913 | at least 40913
+1/10000 | 6468704 | 647 | at least 2^3233306 | at least 3233306
+
+See [the exact certificate](certificates/centering_polynomial_certificate.json)
+and [run provenance](certificates/centering_polynomial_run.json).

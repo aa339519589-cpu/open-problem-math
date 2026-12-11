@@ -1,0 +1,19 @@
+{
+  "id": "ruzsa-centering-polynomial-audit",
+  "tool": "sage",
+  "status": "ok",
+  "verification": "program_execution_only",
+  "input_sha256": "51265459e5a242d9a37fbea0299025d53451c54be43bedee6f1219dbe6a44b77",
+  "git_commit": "b83940401cf71bfee21680d2737c3442ddb3ccae",
+  "seconds": 3.587,
+  "research_source_commit": "fa1202984fa6d682914fdb209d8b5f7b57087221",
+  "run_id": 48848137518,
+  "job_id": 150206016825,
+  "runner": "MacBook-Pro-Local-2",
+  "sage_version": "10.9",
+  "artifact_id": 16557293203,
+  "artifact_sha256": "62ebd1322d7e63edda6b3b3de646f9372c1fbf9a9056b85dff81cec80677ec60",
+  "artifact_bytes": 18674,
+  "download_hash_verified": true,
+  "scope": "Finite polynomial identities and integer witnesses; exact pigeonhole inequalities for infinite-family lower bounds. Not the original uniform upper bound."
+}

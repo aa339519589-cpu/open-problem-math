@@ -287,3 +287,11 @@ exp(c/(epsilon^2 log(1/epsilon))) divisors in the original interval.
 The corresponding necessary rank lower constant improves to log(2)/2.
 These remain lower bounds on possible constants, not a counterexample at
 a fixed epsilon or a proof of uniform boundedness.
+
+
+The centering audit passed: its three explicit fibers have 526, 47 and 98
+upper divisors at epsilon 1/11, 1/9 and 1/9. Exact pigeonhole inequalities
+give infinite-family lower counts 2^531, 2^40913 and 2^3233306 at epsilon
+1/100, 1/1000 and 1/10000. The [certificate](certificates/centering_polynomial_certificate.json)
+and [run record](certificates/centering_polynomial_run.json) retain all
+inputs, finite witnesses and exact scope.
