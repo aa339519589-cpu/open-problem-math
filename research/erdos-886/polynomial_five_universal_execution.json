@@ -1,0 +1,9 @@
+{
+  "id": "ruzsa-polynomial-five-universal",
+  "tool": "sage",
+  "status": "ok",
+  "verification": "program_execution_only",
+  "input_sha256": "5c98ab7b9e704b24f2b92fbf8a8d89739e2997dced2df28ca97ed221038a18d1",
+  "git_commit": "8ebbcfe3aa986c848cf2f04f651f2f84a740840e",
+  "seconds": 2.377
+}

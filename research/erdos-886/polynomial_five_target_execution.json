@@ -1,0 +1,9 @@
+{
+  "id": "ruzsa-polynomial-five-target",
+  "tool": "sage",
+  "status": "ok",
+  "verification": "program_execution_only",
+  "input_sha256": "a223785fa7dd1831cc54b528c7fa2614e216e464ebc193e4bd8b975ffeca6509",
+  "git_commit": "44082770d79f054b270090d747941db67fc9582c",
+  "seconds": 3.301
+}
