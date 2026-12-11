@@ -47,7 +47,7 @@ degree at most q<p:
 
 For degree one the sum is zero. One primary source stating the general
 rational-function version, which includes this case, is Polymath,
-"New equidistribution estimates of Zhang type", Section 4.1:
+"New equidistribution estimates of Zhang type", Section 4B, Lemma 4.2:
 https://msp.org/ant/2014/8-9/ant-v8-n9-p03-p.pdf.
 
 ## 2. Signed rational moment completion
