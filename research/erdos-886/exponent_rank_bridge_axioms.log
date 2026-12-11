@@ -1,0 +1,6 @@
+
+'Ruzsa886Rank.product_residue_decomposition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ruzsa886Rank.same_exponent_residues_not_short' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ruzsa886Rank.exponent_mod_eq_of_coeff_mod_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ruzsa886Rank.card_le_of_integer_exponent_generators' depends on axioms: [propext, Classical.choice, Quot.sound]
+

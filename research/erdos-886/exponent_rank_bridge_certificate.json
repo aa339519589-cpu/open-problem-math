@@ -1,0 +1,21 @@
+{
+  "id": "ruzsa-exponent-rank-bridge",
+  "tool": "lean",
+  "status": "ok",
+  "verification": "lean_kernel_and_named_axiom_audit",
+  "input_sha256": "600e5a0a1a0c447888aa801fac5f7cd78b8e5ce82ff93b263d4890cf885af3ca",
+  "git_commit": "3290b44f56f3da377aef2fefbc36248ee5535f3c",
+  "theorems": [
+    "Ruzsa886Rank.product_residue_decomposition",
+    "Ruzsa886Rank.same_exponent_residues_not_short",
+    "Ruzsa886Rank.exponent_mod_eq_of_coeff_mod_eq",
+    "Ruzsa886Rank.card_le_of_integer_exponent_generators"
+  ],
+  "axiom_report": [
+    "'Ruzsa886Rank.product_residue_decomposition' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Ruzsa886Rank.same_exponent_residues_not_short' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Ruzsa886Rank.exponent_mod_eq_of_coeff_mod_eq' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Ruzsa886Rank.card_le_of_integer_exponent_generators' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  ],
+  "seconds": 14.441
+}

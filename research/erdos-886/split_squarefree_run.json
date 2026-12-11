@@ -1,0 +1,13 @@
+{
+  "source_commit": "f53d3b22a6fb4d766bd4858ff137c30ec15d177e",
+  "execution_commit": "bb9db4330a36dcadc0d87758b4ab402d76ec8eb4",
+  "run_id": 48854393814,
+  "job_id": 150228102819,
+  "runner": "MacBook-Pro-Local-2",
+  "sage_version": "10.9",
+  "artifact_id": 16561467977,
+  "artifact_sha256": "2bf4b999e40a400cb8a8c1e5a949e91efaf22099aaf41bf1bfa91ea344767864",
+  "artifact_bytes": 21314,
+  "artifact_download_hash_verified": true,
+  "scope": "526 explicit polynomial divisors, ratio rank 14, pairwise coprime affine bases, exact strict window at epsilon 1/11. Infinite squarefree specializations are proved in the separate sieve argument; squarefreeness of the displayed huge integer was not computed."
+}

@@ -1,0 +1,13 @@
+{
+  "source_commit": "9d363d21413d13b5e49c06ced3f1f4fe70c6e817",
+  "execution_commit": "3290b44f56f3da377aef2fefbc36248ee5535f3c",
+  "run_id": 48859130956,
+  "job_id": 150244935819,
+  "runner": "MacBook-Pro-Lean",
+  "mathlib_commit": "d13f23b723b8a846827a245b89c10fc7d3f11612",
+  "artifact_id": 16561757184,
+  "artifact_sha256": "0c81368c8ab2689f56a86d327fe9a276c52c50b24103bebedc6273bb3fe76fac",
+  "artifact_bytes": 3110,
+  "artifact_download_hash_verified": true,
+  "scope": "Integer exponent representation implies short-cluster cardinality bound. No epsilon-only rank bound."
+}

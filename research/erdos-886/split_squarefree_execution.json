@@ -1,0 +1,9 @@
+{
+  "id": "ruzsa-split-squarefree-audit",
+  "tool": "sage",
+  "status": "ok",
+  "verification": "program_execution_only",
+  "input_sha256": "ee51bc9ebb543d7939207dd0c7c95f1a1809385a1c28b310ae9b8d4cbe388a5c",
+  "git_commit": "bb9db4330a36dcadc0d87758b4ab402d76ec8eb4",
+  "seconds": 2.391
+}
