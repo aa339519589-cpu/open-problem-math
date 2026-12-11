@@ -68,7 +68,15 @@ records=[]
 for kind in ['GF101','QQ']:
  field=GF(101) if kind=='GF101' else QQ
  C=PolynomialRing(field,names=freevars)
- polys=[C(p) for p in pre];dd=C(disc)
+ indices=[names.index(n) for n in freevars]
+ def convert(p):
+  out={}
+  for ex,coeff in R(p).dict().items():
+   assert all(ex[j]==0 for j in range(len(names)) if j not in indices)
+   cc=QQ(coeff)
+   out[tuple(ex[j] for j in indices)]=field(cc.numerator())/field(cc.denominator())
+  return C(out)
+ polys=[convert(p) for p in pre];dd=convert(disc)
  rec={'field':kind,'stage':'started','generator_count':len(polys)}
  print('GROEBNER_STAGE '+json.dumps(rec),flush=True)
  signal.alarm(900)
