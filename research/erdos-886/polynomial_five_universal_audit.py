@@ -54,7 +54,7 @@ eliminate_linear(rem9[1],'a0')
 eliminate_linear(rem9[2],'b0')
 rem9=subp(rem9)
 equations=[R(rem6[j]) for j in [2,3,4]]+[R(rem7[j]) for j in [2,3,4]]+[R(rem9[j]) for j in [0,3,4]]
-symbolic=[{'degree':int(p.total_degree()),'factorization':str(p.factor()),'polynomial':str(p)} for p in equations]
+symbolic=[{'degree':int(p.total_degree()),'factorization':str(p.factor()) if p else '0','polynomial':str(p)} for p in equations]
 print('SYMBOLIC_RESIDUALS '+json.dumps(symbolic),flush=True)
 with open('degree16_symbolic_equations.json','w') as f:
     json.dump({'normalization':'2A monic of degree 8; its T^7 coefficient is 0; B has degree 7 and leading coefficient 1; five nonzero targets c_i','solved_coefficients':solves,'residual_equations':symbolic},f,indent=2)
@@ -78,7 +78,7 @@ def fully(p):
         p=q
     raise AssertionError('substitution did not stabilize')
 reduced=[fully(p) for p in equations]
-remaining=[str(p.factor()) for p in reduced]
+remaining=[str(p.factor()) if p else '0' for p in reduced]
 E=PolynomialRing(QQ,names=('mu','h'))
 mu,hsp=E.gens()
 ev={v['e1']:R(0),v['e2']:R(0)}
@@ -88,11 +88,11 @@ target_full=W([fully(c) for c in target.list()])
 target_centered=PolynomialRing(E,'w')([hom(c) for c in target_full.list()])
 wc=target_centered.parent().gen()
 assert target_centered==K*prod(wc-mu-j*hsp for j in [-2,-1,0,1,2])
-for p in centered:print('UNIVERSAL_REMAINDER '+str(p.factor()),flush=True)
+for p in centered:print('UNIVERSAL_REMAINDER '+(str(p.factor()) if p else '0'),flush=True)
 out={'scope':'Universal exact coefficient elimination, deg(2A)=8, deg B=7, normalized leading coefficients 1.',
      'eliminated_coefficients':[{'variable':str(k),'value':str(fully(val))} for k,val in sub.items()],
      'remaining_equations_e1_e2':remaining,
-     'remaining_equations_centered':[str(p.factor()) for p in centered],
+     'remaining_equations_centered':[str(p.factor()) if p else '0' for p in centered],
      'target_polynomial_centered':str(target_centered),
      'centered_target_product_verified':True,'elapsed_seconds':time.time()-started}
 with open('polynomial_five_universal_certificate.json','w') as f:json.dump(out,f,indent=2,sort_keys=True)
