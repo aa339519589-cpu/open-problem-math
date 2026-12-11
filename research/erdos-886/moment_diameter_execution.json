@@ -1,0 +1,9 @@
+{
+  "id": "ruzsa-moment-diameter-audit",
+  "tool": "sage",
+  "status": "ok",
+  "verification": "program_execution_only",
+  "input_sha256": "aad6c568a754d715210723b23c2e98a1909e64c8c656c64818cbb83da8fcdc7a",
+  "git_commit": "dd1e4ef1b6e7d028092d6a035898faf763df4ffd",
+  "seconds": 2.212
+}

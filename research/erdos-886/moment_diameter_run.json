@@ -1,0 +1,16 @@
+{
+  "task": "ruzsa-moment-diameter-audit",
+  "source_repository": "aa339519589-cpu/open-problem-math",
+  "source_commit": "3bf895670f778d776b38de9c00c3e4dc39400e61",
+  "execution_repository": "aa339519589-cpu/test-tool-audit",
+  "execution_commit": "dd1e4ef1b6e7d028092d6a035898faf763df4ffd",
+  "run_id": 48862500845,
+  "job_id": 150256907169,
+  "runner": "MacBook-Pro",
+  "input_sha256": "aad6c568a754d715210723b23c2e98a1909e64c8c656c64818cbb83da8fcdc7a",
+  "artifact_id": 16563073521,
+  "artifact_sha256": "d549099c1fd16a15c9acbd5b85e2cdb0d5b8567dabd43e351fedf16495a814e5",
+  "artifact_size": 9686,
+  "download_hash_verified": true,
+  "scope": "Exact rational certificates for the written moment-diameter barrier; no assertion on arbitrary divisor clusters."
+}
