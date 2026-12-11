@@ -1,0 +1,35 @@
+{
+  "asymptotic_lower_bound": "E_{epsilon,4}(X) >= X^(1/2-3*epsilon/2-o(1)) for 0<epsilon<1/4 (written argument)",
+  "differential_identity": "Delta=4*x*(x*xprime^2-2*(A+c)*Aprime*xprime+x*Aprime^2)",
+  "fixed_family_elimination": "(-16) * (z - 100) * (z - 25) * (z - 4)",
+  "fixed_family_trace_targets": [
+    0,
+    4,
+    25,
+    100
+  ],
+  "point": {
+    "T": "100000000",
+    "epsilon": "7/30",
+    "n": "9999999999999970000000000000027299999999999991800000000000000576",
+    "ordered_divisors": [
+      "99999999999999850000001000000024",
+      "99999999999999870000000000000036",
+      "99999999999999900000000000000009",
+      "99999999999999950000000000000004"
+    ],
+    "strict_interval_certificate": "(10*T^2)^15 < n^4; written proof gives d-sqrt(n)<10*T^2"
+  },
+  "refuted_auxiliary_claim": "fourth factorial moment <= X^(1-4*epsilon+o(1)) when 1/5<epsilon<1/4",
+  "scope": "Symbolic identities and one exact integer instance. No finite search is used to claim a universal theorem. Erdos 886 remains unresolved here.",
+  "symbolic_ring": "QQ[T,a,b,c], d=b+c-a",
+  "zero_polynomial_identities": [
+    "F1_minus_F2",
+    "F2_minus_F3",
+    "F3_minus_R",
+    "R_minus_S",
+    "complementary_quartets",
+    "complementary_symmetric_pairs",
+    "largest_pair_difference"
+  ]
+}

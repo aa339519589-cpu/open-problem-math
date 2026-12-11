@@ -1,0 +1,25 @@
+{
+  "source_commit": "8988ecd829e60e04ac77d70d724138c004947116",
+  "execution_repository": "aa339519589-cpu/test-tool-audit",
+  "execution_commit": "2f10ea4ba91b210d12b04e7eebab0b3c08baa2da",
+  "run_id": 48818612249,
+  "job_id": 150101016533,
+  "runner": "MacBook-Pro-Local-2",
+  "status": "success",
+  "math_execution_seconds": 2.083,
+  "input_sha256": "26dcd26bdbe63d02315237b5f69ef18237e830c640ca3c0db706e953f1d3f854",
+  "artifact": {
+    "id": 16538309291,
+    "name": "erdos-886-four-divisor-tail-results",
+    "bytes": 5443,
+    "sha256": "46a86f36087404d37a71d7867e2313d1dc0d1101584b4f1d5bf865f646199e56"
+  },
+  "prior_attempt": {
+    "run_id": 48817231226,
+    "job_id": 150096078035,
+    "status": "failed",
+    "reason": "Sage QQ(51,50) API call was invalid; changed to QQ(51)/50. The preceding polynomial identities and integer comparisons had passed."
+  },
+  "verification_scope": "Exact symbolic identities and one integer instance. The asymptotic family count and five-pair polynomial theorem have written proofs, not full Lean verification.",
+  "original_problem_solved": false
+}

@@ -176,3 +176,22 @@ guarantees at least 2^237, 2^17653, and 2^1368392 positive divisors, respectivel
 at the fixed values epsilon=1/100, 1/1000, and 1/10000, along infinite square
 polynomial sequences. These counts do not grow along their fixed-parameter
 sequences.
+
+## Fourth-moment obstruction and polynomial traces
+
+[four_divisor_tail_obstruction.md](four_divisor_tail_obstruction.md) proves
+E_{epsilon,4}(X)>=X^{1/2-3epsilon/2-o(1)} for every fixed 0<epsilon<1/4,
+using three independent offsets and controlling parameter collisions.
+Consequently the proposed fourth factorial-moment bound
+X^{1-4epsilon+o(1)} fails throughout 1/5<epsilon<1/4.
+
+[polynomial_trace_reduction.md](polynomial_trace_reduction.md) proves an
+at-most-five bound for unordered complementary polynomial factor pairs at
+fourth-root contact. The proof controls shared-root multiplicities in a
+common differential polynomial. The moving-target and integer-transfer
+steps are explicitly not inferred from that polynomial statement.
+
+The [symbolic certificate](certificates/four_divisor_certificate.json) and
+[Mac run record](certificates/four_divisor_run.json) verify the displayed
+identities and one exact integer instance. They do not replace the written
+asymptotic and multiplicity arguments.
