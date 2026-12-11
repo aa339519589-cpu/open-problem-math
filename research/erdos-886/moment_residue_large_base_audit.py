@@ -69,7 +69,12 @@ defect=sum((U*y+(y%2))**2 for y in A)-sum((U*y+(y%2))**2 for y in B)
 assert defect==8*U
 cert['mixed_moment_defect']=str(defect)
 D=32;q=12;mods=admissible(D,q);M0=lcm(mods)
-coefficient_bound=ZZ(D)*ZZ(D)**(q-1)
+endpoint_upper=(QQ(7)/20)*(2*D-1)
+k0=1
+while k0*k0<=endpoint_upper:k0+=1
+q0=2*k0
+assert q>=q0
+coefficient_bound=ZZ(D)*ZZ(D)**(q0-1)
 bigbase=M0*(coefficient_bound//M0+1)
 assert bigbase>coefficient_bound and bigbase%2==0
 nodes=[bigbase*i+(i%2) for i in range(D)]
@@ -81,7 +86,7 @@ assert ZZ(nodes[1]).gcd(ZZ(nodes[2]))==1
 # log(2)<7/10, so this rational inequality strictly contradicts (4).
 k=(q+1)//2
 assert QQ(k*k)>(QQ(7)/20)*(2*D-1)
-large={'D':D,'q':q,'admissible_prime_powers':mods,'base':str(bigbase),
+large={'D':D,'q':q,'sufficient_initial_moment_count':q0,'admissible_prime_powers':mods,'base':str(bigbase),
  'coefficient_l1_bound':str(coefficient_bound),'gcd_of_node_differences':1,
  'combined_kernel_dimension':int(D-rank),'residue_rank':int(matrix(QQ,C).rank()),
  'ceil_half_q_squared':k*k,'rational_upper_for_endpoint_bound':str((QQ(7)/20)*(2*D-1)),

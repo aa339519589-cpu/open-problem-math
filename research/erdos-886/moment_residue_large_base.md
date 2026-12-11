@@ -151,6 +151,22 @@ q>2 epsilon D, yields the same explicit bounded-size restriction for
 this large-base class. It does not convert an arbitrary divisor of
 P(t)^2 into a polynomial factor.
 
+Only the first q0 moments are needed here, where q0 is any integer with
+ceil(q0/2)^2 > (D-1/2)log 2. Thus, if q>=q0, the base condition can be
+weakened to
+
+    B > D max(1,D-1+R)^(q0-1),
+
+which has logarithm O(sqrt(D) log(D+R)) for a suitable q0=O(sqrt(D)).
+This is stronger than requiring the large-base bound at the full q.
+
+The signed-digit implication behind Section 3 is also submitted to the
+existing Lean runner in NoCarry.lean: an integer power sum at a positive
+base B, with every coefficient of absolute value less than B, can vanish
+only when all its coefficients vanish. The formal statement is this
+integer lemma and its power-sum representation; it is not a formal proof
+of the full original conjecture. Verification status is recorded separately.
+
 ## 5. A mixed coefficient that residue counts miss
 
 Take the equal-moment sets A={0,4,5}, B={1,2,6}. They have the same
