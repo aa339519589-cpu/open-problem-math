@@ -1,0 +1,21 @@
+{
+  "source_commit": "6eae077550953d50987987b2e8cf473985ad0e62",
+  "execution_commit": "c0f52e191c718b02e3a0cef2e7d9d3531fd0b346",
+  "run_id": 48894432897,
+  "job_id": 150369129460,
+  "run_url": "https://github.com/aa339519589-cpu/test-tool-audit/actions/runs/48894432897",
+  "runner": "MacBook-Pro-Lean",
+  "runner_labels": [
+    "self-hosted",
+    "macOS",
+    "ARM64",
+    "math-lean"
+  ],
+  "mathlib_commit": "d13f23b723b8a846827a245b89c10fc7d3f11612",
+  "input_sha256": "08130255d35cdf05e372eecddf8f8fa2202c44e8a78cb691d952c3896d852d77",
+  "artifact_id": 16580125289,
+  "artifact_sha256": "d76599b4d7bbb62912063a43bd0523de025c8b37655c88f6411828cd3471ff19",
+  "artifact_digest_verified": true,
+  "verification": "lean_kernel_and_named_axiom_audit",
+  "scope": "Integer signed digits and equivalent finite integer power sums only. The original uniform divisor conjecture is not asserted."
+}

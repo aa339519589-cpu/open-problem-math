@@ -1,0 +1,21 @@
+{
+  "id": "ruzsa-no-carry-lean",
+  "tool": "lean",
+  "status": "ok",
+  "verification": "lean_kernel_and_named_axiom_audit",
+  "input_sha256": "08130255d35cdf05e372eecddf8f8fa2202c44e8a78cb691d952c3896d852d77",
+  "git_commit": "c0f52e191c718b02e3a0cef2e7d9d3531fd0b346",
+  "theorems": [
+    "Ruzsa886NoCarry.balanced_digit_zero",
+    "Ruzsa886NoCarry.horner_zero_forces_coefficients",
+    "Ruzsa886NoCarry.horner_eq_power_sum",
+    "Ruzsa886NoCarry.power_sum_zero_forces_coefficients"
+  ],
+  "axiom_report": [
+    "'Ruzsa886NoCarry.balanced_digit_zero' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Ruzsa886NoCarry.horner_zero_forces_coefficients' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Ruzsa886NoCarry.horner_eq_power_sum' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Ruzsa886NoCarry.power_sum_zero_forces_coefficients' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  ],
+  "seconds": 16.437
+}
