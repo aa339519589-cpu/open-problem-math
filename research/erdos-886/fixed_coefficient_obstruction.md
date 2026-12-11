@@ -93,5 +93,7 @@ gives d_r=product Phi_d(T)^(1+r_d), a divisor of n=P^2. The program checked
 distinctness, divisibility, P<d_r, and the exact integer inequality
 (d_r-P)^b<P^(b-2), where epsilon=1/b.
 
-These are finite lower bounds. Different rows use different epsilon.
-They do not give an unbounded family for a fixed epsilon.
+These original checks were finite lower bounds. The later proof in
+infinite_family_lower_bounds.md promotes each row to every integer T>=10^6
+at its stated fixed epsilon. It does not yield unbounded cardinality at
+any fixed epsilon.

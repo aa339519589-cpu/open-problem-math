@@ -153,3 +153,18 @@ The new infinite-family audit is recorded in
 [certificates/infinite_family_run.json](certificates/infinite_family_run.json),
 with its exact mathematical output in
 [certificates/infinite_family_certificates.json](certificates/infinite_family_certificates.json).
+
+## Amplification and improved lower-bound constant
+
+[amplification_and_tail_obstruction.md](amplification_and_tail_obstruction.md)
+proves a multiplicative amplification lemma and states the precise
+power-saving exceptional-set bound that would suffice for the original
+conjecture. It also proves that a proposed loss coefficient A(r) cannot
+grow faster than O(sqrt(log r*log log r)). No lower bound for A(r) is assumed.
+
+[sharper_lower_bound.md](sharper_lower_bound.md) replaces power moments by
+integer-valued binomial moments and uses every difference of a moment
+fiber. With the cited Boolean-cube sumset theorem, it proves that for every
+c<log(2)*log(3)/8 and every sufficiently small fixed epsilon, infinitely
+many square integers have at least exp(c/(epsilon^2*log(1/epsilon)))
+required divisors. This is still a fixed-epsilon finite lower bound.
