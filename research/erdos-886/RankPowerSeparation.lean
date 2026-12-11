@@ -16,7 +16,7 @@ theorem bernoulli_step (b k : ℕ) :
             nlinarith [Nat.zero_le ((k + 1) * b ^ k)]
       _ ≤ (b + 1) ^ (k + 1) * (b + 1) :=
         Nat.mul_le_mul_right (b + 1) ih
-      _ = (b + 1) ^ (k + 1 + 1) := by rw [pow_succ]
+      _ = (b + 1) ^ (k + 1 + 1) := (pow_succ (b + 1) (k + 1)).symm
 
 theorem scaled_gap (a b g k : ℕ) (hab : b < a) :
     (k + 1) * g * b ^ k ≤ g * a ^ (k + 1) - g * b ^ (k + 1) := by
@@ -47,7 +47,7 @@ theorem scaled_power_gap (a b g k : ℕ) (hg : 0 < g) (hab : b < a) :
   have hfirst :
       (k + 1) ^ (k + 1) * (g * b ^ (k + 1)) ^ k ≤
         ((k + 1) * g * b ^ k) ^ (k + 1) := by
-    simpa only [mul_pow, pow_mul, mul_comm, mul_left_comm, mul_assoc] using hmul
+    simpa only [mul_pow, ← pow_mul, mul_comm, mul_left_comm, mul_assoc] using hmul
   have hsecond :
       ((k + 1) * g * b ^ k) ^ (k + 1) ≤
         (g * a ^ (k + 1) - g * b ^ (k + 1)) ^ (k + 1) := by
@@ -79,18 +79,18 @@ theorem no_small_power_pair (a b g k n : ℕ)
     calc
       n ^ k ≤ ((g * b ^ (k + 1)) ^ 2) ^ k := by gcongr
       _ = ((g * b ^ (k + 1)) ^ k) ^ 2 := by
-        simp only [pow_mul, mul_comm]
+        simp only [← pow_mul, mul_comm]
       _ ≤ ((g * a ^ (k + 1) - g * b ^ (k + 1)) ^ (k + 1)) ^ 2 := by
         gcongr
       _ = (g * a ^ (k + 1) - g * b ^ (k + 1)) ^ (2 * (k + 1)) := by
-        simp only [pow_mul, mul_comm]
+        simp only [← pow_mul, mul_comm]
   omega
 
 theorem card_le_of_injective_residues {S : Type*} [Fintype S]
     (k m : ℕ) (hm : 0 < m) (f : S → Fin k → ZMod m)
     (hf : Function.Injective f) :
     Fintype.card S ≤ m ^ k := by
-  letI : NeZero m := ⟨by omega⟩
+  let : NeZero m := ⟨by omega⟩
   have h := Fintype.card_le_of_injective f hf
   simpa using h
 
