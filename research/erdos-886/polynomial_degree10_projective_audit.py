@@ -61,9 +61,12 @@ charts=[
  {'name':'z_e2_e3_zero_a8_nonzero','fixed':{'z':0,'e2':0,'e3':0,'a8':1},'free':[]}]
 records=[]
 for ch in charts:
- C=PolynomialRing(QQ,names=ch['free'] or ['dummy'])
+ cnames=list(ch['free'])
+ while len(cnames)<2:cnames.append('aux'+str(len(cnames)))
+ C=PolynomialRing(QQ,names=cnames)
  env={v[k]:R(val) for k,val in ch['fixed'].items()}
  generators=[C(p.subs(env)) for p in top]
+ generators += [x for x in C.gens() if str(x).startswith('aux')]
  dd=C(disc.subs(env))
  I=C.ideal(generators);G=I.groebner_basis()
  rec={'chart':ch['name'],'generators':[str(p) for p in generators],
@@ -87,9 +90,9 @@ for ch in charts:
    if I.dimension()==0:
     sols=I.variety(ring=QQ)
     rec['rational_solutions']=[{str(k):str(a) for k,a in s.items()} for s in sols]
- records.append(rec);print('PROJECTIVE_CHART '+json.dumps(rec),flush=True)
+ records.append(rec);print('PROJECTIVE_CHART '+json.dumps({'chart':rec['chart'],'status':rec['status'],'dimension':rec['dimension'],'groebner_basis':rec['groebner_basis'],'certificate_checked':rec.get('certificate_checked',False)}),flush=True)
 out={'scope':'Exhaustive weighted projective charts for the positive-degree coefficient conditions in the centered degree-ten trace case.',
-'charts':records,'origin_has_repeated_targets':f.subs({x:0 for x in R.gens()})==w**5,
+'charts':records,'origin_has_repeated_targets':W([p.subs({x:0 for x in R.gens()}) for p in f.list()])==w**5,
 'elapsed_seconds':time.time()-started}
 with open('polynomial_degree10_projective_certificate.json','w') as g:json.dump(out,g,indent=2,sort_keys=True)
 print('MATH_RESULT '+json.dumps({'elapsed_seconds':out['elapsed_seconds'],'chart_statuses':[(x['chart'],x['status']) for x in records]}),flush=True)
