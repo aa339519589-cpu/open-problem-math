@@ -1,0 +1,17 @@
+{
+  "research_source_commit": "58b8ac0b55aa763980b9ea5c36a301060e6d927b",
+  "execution_commit": "9d2c285cc700a5d165fece55af017be6499b1036",
+  "run_id": 48846455350,
+  "job_id": 150200079231,
+  "runner": "MacBook-Pro-Lean",
+  "mathlib_commit": "d13f23b723b8a846827a245b89c10fc7d3f11612",
+  "artifact_id": 16557341087,
+  "artifact_sha256": "9cf8f721b239f695880f0196aa9b81703b0276d8c899f9dc90c9f0ebb5887a57",
+  "download_hash_verified": true,
+  "scope": "Five named power-gap and abstract finite-residue-cardinality lemmas only. The free abelian valuation quotient and the original Ruzsa conjecture are not formalized here.",
+  "failed_previous_attempt": {
+    "execution_commit": "7910e3ecfbce83d1b5087aeec854edc83bc673ef",
+    "run_id": 48845162127,
+    "reason": "Exponent normalization and a style linter; corrected without new axioms."
+  }
+}

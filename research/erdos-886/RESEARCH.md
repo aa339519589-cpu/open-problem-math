@@ -268,3 +268,22 @@ give ranks at least 151, 11151 and 864249 at epsilon 1/100, 1/1000 and
 The [finite audit](certificates/rank_specialization_certificate.json) checks
 three smaller explicit families directly in the original open interval.
 Its [run record](certificates/rank_specialization_run.json) gives provenance.
+
+
+The five auxiliary lemmas in [RankPowerSeparation.lean](RankPowerSeparation.lean)
+passed Lean kernel checking and the named axiom audit. They cover integer
+power separation and cardinality under an abstract injective residue map;
+they do not formalize the valuation lattice quotient or the full conjecture.
+The [certificate](certificates/rank_power_lean_certificate.json) and
+[run record](certificates/rank_power_lean_run.json) retain the exact scope.
+
+## More efficient centering of polynomial divisor fibers
+
+[centering_polynomial.md](centering_polynomial.md) gives a centering
+construction of total degree D+2q for a fixed-cardinality Boolean moment
+fiber on D nodes. It yields, for every c<(log 2)^2/2 and sufficiently small
+fixed epsilon, infinitely many n with at least
+exp(c/(epsilon^2 log(1/epsilon))) divisors in the original interval.
+The corresponding necessary rank lower constant improves to log(2)/2.
+These remain lower bounds on possible constants, not a counterexample at
+a fixed epsilon or a proof of uniform boundedness.
