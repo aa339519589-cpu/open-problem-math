@@ -4,11 +4,13 @@ Conditional consequences of a hypothetical counterexample of globally least rati
 
 Write \(k=\overline{\mathbb Q}\) inside \(\mathbb C\) and \(F_U=\operatorname{acl}_{\mathbb C} k(U,\exp U)\) for a true rational input space \(U\). Let \(V\) be such a minimal bad space and let \(F=F_V\), of transcendence degree \(n-1\). Its normalized residual relation for a rational basis \(b_i\) is \(\sum_i c_i\omega_i=0\), where \(\omega_i=d\log e^{b_i}-db_i\). The residual forms of any true rank-\((n-1)\) subspace of \(V\) are independent by the one-derivation Ax bound: a nonzero derivation killing the residuals would have constant field of transcendence degree at least \(j\) from its \(j\) independent true constant inputs, and the remaining inputs would contribute at least \(n-j\) over that constant field. If all inputs were constant, the derivation would vanish. It follows that the \(\omega_i\) span \(\Omega_{F/k}\) and the vector \(c\) has rationally independent coordinates: any rational linear relation on its coordinates would put \(c\) in the span of a rational hyperplane and give a residual dependence there.
 
-## One new actual pair cannot yield a second bad plane
+## The exact field of a one-direction replacement
 
-Let \(z\) be actual with \((z,e^z)\notin F^2\), and set \(G=\operatorname{acl}_{\mathbb C}F(z,e^z)\). Every other rank-\(n\) rational plane \(W\) in \(V+\mathbb Qz\) has \(F_W=G\), hence is not bad. If \(W\) contains \(z\), its rank-\((n-1)\) intersection with \(V\) already generates \(F\) up to algebraic closure, so the result is immediate.
-
-Otherwise \(W\) is the graph of a nonzero rational shear \(b_i\mapsto b_i+m_i z\). If a derivation \(D\) of \(G\) kills \(F_W\), the true output products imply \(\omega_i(D)=-m_i\omega_z(D)\). Thus \((c\cdot m)\omega_z(D)=0\), giving \(\omega_z(D)=0\) and then \(D|_F=0\). Since \(D(b_i+m_i z)=0\) for a nonzero \(m_i\), it kills \(z\), then \(e^z\), hence all of \(G\). Characteristic zero gives \(F_W=G\). In particular genuine period insertion or one rational-period shear cannot work when the actual \(\tau=2\pi i\) is outside \(F\). If \(\tau\) already belongs to \(F\), any rank-\(n\) subspace containing it inside \(V+\mathbb Q\tau\) is bad instead.
+Let \(z\notin V\) be actual. Every other rank-\(n\) rational plane \(W\subset V+\mathbb Qz\) has
+\[
+F_W=\operatorname{acl}_{\mathbb C}F(z,e^z).
+\]
+Indeed \(H'=W\cap V\) has rank \(n-1\), so minimality forces \(F_{H'}=F\). An actual \(w=v+qz\in W\), with \(v\in V\) and \(q\in\mathbb Q^\times\), recovers \(z\) and its true \(e^z\) algebraically from \(w,e^w,F\). The reverse containment follows by expressing the actual inputs and outputs of \(W\) with these same quantities. This proof does not need Ax. In particular \(W\) is not bad if either \(z\) or \(e^z\) is outside \(F\). If \(z=\tau\) and \(\tau\in F\), the replacement preserving the period is bad instead. If \(\tau\notin F\), all nontrivial period shears and all replacements containing \(\tau\) increase the transcendence degree to \(n\).
 
 ## Two genuine bad fields: exact test at a supplied torsion match
 
