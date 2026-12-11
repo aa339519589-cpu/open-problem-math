@@ -1,0 +1,9 @@
+{
+  "id": "ruzsa-polynomial-degree12-odd",
+  "tool": "sage",
+  "status": "ok",
+  "verification": "program_execution_only",
+  "input_sha256": "14de16c1ebee9f4329f66bd0099ae7d6acbe3f40f904f62b2c1a568f2f2b009b",
+  "git_commit": "64553fc4a1e07dcfcaccfac8af8b956eb0c8bc4f",
+  "seconds": 3.137
+}

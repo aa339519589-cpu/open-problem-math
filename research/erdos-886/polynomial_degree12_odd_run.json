@@ -1,0 +1,13 @@
+{
+  "source_commit": "bcd5db3f2ae5ac1732e647f34f9a3128911b4882",
+  "execution_commit": "64553fc4a1e07dcfcaccfac8af8b956eb0c8bc4f",
+  "run_id": 48888193690,
+  "job_id": 150347499853,
+  "run_url": "https://github.com/aa339519589-cpu/test-tool-audit/actions/runs/48888193690",
+  "input_sha256": "14de16c1ebee9f4329f66bd0099ae7d6acbe3f40f904f62b2c1a568f2f2b009b",
+  "artifact_id": 16575691296,
+  "artifact_sha256": "22e9b392d6d79e808c4dc087450a5d5c3eae44a44e5b82227948e51233827d0f",
+  "artifact_digest_verified": true,
+  "status": "success",
+  "scope": "Necessary-equation derivation only; no branch exclusion."
+}
