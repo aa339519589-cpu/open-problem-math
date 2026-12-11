@@ -1,0 +1,62 @@
+{
+  "asymptotic_constant": "log(2)*log(3)/8 (written proof)",
+  "auxiliary_integer_check": "2^19 < 3^12",
+  "external_input": "Boolean-cube sumset inequality, Becker-Ivanisvili-Krachun-Madrid arXiv:2404.04486v2 Theorem 1.4, n=2",
+  "records": [
+    {
+      "D": 299,
+      "L_definition": "ceil(2^D / product(binomial(D,j)+1,j=1..q))",
+      "candidate_selection": "floating log-gamma screen; exact integer certification; no optimality claim",
+      "certified_positive_divisor_log2_floor": 237,
+      "epsilon_denominator": 100,
+      "exact_comparison": "L^19 >= (2^(b+1)+1)^12",
+      "exponent_lower_bound": "19/12 < log(3)/log(2)",
+      "guaranteed_moment_fiber_log2_floor": 151,
+      "polynomial_n_degree": 598,
+      "q": 6,
+      "q_screen_range": [
+        2,
+        100
+      ],
+      "range_product_bits": 148,
+      "strict_contact_margin": 2
+    },
+    {
+      "D": 22499,
+      "L_definition": "ceil(2^D / product(binomial(D,j)+1,j=1..q))",
+      "candidate_selection": "floating log-gamma screen; exact integer certification; no optimality claim",
+      "certified_positive_divisor_log2_floor": 17653,
+      "epsilon_denominator": 1000,
+      "exact_comparison": "L^19 >= (2^(b+1)+1)^12",
+      "exponent_lower_bound": "19/12 < log(3)/log(2)",
+      "guaranteed_moment_fiber_log2_floor": 11151,
+      "polynomial_n_degree": 44998,
+      "q": 45,
+      "q_screen_range": [
+        2,
+        500
+      ],
+      "range_product_bits": 11348,
+      "strict_contact_margin": 2
+    },
+    {
+      "D": 1729999,
+      "L_definition": "ceil(2^D / product(binomial(D,j)+1,j=1..q))",
+      "candidate_selection": "floating log-gamma screen; exact integer certification; no optimality claim",
+      "certified_positive_divisor_log2_floor": 1368392,
+      "epsilon_denominator": 10000,
+      "exact_comparison": "L^19 >= (2^(b+1)+1)^12",
+      "exponent_lower_bound": "19/12 < log(3)/log(2)",
+      "guaranteed_moment_fiber_log2_floor": 864249,
+      "polynomial_n_degree": 3459998,
+      "q": 346,
+      "q_screen_range": [
+        2,
+        2000
+      ],
+      "range_product_bits": 865750,
+      "strict_contact_margin": 2
+    }
+  ],
+  "scope": "Fixed-epsilon infinite-family lower bounds. Not unbounded at any fixed epsilon."
+}

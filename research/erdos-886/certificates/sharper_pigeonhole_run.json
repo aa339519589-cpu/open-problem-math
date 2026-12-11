@@ -1,0 +1,27 @@
+{
+  "source_commit": "ef0190e40ba5b8039e74efd06b0f23eee133036a",
+  "execution_repository": "aa339519589-cpu/test-tool-audit",
+  "execution_commit": "64380df6c4600772cc19e8e9386683cc7eb80de2",
+  "run_id": 48812126908,
+  "successful_job_id": 150081164559,
+  "run_url": "https://github.com/aa339519589-cpu/test-tool-audit/actions/runs/48812126908",
+  "runner": "MacBook-Pro-Local-2",
+  "labels": [
+    "self-hosted",
+    "macOS",
+    "ARM64",
+    "math-local"
+  ],
+  "status": "success",
+  "math_execution_seconds": 3.348,
+  "input_sha256": "5f6d3baba41b4798b6c2467ad900d2bd5fa20b591c40e62da3020125507b4aa7",
+  "artifact": {
+    "id": 16536388303,
+    "name": "erdos-886-sharper-pigeonhole-results",
+    "bytes": 4513,
+    "sha256": "b33720f49abd51892a536b727a1193d18c955c086f32d24c4522e3fff765dccc"
+  },
+  "retry_note": "Initial job 150078009114 failed at checkout with SSL_ERROR_SYSCALL before mathematical execution. Only the failed job was retried.",
+  "verification": "Exact integer arithmetic for the stated finite parameter inequalities. The Boolean-cube sumset theorem and all-parameter transfer are written mathematical inputs; no exhaustive fiber enumeration.",
+  "original_problem_solved": false
+}

@@ -168,3 +168,11 @@ fiber. With the cited Boolean-cube sumset theorem, it proves that for every
 c<log(2)*log(3)/8 and every sufficiently small fixed epsilon, infinitely
 many square integers have at least exp(c/(epsilon^2*log(1/epsilon)))
 required divisors. This is still a fixed-epsilon finite lower bound.
+
+The exact numerical audit passed on the Mac runner and is recorded in
+[certificates/sharper_pigeonhole_run.json](certificates/sharper_pigeonhole_run.json).
+Its [integer certificate](certificates/sharper_pigeonhole_certificate.json)
+guarantees at least 2^237, 2^17653, and 2^1368392 positive divisors, respectively,
+at the fixed values epsilon=1/100, 1/1000, and 1/10000, along infinite square
+polynomial sequences. These counts do not grow along their fixed-parameter
+sequences.
