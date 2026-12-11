@@ -1,0 +1,52 @@
+{
+  "target": "Erdos 886; original conjecture unresolved by these auxiliary results",
+  "certificate_archive": {
+    "path": "certificates/exact_certificates.zip",
+    "bytes": 112099,
+    "sha256": "12ff0c098b60caddee522d3108e9407f41fc7e1b3c6c8e4c5d899a7e6d4bab08",
+    "git_blob": "67e6462de5a183a77b4ec4ceb3e7746301984cf6"
+  },
+  "execution_repository": "aa339519589-cpu/test-tool-audit",
+  "runs": [
+    {
+      "name": "rank-cost",
+      "source_commit": "a80a0de374f86533604bb1f639be6ff06231eb71",
+      "run_id": 48786458470,
+      "job_id": 149987982023,
+      "input_sha256": "bea16c8201c8105ff038d866bf896782b2d178f52f402c701975e571bc2b9a61",
+      "artifact_id": 16523296978,
+      "artifact_sha256": "ab5cdacd77dbfd0999ed81ec01c2b000a1c90d26504ffca93f134e5c6861bf64",
+      "exit_code": 0
+    },
+    {
+      "name": "signed-fibers",
+      "source_commit": "f4d48066d9a9fb17979514e598e28864bd525418",
+      "run_id": 48790196215,
+      "job_id": 150000910139,
+      "input_sha256": "7a9563e6c9323635a8b8cbff5aaf430bf6dc06e7842ba236db71fae270d084a2",
+      "artifact_id": 16524941374,
+      "artifact_sha256": "de419399c94c8a633d4b80e9b099579300f8c17aae344119b5ce20eb6877654c",
+      "exit_code": 0
+    },
+    {
+      "name": "jet-lattices",
+      "source_commit": "e8ead0261210e50247a0e08ade8eda4270259ec4",
+      "run_id": 48791713508,
+      "job_id": 150006252228,
+      "input_sha256": "418d9014f9bd5ea4b9299b2b72d51ee5d694c1325449cc386759949a60417919",
+      "artifact_id": 16525856581,
+      "artifact_sha256": "8824587d6f2eb4dfc0832d9a1cd8b86801cfdfcde25f9e474c5d417ff87aed7f",
+      "exit_code": 0
+    },
+    {
+      "name": "footprint",
+      "source_commit": "224f5b39202e7f4019f7e4e6a62431beaf8bf24d",
+      "run_id": 48794615010,
+      "job_id": 150016364772,
+      "input_sha256": "d9561b07238b4818ab93b2944a1c0b2ad1d25cf6e25caaf723ef8c95da408d47",
+      "artifact_id": 16526108885,
+      "artifact_sha256": "7796ee07a1b5df71721cd3453a194a49cf7382584679bed8a7042525c117a7a4",
+      "exit_code": 0
+    }
+  ]
+}

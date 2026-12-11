@@ -77,12 +77,53 @@ Modular independence proves rational independence. Augmentation failures are
 checked over Q before being reported as counterexamples.
 No statement at untested q follows from the successful finite certificates.
 
-## Continuing question
+## General bound now established for exact cyclotomic jets
 
-The false linear bound is no longer used as a premise. A possible bound of
-the form r(S)<=F(D(S)/q), and the size of the integral cube inside the kernel,
-remain relevant to this construction route. They would concern a restricted
-family of constructions, not the universal integer conjecture.
+The false linear bound is no longer used. The self-contained proof in
+[cyclotomic_footprint_theorem.md](cyclotomic_footprint_theorem.md) establishes,
+for arbitrary conductor sets,
+
+    dim W <= 8 (D/q)^6.
+
+It uses a Cartesian footprint argument on the prime-power factors of a
+root-of-unity group. A stronger intermediate conclusion produces distinct
+m_1,...,m_s>=q whose union of divisor sets has totient weight at most D.
+The proof includes arbitrary multiplicities and gives, for monic divisors
+of a cyclotomic product of total degree Delta with identical q-jets,
+
+    number of divisors <= (1+Delta/q)^{8(Delta/q)^6}.
+
+This concerns exact polynomial jets. It does not establish the original
+pointwise assertion for arbitrary integers or accidental numerical
+closeness at varying evaluation points.
+
+The Mac exact audit produced 2548 footprint certificates, including
+nonclosed supports. These checks supplement the written proof; they are
+not a Lean formalization of it.
+
+## Integer examples and the coefficient-lattice calculation
+
+[signed_fiber.py](signed_fiber.py) gives exact integer divisors at T=10^6.
+The four examples have 8, 26, 41 and 325 positive divisors in the required
+intervals, with epsilon respectively 1/16, 1/20, 1/22 and 1/30.
+These are finite lower bounds with changing epsilon.
+
+[fixed_coefficient_obstruction.md](fixed_coefficient_obstruction.md) proves
+a general inversion-norm bound for Laurent polynomials. In the uniform
+sign valuation relaxation it gives the 1/4 barrier for the specified
+fixed-coefficient denominator argument.
+
+The n-dependent coefficient calculation must not be interpreted as a
+solution merely because it finds a first-minimum threshold below 1/4.
+[jet_lattice_interpretation.md](jet_lattice_interpretation.md) records the
+missing nonvanishing issue and the two-point multiplicity check.
+
+## Reproducible evidence
+
+[certificates/exact_certificates.zip](certificates/exact_certificates.zip)
+contains exact mathematical certificates and result tables from the four
+new runs. [evidence.json](evidence.json) records their pinned source commits,
+run IDs, input hashes and artifact hashes.
 
 Mathematical computation uses the existing Mac runners. The execution
 repository handles scheduling; this repository retains research sources.
