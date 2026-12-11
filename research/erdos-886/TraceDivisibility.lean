@@ -16,7 +16,7 @@ lemma square_derivative {A B x : P} {c : ℂ}
     (h : x ^ 2 = C c ^ 2 + 2 * C c * A + B) :
     2 * x * x.derivative = 2 * C c * A.derivative + B.derivative := by
   have hd := congrArg Polynomial.derivative h
-  simpa [Polynomial.derivative_pow, Polynomial.derivative_mul,
+  simpa [Polynomial.derivative_pow, Polynomial.derivative_mul, map_ofNat,
     mul_comm, mul_left_comm, mul_assoc] using hd
 
 lemma delta_identity {A B x : P} {c : ℂ}
@@ -171,7 +171,9 @@ theorem sum_root_multiplicities_le {ι : Type*} [DecidableEq ι]
       have heq : ∑ k ∈ s, m k = m i + m j := by
         calc
           ∑ k ∈ s, m k = ∑ k ∈ ({i, j} : Finset ι), m k :=
-            (Finset.sum_subset (by simpa using And.intro hi hj) hsupp).symm
+            (Finset.sum_subset (by
+              simp only [Finset.insert_subset_iff, Finset.singleton_subset_iff]
+              exact ⟨hi, hj⟩) hsupp).symm
           _ = m i + m j := by simp [hij]
       change ∑ k ∈ s, m k ≤ _
       rw [heq]
