@@ -295,3 +295,19 @@ give infinite-family lower counts 2^531, 2^40913 and 2^3233306 at epsilon
 1/100, 1/1000 and 1/10000. The [certificate](certificates/centering_polynomial_certificate.json)
 and [run record](certificates/centering_polynomial_run.json) retain all
 inputs, finite witnesses and exact scope.
+
+## Squarefree divisor clusters
+
+[split_squarefree.md](split_squarefree.md) supplies an elementary split
+quadratic centering and a CRT squarefree-value sieve for an explicit
+526-member family at epsilon=1/11. The associated numerical audit has
+been submitted; no completed result is asserted here.
+
+[squarefree_fiber_completion.md](squarefree_fiber_completion.md) gives a
+general rational split completion using the above-critical inhomogeneous
+Vinogradov asymptotic, Weil's bound and explicit local-solubility checks.
+It transfers the lower bound exp(c/(epsilon^2 log(1/epsilon))), for every
+c<(log 2)^2/2, to infinitely many squarefree n. This is a written
+consequence with external analytic inputs, not a Lean formalization or
+a fixed-epsilon counterexample. Its numerical task checks exact
+pigeonhole bounds only; it does not enumerate the large families.
