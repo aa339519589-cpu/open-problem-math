@@ -107,7 +107,18 @@ Cartesian footprint and volume steps remain written proofs.
 [signed_fiber.py](signed_fiber.py) gives exact integer divisors at T=10^6.
 The four examples have 8, 26, 41 and 325 positive divisors in the required
 intervals, with epsilon respectively 1/16, 1/20, 1/22 and 1/30.
-These are finite lower bounds with changing epsilon.
+The archived examples now have all-parameter certificates: each remains valid for
+every integer T>=10^6 at its stated fixed epsilon. Their thresholds and exact
+checks are in [infinite_family_lower_bounds.md](infinite_family_lower_bounds.md).
+That file also proves a stronger elementary comparison: at epsilon=1/30,
+at least 20,058,300 displayed divisors occur for every sufficiently large
+parameter in a degree-28 polynomial family. This rules out the naive
+higher-moment estimate X^{1-r*epsilon+o(1)} already for r=31.
+
+General polynomial jet fibers transfer to integer examples. A power-sum
+pigeonhole construction consequently gives an asymptotic lower requirement
+exp(c/(epsilon^2*log(1/epsilon))) as epsilon tends to zero. It does not yield
+unboundedness at any fixed epsilon.
 
 [fixed_coefficient_obstruction.md](fixed_coefficient_obstruction.md) proves
 a general inversion-norm bound for Laurent polynomials. In the uniform
@@ -128,3 +139,17 @@ run IDs, input hashes and artifact hashes.
 
 Mathematical computation uses the existing Mac runners. The execution
 repository handles scheduling; this repository retains research sources.
+
+## Further cyclotomic refinement
+
+[gcd_sum_cyclotomic_refinement.md](gcd_sum_cyclotomic_refinement.md) applies
+the Bondarenko-Seip GCD-sum theorem to the footprint incidence system.
+It improves the asymptotic dimension estimate to (D/q)^{1+o(1)} and the
+logarithm of fiber cardinality to (Delta/q)^{1+o(1)}. This uses an external
+analytic theorem and remains a written corollary. The elementary quadratic
+incidence bound is the part independently checked by Lean.
+
+The new infinite-family audit is recorded in
+[certificates/infinite_family_run.json](certificates/infinite_family_run.json),
+with its exact mathematical output in
+[certificates/infinite_family_certificates.json](certificates/infinite_family_certificates.json).

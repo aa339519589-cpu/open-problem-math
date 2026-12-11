@@ -1,0 +1,110 @@
+{
+  "cyclotomic_all_T_certificates": [
+    {
+      "T0": "1000000",
+      "degree": 188,
+      "density_exponent": "1/376",
+      "distinct_vectors": 17,
+      "divisors_for_every_integer_T_ge_T0": 8,
+      "epsilon_denominator": 16,
+      "polynomial_n_degree": 376,
+      "q": 24,
+      "strict_contact_margin": 8
+    },
+    {
+      "T0": "1000000",
+      "degree": 316,
+      "density_exponent": "1/632",
+      "distinct_vectors": 53,
+      "divisors_for_every_integer_T_ge_T0": 26,
+      "epsilon_denominator": 20,
+      "polynomial_n_degree": 632,
+      "q": 32,
+      "strict_contact_margin": 8
+    },
+    {
+      "T0": "1000000",
+      "degree": 514,
+      "density_exponent": "1/1028",
+      "distinct_vectors": 83,
+      "divisors_for_every_integer_T_ge_T0": 41,
+      "epsilon_denominator": 22,
+      "polynomial_n_degree": 1028,
+      "q": 48,
+      "strict_contact_margin": 28
+    },
+    {
+      "T0": "1000000",
+      "degree": 952,
+      "density_exponent": "1/1904",
+      "distinct_vectors": 651,
+      "divisors_for_every_integer_T_ge_T0": 325,
+      "epsilon_denominator": 30,
+      "polynomial_n_degree": 1904,
+      "q": 64,
+      "strict_contact_margin": 16
+    }
+  ],
+  "elementary_all_T_family": {
+    "T0": "21152800261351272096213277040102590730786210854618266703547732899233955925018039271144502382222077950897279862501678426615032641513914108916774787276053306911032126843737709037086904026491789732617388033",
+    "T0_bits": 673,
+    "density_exponent": "1/28",
+    "epsilon_denominator": 30,
+    "half_factor_count": 14,
+    "largest_root_offset": "134217728",
+    "method": "all equal-size subsets, binary offsets, coefficient dominance",
+    "n_degree": 28,
+    "positive_divisors_for_all_T_ge_T0": "20058300"
+  },
+  "general_jet_pigeonhole_bounds": [
+    {
+      "D": 248,
+      "binomial_bits": 244,
+      "certified_K_lower_bound_log2_floor": 136,
+      "epsilon_denominator": 100,
+      "fiber_count_bits": 137,
+      "moment_range_product_bits": 108,
+      "polynomial_n_degree": 496,
+      "proof": "ceil(binomial(D,D/2)/product((D/2)*D^j+1,j=1..q-1))-1 >= 2^bits",
+      "q": 5,
+      "q_search_range": [
+        2,
+        100
+      ],
+      "strict_contact_margin": 4
+    },
+    {
+      "D": 16498,
+      "binomial_bits": 16491,
+      "certified_K_lower_bound_log2_floor": 8677,
+      "epsilon_denominator": 1000,
+      "fiber_count_bits": 8678,
+      "moment_range_product_bits": 7814,
+      "polynomial_n_degree": 32996,
+      "proof": "ceil(binomial(D,D/2)/product((D/2)*D^j+1,j=1..q-1))-1 >= 2^bits",
+      "q": 33,
+      "q_search_range": [
+        2,
+        100
+      ],
+      "strict_contact_margin": 4
+    },
+    {
+      "D": 499998,
+      "binomial_bits": 499989,
+      "certified_K_lower_bound_log2_floor": 404501,
+      "epsilon_denominator": 10000,
+      "fiber_count_bits": 404502,
+      "moment_range_product_bits": 95487,
+      "polynomial_n_degree": 999996,
+      "proof": "ceil(binomial(D,D/2)/product((D/2)*D^j+1,j=1..q-1))-1 >= 2^bits",
+      "q": 100,
+      "q_search_range": [
+        2,
+        100
+      ],
+      "strict_contact_margin": 4
+    }
+  ],
+  "scope": "Infinite-family lower bounds and a moment-method obstruction. No fixed-epsilon unbounded divisor count is asserted."
+}
