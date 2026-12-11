@@ -15,7 +15,7 @@ theorem large_divisor_count (S : Finset ℕ) (L q : ℕ)
     intro b hb
     have hd := Nat.div_mul_cancel (hS b hb).2
     by_contra h
-    have hz : L / b = 0 := by omega
+    have hz : L / b = 0 := Nat.eq_zero_of_not_pos h
     rw [hz, zero_mul] at hd
     omega
   have hcard : S.card ≤ (Finset.Icc 1 (L / q)).card := by
@@ -27,6 +27,7 @@ theorem large_divisor_count (S : Finset ℕ) (L q : ℕ)
         L / b * q ≤ L / b * b := Nat.mul_le_mul_left _ (hS b hb).1
         _ = L := Nat.div_mul_cancel (hS b hb).2
     · intro b hb c hc heq
+      change L / b = L / c at heq
       have hbL := Nat.div_mul_cancel (hS b hb).2
       have hcL := Nat.div_mul_cancel (hS c hc).2
       have hm : (L / b) * b = (L / b) * c := by
@@ -61,7 +62,7 @@ theorem truncated_lcm_row (S : Finset ℕ) (m q X : ℕ)
     have hd := Nat.div_mul_cancel (Nat.dvd_lcm_left m b)
     have hpos : 0 < Nat.lcm m b / m := by
       by_contra h
-      have hz : Nat.lcm m b / m = 0 := by omega
+      have hz : Nat.lcm m b / m = 0 := Nat.eq_zero_of_not_pos h
       rw [hz, zero_mul] at hd
       omega
     exact Finset.mem_Icc.mpr ⟨hpos, Nat.div_le_div_right hbx⟩
@@ -130,9 +131,8 @@ theorem truncated_lcm_row (S : Finset ℕ) (m q X : ℕ)
   change (∑ b ∈ T, (1 : ℝ) / Nat.lcm m b) ≤ _
   apply htotal.trans
   rw [hcard]
-  apply (div_le_iff₀ (mul_pos hmR hqR)).2
-  field_simp
-  nlinarith
+  apply (div_le_div_iff₀ hqR (mul_pos hmR hqR)).2
+  nlinarith [mul_le_mul_of_nonneg_right hdiv hqR.le]
 
 theorem lcm_energy_upper (S : Finset ℕ) (q X : ℕ)
     (hq : 0 < q) (hX : 0 < X) (hS : ∀ b ∈ S, q ≤ b) :
@@ -161,9 +161,9 @@ theorem lcm_energy_upper (S : Finset ℕ) (q X : ℕ)
               apply Finset.sum_le_sum
               intro b hb
               by_cases h : Nat.lcm a b ≤ X
-              · simp only [h, if_true]
+              · simp only [h, ite_true]
                 linarith [one_div_pos.mpr hXR]
-              · simp only [h, if_false, zero_add]
+              · simp only [h, ite_false, zero_add]
                 have hle : (X : ℝ) ≤ Nat.lcm a b := by
                   exact_mod_cast (le_of_lt (lt_of_not_ge h))
                 exact one_div_le_one_div_of_le hXR hle
@@ -171,7 +171,7 @@ theorem lcm_energy_upper (S : Finset ℕ) (q X : ℕ)
     have hden : (q : ℝ)^2 ≤ (a : ℝ) * q := by nlinarith
     have hsmall : (X : ℝ) / ((a : ℝ) * q) ≤ (X : ℝ) / (q : ℝ)^2 :=
       div_le_div_of_nonneg_left (le_of_lt hXR) (sq_pos_of_pos hqR) hden
-    exact hp.trans (add_le_add_right (htrunc.trans hsmall) _)
+    exact hp.trans (add_le_add (htrunc.trans hsmall) le_rfl)
   calc
     (∑ a ∈ S, ∑ b ∈ S, (1 : ℝ) / Nat.lcm a b)
         ≤ ∑ _a ∈ S, ((X : ℝ) / (q : ℝ)^2 + (S.card : ℝ) / X) :=
@@ -202,5 +202,109 @@ theorem cardinal_bound_from_lcm_energy (S : Finset ℕ) (D q : ℕ)
     have hp := mul_pos hsR (sub_pos.mpr (lt_of_not_ge h))
     linarith
   exact_mod_cast hbound
+
+theorem sum_indicator_subset {α : Type*} [DecidableEq α]
+    (U A : Finset α) (hsub : A ⊆ U) (c : ℝ) :
+    (∑ x ∈ U, if x ∈ A then c else 0) = (A.card : ℝ) * c := by
+  rw [← Finset.sum_filter]
+  have hf : U.filter (fun x => x ∈ A) = A := by
+    ext x
+    simp only [Finset.mem_filter]
+    constructor
+    · exact fun h => h.2
+    · exact fun h => ⟨hsub h, h⟩
+  rw [hf]
+  simp
+
+theorem sum_indicator_product {α : Type*} [DecidableEq α]
+    (U A B : Finset α) (hsub : A ⊆ U) (c d : ℝ) :
+    (∑ x ∈ U, (if x ∈ A then c else 0) * (if x ∈ B then d else 0))
+      = ((A ∩ B).card : ℝ) * (c * d) := by
+  calc
+    _ = ∑ x ∈ U, if x ∈ A ∩ B then c*d else 0 := by
+      apply Finset.sum_congr rfl
+      intro x hx
+      by_cases ha : x ∈ A <;> by_cases hb : x ∈ B <;> simp [ha, hb]
+    _ = _ := sum_indicator_subset U (A ∩ B)
+      (Finset.Subset.trans Finset.inter_subset_left hsub) (c*d)
+
+theorem incidence_lcm_energy {α : Type*} [DecidableEq α]
+    (S : Finset ℕ) (U : Finset α) (A : ℕ → Finset α)
+    (hpos : ∀ a ∈ S, 0 < a)
+    (hsub : ∀ a ∈ S, A a ⊆ U)
+    (hcard : ∀ a ∈ S, (A a).card = a)
+    (hinter : ∀ a ∈ S, ∀ b ∈ S, (A a ∩ A b).card = Nat.gcd a b) :
+    (S.card : ℝ)^2 ≤ (U.card : ℝ) *
+      (∑ a ∈ S, ∑ b ∈ S, (1 : ℝ) / Nat.lcm a b) := by
+  classical
+  let w (x : α) (a : ℕ) : ℝ := if x ∈ A a then 1 / (a : ℝ) else 0
+  let h (x : α) : ℝ := ∑ a ∈ S, w x a
+  have hfirst : (∑ x ∈ U, h x) = (S.card : ℝ) := by
+    calc
+      _ = ∑ a ∈ S, ∑ x ∈ U, w x a := Finset.sum_comm
+      _ = ∑ a ∈ S, (1 : ℝ) := by
+        apply Finset.sum_congr rfl
+        intro a ha
+        change (∑ x ∈ U, if x ∈ A a then (1 : ℝ) / a else 0) = 1
+        rw [sum_indicator_subset U (A a) (hsub a ha), hcard a ha]
+        have haR : (a : ℝ) ≠ 0 := by exact_mod_cast (Nat.ne_of_gt (hpos a ha))
+        field_simp
+      _ = _ := by simp
+  have hpair (a : ℕ) (ha : a ∈ S) (b : ℕ) (hb : b ∈ S) :
+      (∑ x ∈ U, w x a * w x b) = (1 : ℝ) / Nat.lcm a b := by
+    have haR : (0 : ℝ) < a := by exact_mod_cast hpos a ha
+    have hbR : (0 : ℝ) < b := by exact_mod_cast hpos b hb
+    have hlR : (0 : ℝ) < Nat.lcm a b := by
+      exact_mod_cast lcm_pos_of_pos a b (hpos a ha) (hpos b hb)
+    have hg : (Nat.gcd a b : ℝ) * (Nat.lcm a b : ℝ) = (a : ℝ) * b := by
+      exact_mod_cast Nat.gcd_mul_lcm a b
+    calc
+      _ = ((A a ∩ A b).card : ℝ) * ((1 : ℝ)/a * ((1 : ℝ)/b)) :=
+        sum_indicator_product U (A a) (A b) (hsub a ha) _ _
+      _ = (Nat.gcd a b : ℝ) / ((a : ℝ)*b) := by rw [hinter a ha b hb]; ring
+      _ = _ := by
+        apply (div_eq_div_iff (ne_of_gt (mul_pos haR hbR)) (ne_of_gt hlR)).2
+        simpa using hg
+  have hsecond : (∑ x ∈ U, (h x)^2)
+      = ∑ a ∈ S, ∑ b ∈ S, (1 : ℝ) / Nat.lcm a b := by
+    calc
+      _ = ∑ x ∈ U, ∑ a ∈ S, ∑ b ∈ S, w x a * w x b := by
+        apply Finset.sum_congr rfl
+        intro x hx
+        change (∑ a ∈ S, w x a)^2 = _
+        rw [pow_two, Finset.sum_mul]
+        simp_rw [Finset.mul_sum]
+      _ = ∑ a ∈ S, ∑ b ∈ S, ∑ x ∈ U, w x a * w x b := by
+        rw [Finset.sum_comm]
+        apply Finset.sum_congr rfl
+        intro a ha
+        exact Finset.sum_comm
+      _ = _ := by
+        apply Finset.sum_congr rfl
+        intro a ha
+        apply Finset.sum_congr rfl
+        intro b hb
+        exact hpair a ha b hb
+  have hc := Finset.sum_mul_sq_le_sq_mul_sq U (fun _ => (1 : ℝ)) h
+  simpa [hfirst, hsecond] using hc
+
+theorem root_union_quadratic_bound {α : Type*} [DecidableEq α]
+    (S : Finset ℕ) (U : Finset α) (A : ℕ → Finset α) (q : ℕ)
+    (hq : 0 < q) (hS : ∀ a ∈ S, q ≤ a)
+    (hsub : ∀ a ∈ S, A a ⊆ U)
+    (hcard : ∀ a ∈ S, (A a).card = a)
+    (hinter : ∀ a ∈ S, ∀ b ∈ S, (A a ∩ A b).card = Nat.gcd a b) :
+    S.card * q^2 ≤ 4 * U.card^2 := by
+  classical
+  by_cases hs : S = ∅
+  · simp [hs]
+  have hpos : ∀ a ∈ S, 0 < a := fun a ha => lt_of_lt_of_le hq (hS a ha)
+  obtain ⟨a, ha⟩ := Finset.nonempty_iff_ne_empty.mpr hs
+  have hU : 0 < U.card := by
+    have hle := Finset.card_le_card (hsub a ha)
+    rw [hcard a ha] at hle
+    exact lt_of_lt_of_le (hpos a ha) hle
+  exact cardinal_bound_from_lcm_energy S U.card q hq hU hS
+    (incidence_lcm_energy S U A hpos hsub hcard hinter)
 
 end Ruzsa886
