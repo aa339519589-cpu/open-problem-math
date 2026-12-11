@@ -223,3 +223,20 @@ of the original conjecture or an exclusion of all arithmetic methods.
 The 78-case exact matrix and projection audit is retained in
 [certificates/arithmetic_derivative_certificate.json](certificates/arithmetic_derivative_certificate.json),
 with its [run provenance](certificates/arithmetic_derivative_run.json).
+
+## Elliptic counting of additional targets in the balanced family
+
+[elliptic_target_sieve.md](elliptic_target_sieve.md) classifies the five
+possible singular constant trace targets of the balanced four-factor
+family. Two-isogeny descent and the cited Alpoege--Ho integral-point
+bound give a uniform count for the remaining targets. For fixed offsets
+and 3/16<epsilon<1/4, the total excess above four divisors for Y<=T<2Y
+is O(Y^(4-16epsilon)*(log Y)^B+log Y), with an absolute exponent B.
+For every fixed fourth-root window constant C, the same family has
+eventually at most five upper divisors (at most four when abcd>0).
+These are family statements, not pointwise conclusions for arbitrary n.
+
+The [symbolic and integer certificate](certificates/elliptic_target_certificate.json)
+and [Mac run record](certificates/elliptic_target_run.json) verify the
+algebraic maps and finite witnesses. The asymptotic argument uses the
+specified published theorems and has not been formalized in Lean.
