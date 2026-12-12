@@ -1,0 +1,17 @@
+# Fricke transform with the actual sieve weight: a limited Airy estimate
+
+Use exactly the fixed progression, conductor constant C, twist D and unbounded X from [the elliptic central-value criterion](2026-12-12-elliptic-central-root-gate.md). Thus S_X consists of t in that class with X^.6≤t≤X, F=t²+1≤X² squarefree and P⁻(F)≥X^.2. Keep w=1−Σ_{p|F,p<X}ω_p, with u_p=log p/log X, p₀=P⁻(F), ω_p=1−u_p if p=p₀ or p≥√X and u_{p₀} otherwise. Then |w|≤11, W=Σ_S w≫X/log X. Each dyadic T<t≤2T has ≪T/log T rows by the same upper sieve as 0817-I (even enlarging to all even t and sieving only to T^.15 at level T^.45). For E_t:y²=x³+3D²x+2D³t, N_t=CF, ε_t=−μ(F). Its weight-two newform f_t(z)=Σ_{m≥1}a_t(m)e(mz) has a_t(1)=1 and |a_t(m)|≤τ(m)√m; e(x)=exp(2πix).
+
+**Exact gate.** Fix Y sufficiently large once. [Cremona §2.8](https://wstein.org/edu/Fall2003/252/references/cremona-algs/Cremona-Algorithms_for_modular_elliptic_curves.pdf#page=30) gives f_t(i/(N_tY))=ε_t N_t Y² f_t(iY). Hence
+P=e^{2πY}Σ_S w f_t(iY)≥W/2,   L=e^{2πY}Y^{−2}Σ_S (w/N_t)Σ_{m≥1}a_t(m)e^{−2πm/(N_tY)}=e^{2πY}Σ_S w ε_t f_t(iY).
+Indeed e^{2πY}f_t(iY)=1+O(e^{−2πY})>0 uniformly. L>−P along unbounded X would force primes: even Ω rows vanish from P+L and odd Ω≥3 have w≤0. The identity alone does not supply strictness.
+
+**One bounded part.** Restrict m>1 to squarefree (m,6D)=1. For every integer t, good and nodal trace formulas and multiplicativity give a_t(m)=μ(m)χ_m(D)Σ_{x mod m}χ_m(x³+3x+2t), where χ_m=(·/m) is primitive (odd squarefree modulus). With â_m(h)=Σ_{t mod m}a_t(m)e(−ht/m), substitution r=x³+3x+2t and x=2u gives
+â_m(h)/m=μ(m)χ_m(−hD·2⁻¹)τ_m/√m · W_g(h;m),   g(u)=4u³+3u,
+where τ_m=Σ_r χ_m(r)e(r/m) has magnitude √m and W_g=m^{−1/2}Σ_u e(hg(u)/m) on units. Both sides vanish for nonunit h, including zero, using W_g=0 by convention there and for nonsquarefree m.
+
+By [Kowalski–Soundararajan, Theorem 1.1(2)](https://arxiv.org/pdf/2107.06527#page=2), Σ_{2≤m≤M}|W_g(h;m)|≪_g M/log^γ M for some γ>0, uniformly in h≠0. The degree is 3, hence indecomposable. In §2 the small-s unit sum over residues of |V(h·inverse(t);s)| is unchanged if (h,s)=1 and zero otherwise; the large-s bound uses only the local supremum. Section 4 uses only prime averages for fixed g. Negative h follows by conjugation.
+
+For each T put B_m(t)=1_{S_X∩(T,2T]}w(t)N_t^{−1}e^{−2πm/(N_tY)}, B̂_m(h)=Σ_t B_m(t)e(−ht/m). Up to the fixed prefactor, the m term is Σ_{−m/2<h≤m/2} (â_m(h)/m) B̂_m(−h). Here |B̂_m(h)|≪e^{−cm/T²}/(T log T). Summing the preceding absolute bound up to T² then on exponentially damped dyads above T² costs ≪T²/log^γ T for each h. Consequently the indicated squarefree coprime part with |h|≤(log X)^{γ/2} is ≪Σ_T T(log X)^{γ/2}/log^{1+γ}T≪X/log^{1+γ/2}X=o(W); m=1 costs ≪Σ_T 1/(T log T).
+
+**Stop.** For m≍T² the t are distinct modulo m, so Σ_h |B̂_m(h)|²=mΣ_t |B_m(t)|². Cauchy bounds the share with |h|≤A m/T by (2A m/T+1)·#supp(B_m)/m≪_A1/log T for fixed A. This is raw weight energy, not a signed tail lower bound. Neither all higher h nor the excluded m have a usable joint one-sided bound here. [Louvel, Theorem 1.3 and following comments](https://arxiv.org/pdf/1107.0197#page=5) concerns Eisenstein moduli, not this rational-integer sum. There is no independent proof that L>−P; the low-frequency saving does not separate primes.
