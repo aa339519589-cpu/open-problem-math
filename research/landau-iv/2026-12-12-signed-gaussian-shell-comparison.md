@@ -1,6 +1,6 @@
 # Two compensated Gaussian divisor weights and their remaining prime flags
 
-Let $W\in C_c^1((1,2))$ be fixed and nonnegative. All row sums below retain $n\equiv2\bmod4$ and $W_n=W(n/T)$. Put $F=n^2+1$. If $\gamma\zeta=n+i$ is a proper Gaussian factorization, up to reciprocal units, pair the two orders by taking $d=N\gamma\le n$. Each rational divisor $1<d\mid F$ with $d\le n$ gives just one such pair: at each rational prime only one of the conjugate factors can divide $n+i$. No squarefree hypothesis is needed; $F$ is never square. Use $K(z)=1/(|\Re z|+|\Im z|)$.
+Let $W\in C_c^1((1,2))$ be fixed, nonnegative and not identically zero. All row sums below retain $n\equiv2\bmod4$ and $W_n=W(n/T)$. Put $F=n^2+1$. If $\gamma\zeta=n+i$ is a proper Gaussian factorization, up to reciprocal units, pair the two orders by taking $d=N\gamma\le n$. Each rational divisor $1<d\mid F$ with $d\le n$ gives just one such pair: at each rational prime only one of the conjugate factors can divide $n+i$. No squarefree hypothesis is needed; $F$ is never square. Use $K(z)=1/(|\Re z|+|\Im z|)$.
 
 ## 1. A literal two-weight difference on the full row
 
@@ -26,7 +26,7 @@ Let $P_c$ count these two-prime rows with the unaltered weights $W_n$, and let $
  (1+\sqrt c)\sum W_nV_c(n)-U_c^{\rm other}\
  \le (c^{-1/2}+1)P_c+O_\epsilon(T^{7/8+\epsilon}).                  \tag{2}
 \]
-It gives $P_c=o(T/\log T)$ directly if $1-c=o(1/\log T)$ by positivity and (1). For fixed $c<1$ the common main term is of order $T$; (2) does not by itself pay the two-prime restriction. In particular the difference need not have a given sign on other composite rows.
+It gives $P_c=o(T/\log T)$ directly if $1-c=o(1/\log T)$ by positivity and (1). For fixed $c<1$ the common main term is of order $T$; (2) does not by itself pay the two-prime restriction. No sign is assumed for the difference on other composite rows.
 
 ## 2. A unit-weight version for an entire power range
 
