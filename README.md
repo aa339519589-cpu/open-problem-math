@@ -11,3 +11,9 @@
 ## 仓库结构
 
 每题放在 `problems/<题目>`，其中 `Proof.md` 是人读证明，`Proof.lean` 和 `lean-toolchain` 用于独立复验。
+
+## 研究记录（不表示原猜想已解决）
+
+| 日期 | 结果 | 核验 |
+| --- | --- | --- |
+| 2026-12-12 | [孤独跑者中的实数替换定理](research/lonely-runner-real-replacements/README.md) | 条件性结果；Lean 4.24.0，31 个模块通过，45 项公理审计 |

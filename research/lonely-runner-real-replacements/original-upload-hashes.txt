@@ -1,0 +1,15 @@
+Original upload checksums
+
+RealReplacements-Lean.zip
+SHA-256: 0159b3da73ff31fb007c992adfc8957f33db88b36255ca2f42636a6f5aa98c56
+
+Separately uploaded RealReplacements.pdf
+SHA-256: dc4b0430bf022d12f3b5448bc9cb8477f8dc4ab55bf74b508e94096e913884a6
+
+RealReplacements.pdf embedded inside RealReplacements-Lean.zip
+SHA-256: 4910dab4366b8371e03cf0ee0d600327a923bb766c614e132e0a53810a264def
+
+RealReplacements.tex
+SHA-256: 793201d3edafb9f2283a43abb82f75316744bf4a609e91293b9c9bf631ce41d7
+
+The two PDF files have different binary hashes; their extracted text was compared and is identical.

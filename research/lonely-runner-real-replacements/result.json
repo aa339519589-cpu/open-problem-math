@@ -1,0 +1,11 @@
+{
+  "status": "passed",
+  "lean_modules_compiled": 31,
+  "theorem_axiom_audits": 45,
+  "axioms_used": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "sorryAx": false
+}

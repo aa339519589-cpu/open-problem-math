@@ -1,0 +1,79 @@
+mathlib4 f897ebcf72cd16f89ab4577d0c826cd14afaafc7
+Lean (version 4.24.0, arm64-apple-darwin23.6.0, commit 797c613eb9b6d4ec95db23e3e00af9ac6657f24b, Release)
+[checking] TwinPrelude.lean
+'DenseWindow.Twin.reciprocal_sq_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+[checking] TwinSlice.lean
+'DenseWindow.Twin.Sift.cut_estimate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DenseWindow.Twin.Sift.preclasses_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DenseWindow.Twin.Sift.sum_selected' depends on axioms: [propext, Classical.choice, Quot.sound]
+[checking] TwinSigned.lean
+'DenseWindow.Twin.Sift.signed' depends on axioms: [propext, Classical.choice, Quot.sound]
+[checking] TwinSift.lean
+'DenseWindow.Twin.Sift.error_fourth' depends on axioms: [propext, Classical.choice, Quot.sound]
+[checking] TwinDyad.lean
+'DenseWindow.Twin.Sift.interval_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DenseWindow.Twin.Sift.dyad_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+[checking] TwinBound.lean
+'DenseWindow.Twin.Sift.moment_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DenseWindow.Twin.Sift.signed_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+[checking] TwinUniform.lean
+'DenseWindow.Twin.Sift.locate' depends on axioms: [propext, Classical.choice, Quot.sound]
+[checking] TwinGrid.lean
+[checking] TwinCells.lean
+[checking] TwinCharge.lean
+'DenseWindow.Twin.Escape.Grid.charges_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DenseWindow.Twin.Escape.Grid.charge_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DenseWindow.Twin.Escape.Grid.assigned_hit' depends on axioms: [propext, Classical.choice, Quot.sound]
+[checking] TwinGuard.lean
+'DenseWindow.Twin.Escape.Grid.internal_safe' depends on axioms: [propext, Classical.choice, Quot.sound]
+[checking] TwinZones.lean
+[checking] TwinPhi.lean
+'DenseWindow.Twin.Escape.units_full' depends on axioms: [propext, Classical.choice, Quot.sound]
+[checking] TwinAssign.lean
+'DenseWindow.Twin.Escape.Failure.assignment' depends on axioms: [propext, Classical.choice, Quot.sound]
+[checking] TwinAvoid.lean
+'DenseWindow.Twin.Escape.avoids_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+[checking] TwinLift.lean
+'DenseWindow.Twin.Escape.lifts' depends on axioms: [propext, Classical.choice, Quot.sound]
+[checking] TwinSpike.lean
+'DenseWindow.Twin.Escape.spike_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DenseWindow.Twin.Escape.clear_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+[checking] TwinToll.lean
+'DenseWindow.Twin.Escape.Failure.toll_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DenseWindow.Twin.Escape.Failure.free_many' depends on axioms: [propext, Classical.choice, Quot.sound]
+[checking] TwinGate.lean
+'DenseWindow.Twin.Escape.Failure.mesh_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DenseWindow.Twin.Escape.Failure.potential_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+[checking] TwinForce.lean
+'DenseWindow.Twin.Escape.Failure.free_force' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DenseWindow.Twin.Escape.Failure.sealed_force' depends on axioms: [propext, Classical.choice, Quot.sound]
+[checking] TwinDamp.lean
+'DenseWindow.Twin.Escape.wedge_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+[checking] TwinBlend.lean
+'DenseWindow.Twin.Escape.weight_W' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DenseWindow.Twin.Escape.Q_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+[checking] TwinHybrid.lean
+'DenseWindow.Twin.Escape.mixed_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DenseWindow.Twin.Escape.second_price' depends on axioms: [propext, Classical.choice, Quot.sound]
+[checking] TwinLayers.lean
+'DenseWindow.Twin.Escape.Room.near' depends on axioms: [propext, Classical.choice, Quot.sound]
+[checking] TwinLong.lean
+'DenseWindow.Twin.Escape.Room.no_crowd' depends on axioms: [propext, Classical.choice, Quot.sound]
+[checking] TwinCounter.lean
+'DenseWindow.Twin.Escape.Room.crossing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DenseWindow.Twin.Escape.finite_perturb' depends on axioms: [propext, Classical.choice, Quot.sound]
+[checking] TwinPerturb.lean
+'DenseWindow.Twin.Escape.eventual_room' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DenseWindow.Twin.Escape.perturbation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DenseWindow.Twin.Escape.perturbation_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+[checking] TwinIrrStep.lean
+'DenseWindow.Twin.Escape.mesh_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DenseWindow.Twin.Escape.no_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+[checking] TwinIrrTail.lean
+'DenseWindow.Twin.Escape.restore' depends on axioms: [propext, Classical.choice, Quot.sound]
+[checking] TwinReal.lean
+'DenseWindow.Twin.Escape.real_perturbation' depends on axioms: [propext, Classical.choice, Quot.sound]
+[checking] TwinRunner.lean
+'DenseWindow.Twin.Escape.progression_anchor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DenseWindow.Twin.Escape.progression_runners' depends on axioms: [propext, Classical.choice, Quot.sound]
+All 31 Lean modules checked from sources.

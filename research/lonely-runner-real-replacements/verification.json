@@ -1,0 +1,31 @@
+{
+  "status": "passed",
+  "run_id": 48947066403,
+  "job_id": 150545769593,
+  "run_url": "https://github.com/aa339519589-cpu/test-tool-audit/actions/runs/48947066403",
+  "staging_commit": "5a8ff94f148ad1893b01b8320064e247f040267a",
+  "runner": "MacBook-Pro-Lean",
+  "runner_labels": [
+    "self-hosted",
+    "macOS",
+    "ARM64",
+    "math-lean"
+  ],
+  "started_at": "2026-12-12T07:29:47Z",
+  "compile_started_at": "2026-12-12T07:29:55Z",
+  "compile_completed_at": "2026-12-12T07:30:49Z",
+  "completed_at": "2026-12-12T07:30:52Z",
+  "lean_version": "4.24.0",
+  "lean_commit": "797c613eb9b6d4ec95db23e3e00af9ac6657f24b",
+  "mathlib_commit": "f897ebcf72cd16f89ab4577d0c826cd14afaafc7",
+  "lean_modules_compiled": 31,
+  "theorem_axiom_audits": 45,
+  "axioms_used": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "sorryAx": false,
+  "warning_as_error": true,
+  "source_archive_sha256": "fe0baf7f5377cf6a44475d0af15ec832c782f565f0841ad62f71713de3050e23"
+}
