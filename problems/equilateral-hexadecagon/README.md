@@ -4,7 +4,7 @@ The exact maximum is \(32\sin(a_*/2)\), where \(a_*\) is the unique root in the 
 
 * `Maximum.lean`: global maximum, feasibility, and attainment.
 * `Precise.lean`: the narrow rational enclosure for the root and perimeter.
-* `Unique.lean`: uniqueness of the maximizing shape up to rigid motions and cyclic relabelling.
+* `Lanes.lean`, `Nonparallel.lean`, `Successor.lean`, and `Unique.lean`: the formal uniqueness chain, from canonical edge representation to cyclic-order rigidity and the final classification.
 * `proof.md` and `Uniqueness.md`: human-readable proof records.
 * `LEAN-AUDIT.log` and `UNIQUENESS-AUDIT.log`: local clean-rebuild and axiom-audit records for the main theorem and uniqueness theorem, respectively.
 * `certificate.py`: independent rational and integer checks; it is not a dependency of the Lean proof.
