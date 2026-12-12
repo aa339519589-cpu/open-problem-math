@@ -5,12 +5,12 @@
 | 日期 | 结果 | 核验 |
 | --- | --- | --- |
 | 2026-12-08 | [Lucas 和排列的完整唯一性分类](problems/lucas-sum-permutations/README.md) | 全部正整数；Lean 4.33.1 通过 |
-
-| 2026-12-10 | [Rankin–McNew 猜想 7.2 的反例](problems/rankin-mcnew/README.md) | 自然密度；Lean 4.36.0 本地通过；待外部审阅 |
+| 2026-12-10 | [Rankin–McNew 猜想 7.2 的反例](problems/rankin-mcnew/README.md) | 自然密度严格增益；Lean 4.36.0 本地通过；待外部审阅 |
+| 2026-12-12 | [直径至多 1 的凸等边十六边形最大周长及唯一性](problems/equilateral-hexadecagon/README.md) | 全局最大值与刚性唯一性；Lean 4.33.1 + 固定 Mathlib；主证明及唯一性均有本地干净构建审计 |
 
 ## 仓库结构
 
-每题放在 `problems/<题目>`，其中 `Proof.md` 是人读证明，`Proof.lean` 和 `lean-toolchain` 用于独立复验。
+每项结果放在 `problems/<题目>`，包含人读证明、Lean 源码、固定工具链和复核说明；多模块工程提供独立构建脚本。
 
 ## 研究记录（不表示原猜想已解决）
 
