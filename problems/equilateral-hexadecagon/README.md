@@ -1,6 +1,6 @@
 # Maximum perimeter of a convex equilateral hexadecagon of diameter at most 1
 
-The exact maximum is \(32\sin(a_*/2)\), where \(a_*\) is the unique root in the rational interval specified in `Maximum.lean). The theorem is stated in the original plane-vertex model: it bounds the sum of the distances between consecutive vertices for every feasible convex equilateral hexadecagon, and a strictly convex construction attains the bound. The maximizing polygon is unique up to translation, rotation, and cyclic relabelling.
+The exact maximum is \(32\sin(a_*/2)\), where \(a_*\) is the unique root in the rational interval specified in `Maximum.lean`. The theorem is stated in the original plane-vertex model: it bounds the sum of the distances between consecutive vertices for every feasible convex equilateral hexadecagon, and a strictly convex construction attains the bound. The maximizing polygon is unique up to translation, rotation, and cyclic relabelling.
 
 * `Maximum.lean`: global maximum, feasibility, and attainment.
 * `Precise.lean`: the narrow rational enclosure for the root and perimeter.
