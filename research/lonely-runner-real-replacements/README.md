@@ -32,7 +32,7 @@ Lean 命名空间：`DenseWindow.Twin.Escape`
 - `restore`：有限次平移恢复无理项。
 - `progression_anchor`、`progression_runners`：锚点版及逐锚点版结论。
 
-随附的 14 页人读稿作为本次研究交付的 PDF 提供；本目录保存可复现的 Lean 源码及其构建记录。形式化源码包 [Lean-source.tar.xz](./Lean-source.tar.xz) 含 31 个 Lean 模块、`replay.sh` 和逐文件 SHA-256 清单。
+14 页人读稿 PDF 作为本次对话的独立附件提供（文件哈希见 original-upload-hashes.txt）；本目录保存可复现的 Lean 源码及其构建记录。形式化源码包 [Lean-source.tar.xz](./Lean-source.tar.xz) 含 31 个 Lean 模块、`replay.sh` 和逐文件 SHA-256 清单。
 
 ## Lean 验证记录
 
