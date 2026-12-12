@@ -1,13 +1,15 @@
 # Maximum perimeter of a convex equilateral hexadecagon of diameter at most 1
 
-The exact value is (32\sin(a/2)), where (a) is the unique root selected by the interval and equation in `Maximum.lean`. The theorem is about the sum of the distances between consecutive vertices, not merely an angle model. The upper bound holds on the closure of the counterclockwise strictly convex vertex tuples; the construction is strictly convex. This settles the global perimeter value, not formal uniqueness of the maximizing polygon up to congruence.
+The exact maximum is \(32\sin(a_*/2)\), where \(a_*\) is the unique root in the rational interval specified in `Maximum.lean). The theorem is stated in the original plane-vertex model: it bounds the sum of the distances between consecutive vertices for every feasible convex equilateral hexadecagon, and a strictly convex construction attains the bound. The maximizing polygon is unique up to translation, rotation, and cyclic relabelling.
 
-* `Maximum.lean`: exact maximum, with feasibility and attainment.
-* `Precise.lean`: tight rational brackets for the root and the perimeter.
-* `proof.md`: companion mathematical argument.
-* `certificate.py`: independent rational and integer checks; not a dependency of the Lean proof.
+* `Maximum.lean`: global maximum, feasibility, and attainment.
+* `Precise.lean`: the narrow rational enclosure for the root and perimeter.
+* `Unique.lean`: uniqueness of the maximizing shape up to rigid motions and cyclic relabelling.
+* `proof.md` and `Uniqueness.md`: human-readable proof records.
+* `LEAN-AUDIT.log` and `UNIQUENESS-AUDIT.log`: local clean-rebuild and axiom-audit records for the main theorem and uniqueness theorem, respectively.
+* `certificate.py`: independent rational and integer checks; it is not a dependency of the Lean proof.
 
-The formal root is `Hexadecagon.global_maximum`. The tighter numerical statement is `Hexadecagon.precise_value`.
+The principal declarations are `Hexadecagon.global_maximum`, `Hexadecagon.precise_value`, and `Hexadecagon.global_maximum_unique`.
 
 ## Reproduction
 
@@ -18,9 +20,9 @@ Use Lean 4.33.1 and a built checkout of Mathlib commit
 bash verify.sh /absolute/path/to/mathlib4
 ```
 
-The script builds all local imports in a fresh temporary directory before compiling the root. No projects, caches or binaries are bundled with these sources.
+The script builds the main proof modules and the four uniqueness modules (`Lanes`, `Nonparallel`, `Successor`, and `Unique`) in a fresh temporary directory. The uniqueness audit log records an independent clean source rebuild. No projects, caches or binaries are bundled with these sources.
 
 ## References
 
-- [Bingane and Audet, *Tight bounds on the maximal perimeter of convex equilateral small polygons*](https://arxiv.org/abs/2105.10618) provided the candidate (A_{16}).
-- [Ayala Hoffmann and Ayala Coppola, *First Order Geometry of Equilateral Small Polygons*](https://arxiv.org/abs/2611.23066) proved strict local optimality. The result here is global.
+- [Bingane and Audet, *Tight bounds on the maximal perimeter of convex equilateral small polygons*](https://arxiv.org/abs/2105.10618) provided the candidate \(A_{16}\).
+- [Ayala Hoffmann and Ayala Coppola, *First Order Geometry of Equilateral Small Polygons*](https://arxiv.org/abs/2611.23066) proved strict local optimality. The result archived here establishes the global maximum and uniqueness.
