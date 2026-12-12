@@ -1,6 +1,6 @@
 # 直径至多 1 的凸等边十六边形的最大周长
 
-**第 4 路 · 数学证明稿，2026-12-12。** 本文给出全局证明的候选稿。整数枚举已经 Lean 内核验证，另有部分几何与分析引理通过 Lean，尚未整篇形式化。所有有限小数均为精确有理数；角度均用弧度。
+**第 4 路 · 数学证明稿，2026-12-12。** 本文给出全局最大值的完整数学论证。对应主定理已由 Lean 4.33.1 在固定 Mathlib 版本下通过干净构建；最优构型唯一性另由 `Unique.lean` 形式化，并有独立干净构建审计。所有有限小数均为精确有理数；角度均用弧度。
 
 ## 结论
 
@@ -210,4 +210,6 @@ $$
 - certificate.py：纯 Python 标准库，以 Machin 公式及带交错余项的正弦余弦级数作有理外包；根的异号、半径与角度反证、部分和、取整表和整数轨道均可复算。无浮点决策。
 - IntegerOrbit.lean：Lean 4.33.1，不导入 Mathlib；Hexadecagon.root_verified 是逐叶内核判定，Hexadecagon.all_signs 把结果推广到任意 16 位输入。只证明离散筛选部分。
 - Defect.lean、AngleCost.lean、Rigidity.lean、SmallRadius.lean、TrigBox.lean、Numeric.lean、Shape.lean、Width.lean：分别形式化半径总差、角差、投影刚性、小半径排除、三角外包、候选根存在、固定符号系数界和宽度下界。Lean 为避免不必要的数字长度，在较宽区间 [0.1962702,0.1962706] 内构造根；文中更窄数值用 Python 分数证书核查。
-- 几何与分析步骤见上文；不能把已编译的辅助定理当作全文的 Lean 验收。
+- 几何与分析步骤对应的主证明模块由 `verify.sh` 按依赖顺序干净构建，最终编译 `Maximum.lean` 与 `Precise.lean`；`LEAN-AUDIT.log` 记录主定理及精确数值定理的公理审计。
+- 唯一性链由 `Lanes.lean`、`Nonparallel.lean`、`Successor.lean`、`Unique.lean` 组成；`UNIQUENESS-AUDIT.log` 记录 `Hexadecagon.global_maximum_unique` 的标准公理依赖及独立干净构建通过。
+- 可重放入口为 `bash verify.sh /absolute/path/to/mathlib4`。
