@@ -12,7 +12,7 @@ for p in "$mathlib"/.lake/packages/*/.lake/build/lib/lean; do
   if [ -d "$p" ]; then LEAN_PATH="$LEAN_PATH:$p"; fi
 done
 cd "$scratch"
-for m in IntegerOrbit Defect AngleCost Rigidity SmallRadius TrigBox Numeric Shape FixedPattern Width Phases Near LinearOrbit Rounded Polar Polygon Normal Lift Arch Attain Vertices Upper PositiveArc Lower Maximum Precise; do
+for m in IntegerOrbit Defect AngleCost Rigidity SmallRadius TrigBox Numeric Shape FixedPattern Width Phases Near LinearOrbit Rounded Polar Polygon Normal Lift Arch Attain Vertices Upper PositiveArc Lower Maximum Precise Lanes Nonparallel Successor Unique; do
   cp "$src/$m.lean" "$m.lean"
   echo "Building $m"
   lean -o "$m.olean" "$m.lean"
