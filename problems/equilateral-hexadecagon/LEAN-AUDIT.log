@@ -1,0 +1,98 @@
+eccc5b5c86cdfcf655aa1e00197814007f5b2195f4710fab9060935f91de0a41 Defect.lean
+03863c4f4500f5140b916b718e5cb99514ceb120fbd9bdc9a05bd898e19bd68b TrigBox.lean
+50587635e915607300395f737291ea92842797b332a715029ab4ed548fea3724 Numeric.lean
+a9c04399579684b6d794b762d21b3570c18d5737367311e836a3e7456d7f54dc AngleCost.lean
+be03aa960371d7b830a83dc9007d779738e192d281af39be5d39ebbce07178c4 Rigidity.lean
+c02a3e533508a27a6ea54584ba18c2fdfd17bb864fd0fc3aca4caac134f34960 SmallRadius.lean
+1e44542bcf40aff2e6645cfd6f88b5514c710975c9a550b612c8a1f4c8b92a66 Shape.lean
+a1e45de95cd377ed3bda3d9a8c558af26247c3b8acb4c90f890b370256c4426b Phases.lean
+6d205bdbcdc475f433d433e4f11843e05f03065f74cfc18dcb5a4062609d0898 Near.lean
+00bc50407756bf2dbd9753bf680f4e8b6ecc0ea675b385e9ac643de31054fd1c IntegerOrbit.lean
+525b2c231fe9430a50d7ed40f155f351f299c73e080d0fcd892a219bf0b67d88 LinearOrbit.lean
+1f2c0c1347d4e80c0387b53663a7057e7391af9ca618cd13f32c9bbc2913bb13 Rounded.lean
+f0e01ceaa874870bbd8eee3c12f982ae8754fb492ce054cc6adaaad5a8413bdf FixedPattern.lean
+bf8646e55047553a4c2441d3801e62211dfa13d37872ec16f9bc8a5065169a7c Polar.lean
+b0dc0b18f68b5849f496151ad020f2fa64d5da2c250805dddf62593a028f397e Width.lean
+712f1b1c52589ecba6e798c5382f706aa91f5fa6c10c62a5aaeb5a90914a0b26 Polygon.lean
+fde48da472025c859cbb23cb7919880e0a1fede8505c78c09b1136e3429e1075 Arch.lean
+5d0d94df8dac09cadeae20635a9daae7396cb8c87e860eed24c832517ffc16f4 Normal.lean
+a1a1c3f872543b85c4748c26a100d69acc54510637bf2c54731b9a91035e6304 Lift.lean
+7ed5890cb582bcd70481d9b231cea0b27eb9980717ec5d950b7d106e1e88448e Attain.lean
+b469664e7b1fa00ea65e7d4d44afd82e644188cae8c13c8f22d66eed9e3cf840 Vertices.lean
+aaddd0ea06b930461a92325eeb92ed1e17f18704d520fdfa2cf9847a6a5254e3 PositiveArc.lean
+d00ce4217a3ca7cc62777718026ad695ef1e3a68e17a83a0c6e3352eea60093c Upper.lean
+ff618aa23f37381da166f1190f71564fdc652dd84d307d4f4146871b36a5f553 Lower.lean
+0927dc1823166cec38aab6be46f6f1c6c3be7e79bcb633d328523350c121309a Maximum.lean
+Modules: Defect TrigBox Numeric AngleCost Rigidity SmallRadius Shape Phases Near IntegerOrbit LinearOrbit Rounded FixedPattern Polar Width Polygon Arch Normal Lift Attain Vertices PositiveArc Upper Lower Maximum
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+Compiling Defect
+'Hexadecagon.sharp_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling TrigBox
+'Hexadecagon.startBox' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hexadecagon.addBox' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling Numeric
+'Hexadecagon.exists_solution' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling AngleCost
+'Hexadecagon.diff_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hexadecagon.proj_term' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling Rigidity
+'Hexadecagon.rigidity' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling SmallRadius
+'Hexadecagon.small_radius' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling Shape
+'Hexadecagon.Root.tail_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hexadecagon.cos_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling Phases
+'Hexadecagon.err_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hexadecagon.chord_tau' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling Near
+'Hexadecagon.near_regular' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling IntegerOrbit
+'Hexadecagon.root_verified' does not depend on any axioms
+'Hexadecagon.all_signs' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling LinearOrbit
+'Hexadecagon.exact_orbit' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling Rounded
+'Hexadecagon.sign_forcing' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling FixedPattern
+'Hexadecagon.fixed_pattern' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling Polar
+'Hexadecagon.polar_classification' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hexadecagon.polar_touches' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling Width
+'Hexadecagon.width_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling Polygon
+'Hexadecagon.Half.width_of_cuts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hexadecagon.Half.support' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling Arch
+'Hexadecagon.end_angle_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hexadecagon.arch_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling Normal
+'Hexadecagon.argument_turn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hexadecagon.vertical_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling Lift
+'Hexadecagon.Half.polar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hexadecagon.no_strict_fit' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling Attain
+'Hexadecagon.attain_closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hexadecagon.attain_width' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling Vertices
+Vertices.lean:113:13: warning: `Set.setOf_exists` has been deprecated: Use `Set.ofPred_exists` instead
+'Hexadecagon.Feasible.total_variation' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling PositiveArc
+'Hexadecagon.sorted_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling Upper
+'Hexadecagon.upper_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling Lower
+'Hexadecagon.vertex_attainment' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling Maximum
+'Hexadecagon.vertex_attainment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hexadecagon.upper_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hexadecagon.perimeter_maximum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hexadecagon.global_maximum' depends on axioms: [propext, Classical.choice, Quot.sound]
+CLEAN SOURCE REBUILD PASSED: Maximum
+e4efba527ed78b8f8b0e7898c10bfdec259b095f51183c04178972f8ac633d1c  Precise.lean
+'Hexadecagon.tightL_sign' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hexadecagon.tightU_sign' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hexadecagon.precise_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+CLEAN SOURCE REBUILD PASSED: Precise

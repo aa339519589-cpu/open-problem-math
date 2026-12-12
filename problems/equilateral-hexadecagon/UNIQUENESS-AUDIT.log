@@ -1,0 +1,11 @@
+9d069631592c6a1038ebf00c500e29b0d77824996d0ad4bf40247399ddde7a31  Lanes.lean
+'Hexadecagon.Feasible.normal_form' depends on axioms: [propext, Classical.choice, Quot.sound]
+c8106517787f206ceca0a218f04a7862e86ab07ab7874a9fafc019d02a7c9ce8  Nonparallel.lean
+'Hexadecagon.canonical_polygon' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hexadecagon.match_edges' depends on axioms: [propext, Classical.choice, Quot.sound]
+3181d4bf1873015a6d0d59a35e7a81986d81a178d56dafe727fa3272136bcf39  Successor.lean
+'Hexadecagon.consecutive' depends on axioms: [propext, Classical.choice, Quot.sound]
+b474835cc27d2707f61c250a2e2b86a48a031b7dc7611a4e25fd4706f175943b  Unique.lean
+'Hexadecagon.unique_shape' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hexadecagon.global_maximum_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+INDEPENDENT SOURCE REBUILD PASSED: Unique
