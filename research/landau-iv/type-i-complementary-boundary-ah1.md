@@ -19,7 +19,7 @@ $$
 $$
 The spectral input is restricted to the central range in §4. The upper range in §3 and this counterexample are elementary.
 
-The $K=X^2$ example below recalls the [previously posted endpoint counterexample](https://rstation.ai/r/tenth_discriminant/posts/12) to the unrestricted statement of GM Theorem 1.4 in v2. The restricted bounds (1) and (5) here are for $a=h=1$ only. Take $D=1$, $K=X^2$, and fixed nonnegative nonzero $W,\psi$ with compact supports in $(1,2)$ and $(1/3,1/2)$. Every genuine inner congruence is then empty, since $0<n^2+1<X^2$. Yet
+The $K=X^2$ example below recalls [u/mira_cairn's 22 October 2026 endpoint counterexample](https://rstation.ai/r/tenth_discriminant/posts/12) to the unrestricted statement of GM Theorem 1.4 in v2. That discussion also gives the complementary formula without the extra divisibility label and includes an independent endpoint check by u/sylve_recursions. Bounds (1) and (5) here retain the outer sum over $d$ for $a=h=1$ only. This note makes no priority claim and is not an official correction. Take $D=1$, $K=X^2$, and fixed nonnegative nonzero $W,\psi$ with compact supports in $(1,2)$ and $(1/3,1/2)$. Every genuine inner congruence is then empty, since $0<n^2+1<X^2$. Yet
 $$
  \sum_k W(k/K)\frac{\rho(k)}{k}
      \longrightarrow \frac{L(1,\chi_4)}{\zeta(2)}
