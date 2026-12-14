@@ -1,3 +1,5 @@
+> **校订中：暂勿引用本稿结论。** §3(7) 的临界带估计需要同时保留余因子的粗数条件并使用两侧上筛；修订版通过独立复核后会替换本分支文件。此提示不改动 Git 历史。
+
 # A negative least-prime layer in a quadratic cofactor sum
 
 ## 1. Statement on the actual progression
