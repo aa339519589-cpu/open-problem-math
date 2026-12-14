@@ -1,5 +1,3 @@
-> **校订中：暂勿引用本稿结论。** §3(7) 的临界带估计需要同时保留余因子的粗数条件并使用两侧上筛；修订版通过独立复核后会替换本分支文件。此提示不改动 Git 历史。
-
 # A negative least-prime layer in a quadratic cofactor sum
 
 ## 1. Statement on the actual progression
@@ -110,38 +108,49 @@ In particular \(E_0 A=V_\tau+O(E_0\Delta)\). These estimates concern polynomial 
 
 We use Grimmelt and Merikoski, [*On the greatest prime factor and uniform equidistribution of quadratic polynomials*, arXiv:2505.00493v2, Theorems 1.4 and 1.5](https://arxiv.org/pdf/2505.00493v2#page=3), denoted GM. We specify how the tests, coefficients and ranges enter. Fix \(0<\nu<.005\) for now. Neither result in GM is invoked with a moving \(\nu\).
 
-First, uniformly for \(T^{1-\nu}/2\le S\le T^{1+\nu}\),
+First, uniformly for \(T^{1-\nu}/2\le S\le T^{1+\nu}\), **with the no-hit flag retained**, we have
 \[
- \sum_u W(u/T)\sum_{\substack{S\le s<2S,\ s\ {\rm prime}\\s\mid F(u)}}\log s
-                     \ll_W T/L .                                       \tag{7}
+ \sum_u W(u/T)R\sum_{\substack{S\le s<2S,\ s\ {\rm prime}\\s\mid F(u)}}\log s
+                     \ll_{\tau,W} T/L .                                  \tag{7}
 \]
-Here is a proof using a sieve only on \(s\). For split primes \(\le Z=T^{.004}\), take the square \(\mathcal B\) of the polynomial \(Q\) of §2, but now with rates \(g'_p=2/(p+1)\) and cutoff \(\psi_d=\mathbf1_{d\le Z}\). Use its bits on the integer under test, not on \(F(u)\). It majorizes the prime indicator on \([S,2S]\), is nonnegative everywhere, and has level \(Z^2\). Its expectation at the rates \(g'_p\) is
+We use two sieves here because \(\log s\) costs a factor \(L\). On all split primes \(\le z=T^\tau\), take the square \(\mathcal B\) of the polynomial \(Q\) of §2 with the same rates \(g_p\) and now the sharp cutoff \(\psi_d=\mathbf1_{d\le z}\). It is one at no hits, nonnegative everywhere and of level \(z^2\), with
 \[
- \left(\sum_{e\le Z,\ e\ {\rm squarefree\ split}}\prod_{p\mid e}\frac{2}{p-1}\right)^{-1}\ll1/L .
+ E_0\mathcal B=
+ \left(\sum_{e\le z,\ e\ {\rm squarefree\ split}}\prod_{p\mid e}\frac{2}{p-2}\right)^{-1}
+             \ll_\tau1/L .
 \]
-To see the bound, use only primes \(\le Z^{1/4}\). The unrestricted product of \(1+2/(p-1)\) is \(\asymp\log Z\) by the split prime number theorem. The corresponding probability law has \(E[\log e]=(1/4+o(1))\log Z\), so a positive fraction of the mass remains below \(Z\).
+Indeed use only primes \(\le z^{1/4}\). The unrestricted product of \(1+2/(p-2)\) there is \(\asymp\log z\) by the split prime number theorem. The corresponding probability law has \(E[\log e]=(1/4+o(1))\log z\), so a positive fraction of the mass remains below \(z\).
 
-Choose fixed nonnegative smooth majorants \(W_+\ge W,\ \Psi\ge\mathbf1_{[1,2]}\) supported in a compact subinterval of \((0,\infty)\). In (7) it suffices to bound
+Choose fixed nonnegative smooth majorants \(W_+\ge W,\ \Psi\ge\mathbf1_{[1,2]}\) supported in a compact subinterval of \((0,\infty)\). In (7) it suffices to bound, up to a constant,
 \[
-                    L\sum_u W_+(u/T)\sum_{k\mid F(u)}\Psi(k/S)\mathcal B(k)
+ L\sum_u W_+(u/T)\sum_{s\mid F(u)}\Psi(s/S)
+                      \mathcal B(F(u)/s)\mathcal B(s).
 \]
-up to an absolute factor. On each monomial \(e\mid k\) use GM Theorem 1.4, with level \(Z^2=T^{.008}\), modulus scales \(K\asymp S\), spatial scale \(X\) a sufficiently large fixed multiple of \(T\), and \(h=1\). Write the progression as \(u=2l\) minus \(u=4l\), so the quadratic coefficients are \(4,16\) and the odd root counts are \(\rho(k)\); even moduli give zero. A finite smooth partition of the modulus test into supports \([K,2K]\) is enough. The scales satisfy \(Z^2\le\min(K,X^{1/2})\), \(K\le X^2\). The total discrepancy, including the divisor-power coefficients and \(L\), is
+The inner sum now runs over all positive divisors, and the bits in the two squares indicate divisibility of their respective integer arguments. On the counted prime rows both squares are one.
+
+For respective monomials \(d,e\), put \(k=ds\); the conditions are \(k\mid F(u)\) and **\(de\mid k\)** even if \(d,e\) share primes. Freeze the \(d\) in \(\Psi(k/(dS))\) on relative intervals of width \(L^{-B_0}\). On the physical side the total cost is \(O(TL^{C-B_0})\) by the divisor moment proved below; on the central side the same follows from \(\sum_{k\ll T^2}d_2(k)^C/k\ll L^{O_C(1)}\), increasing \(C\) in the cost if necessary. Take \(B_0\) sufficiently large. On each interval aggregate the coefficients at \(de\) at cost \(T^{o(1)}\) pointwise. Use GM Theorem 1.4 with level \(D_0=z^4\le T^{.004}\), modulus scales \(K\asymp d S\), spatial scale \(X\) a sufficiently large fixed multiple of \(T\), and \(h=1\). Write the progression as \(u=2l\) minus \(u=4l\), so the quadratic coefficients are \(4,16\) and the odd root counts are \(\rho(k)\); even moduli give zero. A finite smooth partition of each frozen modulus test into supports \([K,2K]\) is enough. The scales satisfy \(D_0\le\min(K,X^{1/2})\), \(K\le X^2\). The total discrepancy, including all subdivisions, the divisor-power coefficients and \(L\), is
 \[
-                \ll T^{1/2+o(1)} Z^2(1+T/Z^4)^{7/64}\ll T^{.62}.
+                \ll T^{1/2+o(1)} D_0(1+T/D_0^2)^{7/64}\ll T^{.62}.
 \]
-The center per monomial, after removing the spatial integral factor \(T\int W_+/4\) and the external \(L\), is
+The restored center per pair of monomials, after removing the spatial integral factor \(T\int W_+/4\) and the external \(L\), is
 \[
- \sum_{j\ {\rm odd}}\frac{\rho(ej)}{ej}\Psi(ej/S)
-  =\frac1\pi\left(\int_0^\infty\Psi(v)\,\frac{dv}{v}\right)
-        \prod_{p\mid e}\frac2{p+1}
-       +O\!\left(\frac{T^{o(1)}}{e}(S/e)^{-1/4}\right).
+ \sum_{j\ {\rm odd}}\frac{\rho(dej)}{dej}\Psi(ej/S)
+  =\frac1\pi\left(\int_0^\infty\Psi(v)\,\frac{dv}{v}\right)G_*(de)
+       +O\!\left(\frac{T^{o(1)}}{de}(S/e)^{-1/4}\right),
+ \qquad G_*(p^i)=\frac2{p^{i-1}(p+1)}
 \]
-Indeed the Dirichlet series of \(\mathbf1_{2\nmid j}\rho(ej)/\rho(e)\) is
+on split prime powers with \(G_*\) multiplicative. Indeed the Dirichlet series of \(\mathbf1_{2\nmid j}\rho(dej)/\rho(de)\) is
 \[
  \frac{\zeta(w)L(w,\chi_4)}{\zeta(2w)(1+2^{-w})}
-                 \prod_{p\mid e}(1+p^{-w})^{-1}.
+                 \prod_{p\mid de}(1+p^{-w})^{-1}.
 \]
-The correction to \(\zeta(w)L(w,\chi_4)\) has absolute series norm \(T^{o(1)}\) at \(3/4\). Convolve with \(\sum_{j\le Y}(1*\chi_4)(j)=L(1,\chi_4)Y+O(\sqrt Y)\) from the hyperbola method and use partial summation. This gives the displayed center including the factor \(1/\pi\); the errors sum to a power saving. The center of \(\mathcal B\) is therefore \(O(1/L)\), proving (7).
+The correction to \(\zeta(w)L(w,\chi_4)\) has absolute series norm \(T^{o(1)}\) at \(3/4\). Convolve with \(\sum_{j\le Y}(1*\chi_4)(j)=L(1,\chi_4)Y+O(\sqrt Y)\) from the hyperbola method and use partial summation. This gives the displayed center including the factor \(1/\pi\); the errors sum to a power saving.
+
+To evaluate the centers take independent pairs of bits \((U_p,V_p)\) across split primes \(\le z\), both marginals \(2/(p+1)\), joint hit probability \(2/[p(p+1)]\). These moments give exactly \(G_*(de)\). Conditional on \(V_p=0\) the first bit has mean \(2/p\); conditional on \(V_p=1\) its mean is \(1/p\). The likelihood ratio of the first-bit law relative to \(E_0\), given all the second bits, is therefore bounded by \(\prod_{p:V_p=1}(p-1)/(p-2)\). Multiplying the second-bit law by this bound gives normalization \(\prod_{p\le z,\ {\rm split}}(1+2/((p+1)(p-2)))\ll1\) and tilted probabilities exactly \(2/p\). Nonnegativity on all assignments yields
+\[
+ E[\mathcal B(U)\mathcal B(V)]\ll (E_0\mathcal B)^2\ll_\tau L^{-2}.
+\]
+This is a bound on the centers, not a claim that the physical factors are independent. Restoring \(TL\) proves (7). In particular the center bound is \(O_W(T/(\tau^2L))\) for fixed \(\tau\) and large \(T\); the constant in (7) need not be uniform as \(\tau\) goes to zero. A sieve on \(s\) alone would leave a bound of order \(T\), not \(T/L\).
 
 Second, for any fixed \(A_0>0\), put \(m\) on primes \(m\le T^{1-\nu}\), \(n\le T^{.245}\) on odd squarefree integers. Coefficients on \(n\) are bounded by a fixed divisor power; coefficients on \(m\) are bounded by \(O(L)\). We use that
 \[
@@ -193,7 +202,7 @@ On every row \(0\le C_D\le 3L X_D\): the subtracted primes divide \(F(u)/D\) whe
  S_T(\tau)=\sum_u W(u/T)\sum_{D\in\mathcal E}\mu(D) f(x_D) R C_D
                    +O_{\tau,W}(\nu T)+o_{T\to\infty;\tau,\nu,W}(T).      \tag{9}
 \]
-In fact at most \(2^{3/\tau}\) candidate \(D\)'s occur on any row. The gap \(y<\ell\le V_+\) costs \(O_{\tau,W}((\nu+L^{-.92})T)\) by (7) on \(O(1+\nu L+L^{.08})\) dyadic intervals, using fixed \(\nu>0\). Nonsquarefree rows with \(R=1\) have some \(p^2\mid F\) with \(p>z\). Up to \(p\le T^{.6}\) direct summation of the two root classes costs \(O(T^{1-\tau}+T^{.6})\) rows. Larger \(p\) give \(u^2-mp^2=-1\) with \(m\le5T^{.8}\). A square \(m\) is impossible; otherwise the ratio of two ordered positive solutions \(u+p\sqrt m\) is an integral unit in \(\mathbb Z[\sqrt m]\) of norm one, at least \(2+\sqrt3\) if greater than one. This gives \(O(L)\) solutions per \(m\). The square cleanup is therefore \(o_\tau(T)\) even with the weights.
+In fact at most \(2^{3/\tau}\) candidate \(D\)'s occur on any row. In bounding the gap retain \(R\) and bound the entire sum over \(D\) by this multiplicity; there is no extra \(D\) in the level \(de\) of (7). The gap \(y<\ell\le V_+\) costs \(O_{\tau,W}((\nu+L^{-.92})T)\) by (7) on \(O(1+\nu L+L^{.08})\) dyadic intervals, using fixed \(\nu>0\). Nonsquarefree rows with \(R=1\) have some \(p^2\mid F\) with \(p>z\). Up to \(p\le T^{.6}\) direct summation of the two root classes costs \(O(T^{1-\tau}+T^{.6})\) rows. Larger \(p\) give \(u^2-mp^2=-1\) with \(m\le5T^{.8}\). A square \(m\) is impossible; otherwise the ratio of two ordered positive solutions \(u+p\sqrt m\) is an integral unit in \(\mathbb Z[\sqrt m]\) of norm one, at least \(2+\sqrt3\) if greater than one. This gives \(O(L)\) solutions per \(m\). The square cleanup is therefore \(o_\tau(T)\) even with the weights.
 
 Now replace \(R\) in (9) by \(A\) from §2. By the pointwise inequalities the cost is at most
 \[
