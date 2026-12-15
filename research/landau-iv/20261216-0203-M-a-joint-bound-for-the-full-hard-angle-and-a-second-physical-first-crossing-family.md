@@ -171,7 +171,7 @@ For a pair with exponents \(x,z\) set
          +\sum_{p<p'\in\mathcal P_l} l_{xz}X_{pp'}\chi(v(x,z)),\\
  Q_u&=-\chi(h)\sum_{q\in\mathcal P_u}2a_q k_0 X_q
          +\sum_{\substack{p\in\mathcal P_l\\q\in\mathcal P_u}}
-                   k_{pq}X_P\,\chi(\min(h,v(x,y))).
+                   k_{pq}X_P\,\chi\big(v(x,y)\mathbf1_{s\le K-h}+h\mathbf1_{s>K-h}\big).
  \end{split}                                                      \tag{5}
 \]
 Both labels are low in the first pair sum. The cap in the second
