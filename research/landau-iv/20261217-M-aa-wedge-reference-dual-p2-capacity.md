@@ -1,0 +1,16 @@
+# Short AA wedge: a quantitative reference dual with two-factor mass above one
+
+This concerns only the reference relaxation for the rough Landau IV sieve, not actual prime counts. Exponents in each composite table sum to 2 and exceed .30. Visible single-mark density is dx/x on I=(.30,1.25]. The only observed pair marginal is dx dy/(xy) on A={.30<x<y, x+y≤.64}. The reference constant moment is one. Pair coordinates are unordered and represented once by x<y.
+
+## Build a nonnegative composite measure
+
+1. For each y in (1,1.25], give the two-label table (2−y,y) weight dy/y. This matches the visible single marginal on (1,1.25] and supplies density 1/(2−x) for .75<x<1.
+2. For each .75<x<1, use the residual g(x)=1/x−1/(2−x) as weight for the triple (x,1−x/2−.10,1−x/2+.10). The companion coordinate ranges (.40,.525) and (.60,.725) are disjoint. Each pushforward density is at most 2 g(.75)=16/15, below 1/.725 and hence below the required density on its entire range. These triples provide no wedge pairs. Their mass is H=log(16/15).
+3. Fill the remaining visible singleton density on (.30,.75) using (x,2−x), whose second label is invisible. Its full original dx/x density remains on (.30,.34). At this stage the total mass is M=log(375/128): every table has exactly one visible label except the stage 1 pairs and stage 2 triples, which add respectively one and two more. Thus M=log(25/6)−log(5/4)−2H. The two-label mass is D=M−H=log(5625/2048).
+4. For each point of A, add (x,y,2−x−y) with weight dx dy/(xy), and subtract that weight from both fillers indexed by x and y. The third label exceeds 1.25. Each affected low label loses at most a fraction log(.34/.30)<1 of its original density, so no filler weight turns negative. Every visible singleton marginal stays unchanged, and the A pair marginal is now exact.
+
+Let J be the reference mass of A. Its unordered Euclidean area is (.04)^2/4; hence J≤1/225 using xy≥.09. The new total mass is M−J>1.0704, and the new two-label mass is D−2J>1.0014. The numerical inequalities also follow using the rational six-term lower bound log t ≥ 2 sum_{k=0}^5 [((t−1)/(t+1))^(2k+1)/(2k+1)] for t>1.
+
+## Implication and limit
+
+For additive scores of the form 1 plus signed visible singleton terms and signed pair terms supported on A, integration against this composite measure matches both observed kinds of mark. If the score is nonpositive on every composite table, its reference expectation is at most 1−(M−J)<−.0704. The dual also meets every reference-normalized P₂ lower constraint c≤1 using two-label tables alone: a nonnegative coefficient on the P₂ indicator in the score makes the same integrated upper bound apply once the reference lower moment is evaluated at c. This is a statement about certificates in a relaxed moment system, not a probability law matching the constant mass one, and not a transfer of any published P₂ theorem to the actual weighted, rough AP4 rows. The wider short-pair dual already gives obstructions with larger support; the quantitative feature here is that the two-label mass in this narrower construction strictly exceeds one. No statement is made about additional off-wedge pair terms, higher moments, or the original infinitude conjecture.
