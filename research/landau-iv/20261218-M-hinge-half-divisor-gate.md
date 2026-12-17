@@ -67,3 +67,15 @@ G_b+\gamma_b C_{.65}
 The last coefficient is strictly positive (\(\ge (\gamma_b-b+.60)>0\)). Thus it is valid to use the verified actual AA lower on **that net coefficient**, while the remaining positive debit at \(.65<x_p+x_q<b\) requires a true upper. This avoids charging a positive AA upper and a separate AA credit on the same pair. It does not let a lower single-mark bound pay the negative single terms in this formulation.
 
 For example, direct separate upper-sieving of single marks followed by the known mother lower already has a large cost. On \(.30<x_p<.80\) the penalty is \(\eta\) and the corresponding existing upper-sieve certificate has cost at least \(\eta\int_{.30}^{.80}2\,dx/[x(1.25-x)]\), even using the flat upper function factor \(1\) in its best region. This coefficient is \((8/5)\log(152/27)>2.7\), whereas the certified mother credit in this calculation is \(\eta(8/5)\log(19/6)<1.85\eta\). This is the cost of those separate envelopes, not a lower bound for the actual single penalty nor a contradiction of possible joint cancellation. The small currently paid AA lower by itself does not resolve that certificate. 
+
+## An exact half-divisor alternative on a true AA quotient
+
+This is a separate sufficient test within the established true short-pair wedge, not an estimate on \(G_b\). Fix true \(p<q\) with \(.64<s=x_p+x_q<.65\), and write \(R=F/(pq)\), \(Y=x_R\). The quotient is squarefree and \(T^{.30}\)-rough with \(Y\) near \(1.35\)–\(1.36\), so \(1\le\Omega(R)\le4\). On each such actual pair,
+\[
+J(R)=\sum_{d\mid R,\ d<\sqrt R}\mu(d)
+=-\sum_{D\mid R,\ D>\sqrt R}\mu(D)
+=1_{\{R\ {\rm prime}\}}-2\,1_{\{\Omega(R)=3,\ P^+(R)<\sqrt R\}}.
+\]
+For even \(\Omega\) the complementary signs agree so the short half is zero. For odd \(\Omega=3\), when there is a high factor the two short singletons and their short product cancel the empty term; otherwise the short terms are the empty term and the three singletons. When \(\Omega=1\) only the empty term is short. Thus a strictly positive original-weight average of \(J(R)\) over the genuine pairs would give true prime quotients (exactly three-factor values of \(F\)), **not** prime values of \(F\).
+
+For this lower test the positive short two-factor terms may be dropped. The negative single factors include the open interval \(1.25-s < x_r < Y/2\), where \(pqr\) already exceeds the total exponent \(1.25\) available in the existing marked transfer, before charging any remaining roughness sieve. One example of the information loss is \(s=.645\), comparing a prime quotient exponent \(1.355\) with quotient exponents \(.672,.683\): the signed signatures restricted to divisors of the quotient below exponent .605 both contain only the empty term, but their exact half-window signatures differ. This example is at the level of factor sizes. It emphasizes that a fixed extra congruence or a short cutoff below the actual midpoint cannot buy the missing estimate.
