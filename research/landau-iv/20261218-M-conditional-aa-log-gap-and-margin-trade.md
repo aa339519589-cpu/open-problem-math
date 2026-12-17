@@ -37,6 +37,18 @@ Thus the composite marked mass in this near-cap strip has
 \]
 Here each prime divisor root density supplies \(2/p\) on split primes; the split prime harmonic measure converges to \(dx/x\) on fixed exponent boxes. Integrating the two AA marks with \(x_p<x_q\) gives the displayed single \(s\)-density, without counting the pair twice. Enlarge the triangular region by fixed arbitrarily small outer boxes, take \(T\to\infty\), then shrink the cover; this also handles the original \(o(1)\) boundary. The logarithmic version costs at most another factor \(1.36\) in the limit. This controls only the almost-maximal composite strip. Using it to show that a prime complement exists still needs a lower bound on the **actual** conditional high-factor mass exceeding this upper bound.
 
+### Optional stronger coefficient using the existing two-axis transfer
+
+With the same fixed outer cover, the three actual marks have total exponent at most \(.960+\nu\), with \(0<\nu<.001\). Put them all on the long axis and split the selected well-factorable upper sieve remainder at exponents \((.039,.249)\), for level \(E=.288\). The long axis is at most \(.999+\nu<1\), the short axis is squarefree, and the spectral sum is at most \(1.995+\nu<2\). Use cutoff \(T^{.096}\) (\(s_{\rm sieve}=3\)); its prime support is disjoint from the three marks. With the original weighted CRT center and the two-axis remainder estimate, the coefficient \(50\) in the preceding integral can be replaced by \(2/.288\). The same fixed-cover order of limits preserves the triangular region for the integral.
+
+For each \(s\) in the region the \(x_p\) range has width at most .025, \(x_p x_q\ge .30(.64-.30)=.102\), and \(x_r\ge .30\). The \((s,x_r)\) triangle has area \(\eta^2/2\), so the count is bounded by
+\[
+\limsup \text{marked mass}/N_T\le
+\frac{2}{.288}\frac{.025}{.102\cdot.30}\frac{\eta^2}{2}
+<2.84\eta^2.
+\]
+For a high-factor logarithmic weight, the limit multiplier is at most \(1.06\); for the entire quotient logarithm it is at most \(1.36\). The distinction matters when setting the needed lower-bound threshold. Even crossing this threshold gives prime quotients (three-factor values of \(F\)), not prime values of \(F\).
+
 ## A finite margin trade, not a number-theoretic counterexample
 
 Take the following two equal-weight multisets of rows; entries are exact decimal exponents, not actual primes.
