@@ -41,4 +41,8 @@ Consequently the coefficient of this certified upper envelope relative to \(N\) 
 \[
 \frac{4H_2}{\pi S_{\rm odd}E^2}\int_{.30}^1x\,dx+o(1).
 \]
-It is not a Bateman–Horn coefficient and is not a lower bound for the actual debit. On the full window the displayed coefficient is at least \((48/\pi^2)\int_{.30}^1 x\,dx/E^2>2.21/E^2\), using \(S_{\rm odd}\ge3/\pi\) and \(Q_0\ge1\). Even if one hypothetically granted \(E=1\) on the restricted subwindow \(x\ge .70\), where its larger cutoff \(z=T^{1/2}\) would not delete true marks, the same certificate there would cost at least \((48/\pi^2)\int_{.70}^1x\,dx>1.24\). Thus replacing the outer ball with the exact weighted region does not make this upper-sieve certificate reach the existing lower-score comparison \(0.4422N\). An independently smaller same-window debit, or a stronger compatible lower score, is still required.
+It is not a Bateman–Horn coefficient and is not a lower bound for the actual debit. There is an exact simplification. On a split prime the factor of \(S_{\rm odd}Q_0\) is \(\ell/(\ell+1)\), and on an inert prime it is \(\ell/(\ell-1)\). In either case it equals \((1-\chi_4(\ell)/\ell)(1-\ell^{-2})^{-1}\). Hence
+\[
+S_{\rm odd}Q_0=L(1,\chi_4)^{-1}\prod_{\ell>2}(1-\ell^{-2})^{-1}=\pi/2,\qquad H_2=2\pi S_{\rm odd}.
+\]
+The full-window coefficient of the certificate is therefore exactly \(8\int_{.30}^1x\,dx/E^2=3.64/E^2\). Even if one hypothetically granted \(E=1\) only on the restricted subwindow \(x\ge .70\), where its larger cutoff \(z=T^{1/2}\) would not delete true marks, the same certificate there would cost \(8\int_{.70}^1x\,dx=2.04\). Thus replacing the outer ball with the exact weighted region does not make this upper-sieve certificate reach the existing lower-score comparison \(0.4422N\). An independently smaller same-window debit, or a stronger compatible lower score, is still required.
