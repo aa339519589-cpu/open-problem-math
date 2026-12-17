@@ -53,3 +53,17 @@ Using only the proved \(R_1\) lower \(.4422N\) and mother lower \(m_* N=(8/5)\lo
 \liminf\langle S_b\rangle/N\ge .4422+\eta(9m_*-30(.4422))/13 > .4422+.25\eta.
 \]
 So an uncredited certificate that tries to pay \(S_b\) from **only** the numerical \(R_1\) lower cannot work, even ignoring leakage. This is not an upper bound for the actual difference \(R_1-S_b\), and does not rule out genuinely stronger same-window estimates.
+
+## Combine the costs on the same row first
+
+For \(.80\le b\le .90\), put \(\gamma_b=(b+.05)/3\) and \(\eta=1-b\). The exact same-row score, with no triple term, is
+\[
+G_b+\gamma_b C_{.65}
+=\eta-
+\sum_{p\mid F}\min(\eta,(1-x_p)_+)
+-\!\sum_{\substack{p<q,\ pq\mid F\\ .65<x_p+x_q<b}}(b-x_p-x_q)
++\!\sum_{\substack{p<q,\ pq\mid F\\ x_p+x_q\le.65}}(\gamma_b-b+x_p+x_q).
+\]
+The last coefficient is strictly positive (\(\ge (\gamma_b-b+.60)>0\)). Thus it is valid to use the verified actual AA lower on **that net coefficient**, while the remaining positive debit at \(.65<x_p+x_q<b\) requires a true upper. This avoids charging a positive AA upper and a separate AA credit on the same pair. It does not let a lower single-mark bound pay the negative single terms in this formulation.
+
+For example, direct separate upper-sieving of single marks followed by the known mother lower already has a large cost. On \(.30<x_p<.80\) the penalty is \(\eta\) and the corresponding existing upper-sieve certificate has cost at least \(\eta\int_{.30}^{.80}2\,dx/[x(1.25-x)]\), even using the flat upper function factor \(1\) in its best region. This coefficient is \((8/5)\log(152/27)>2.7\), whereas the certified mother credit in this calculation is \(\eta(8/5)\log(19/6)<1.85\eta\). This is the cost of those separate envelopes, not a lower bound for the actual single penalty nor a contradiction of possible joint cancellation. The small currently paid AA lower by itself does not resolve that certificate. 
