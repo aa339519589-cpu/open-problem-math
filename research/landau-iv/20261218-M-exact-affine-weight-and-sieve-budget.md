@@ -46,3 +46,17 @@ It is not a Bateman–Horn coefficient and is not a lower bound for the actual d
 S_{\rm odd}Q_0=L(1,\chi_4)^{-1}\prod_{\ell>2}(1-\ell^{-2})^{-1}=\pi/2,\qquad H_2=2\pi S_{\rm odd}.
 \]
 The full-window coefficient of the certificate is therefore exactly \(8\int_{.30}^1x\,dx/E^2=3.64/E^2\). Even if one hypothetically granted \(E=1\) only on the restricted subwindow \(x\ge .70\), where its larger cutoff \(z=T^{1/2}\) would not delete true marks, the same certificate there would cost \(8\int_{.70}^1x\,dx=2.04\). Thus replacing the outer ball with the exact weighted region does not make this upper-sieve certificate reach the existing lower-score comparison \(0.4422N\). An independently smaller same-window debit, or a stronger compatible lower score, is still required.
+
+## Optional stronger level by combining residue classes before Cauchy
+
+For the same odd squarefree \(d\), combine the selected \(O(4^{\omega(d)}d^2)\) bad classes modulo \(4d\) in one positive right periodization \(\Phi_\Omega\), instead of applying Cauchy to each class separately. Its integral on the probability quotient is \(|\Omega|/i_{4d}\). Among distinct integral matrices whose images land in the conjugated right neighborhood at a fixed point, any ratio lies in \(\mathrm{SL}_2(\mathbb Z)\) and the same conjugated neighborhood difference as before. Therefore at most \(O(1+eL^2)\) copies overlap. (There is no divisibility by \(4d\) for differences between distinct residue classes.) Bounding the squared \(L^2\) norm by the product of the supremum and the integral gives
+\[
+\|\Phi_\Omega\|_2^2\ll \frac{|\Omega|(1+eL^2)}{i_{4d}\,e^3}.
+\]
+Crossing with the ordinary left bump and undoing the quotient normalization, the spectral error has just a \(\sqrt{|\Omega|}\) loss. Summing the sieve coefficients through \(D=T^E\) therefore costs
+\[
+O_W\!\left(V_R R^{-\vartheta}e^{-3}\sqrt{1+eL^2}\ D^{2+o(1)}\right)
+\]
+per dyadic bin. Boundary error sums instead with the local proportion \(|\Omega|/i_{4d}\ll d^{-1+o(1)}\), and costs \(O_W(e V_R D^{o(1)})\). Distinct class supports are grouped before the \(L^2\) estimate, not treated as disjoint.
+
+For \(P=T^x\) one has \(L\asymp R^{1-x}\). Letting \(e=R^{-\eta}\) for a sufficiently small fixed \(\eta>0\), the spectral term is power-saving whenever \(4E<\vartheta-1+x\); near \(x=1\) the same conclusion follows from the \(\sqrt{1+eL^2}=O(1)\) branch. Uniformly for \(x\ge.30\), any fixed \(E<13/640\) is permitted by taking \(\vartheta<25/32\) sufficiently close to \(25/32\) and then choosing \(\eta\) small. This is a sufficient level for this proof, not a limitation of all weighted affine sieves. It still gives a certificate much larger than the needed debit threshold.
