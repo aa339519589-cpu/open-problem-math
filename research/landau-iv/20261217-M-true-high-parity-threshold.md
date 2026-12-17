@@ -5,9 +5,9 @@
 Let F=n²+1 on n≡2 mod 4, T≤n≤2T, fixed nonnegative smooth W, with F squarefree and P⁻(F)>T^.30. Normalize by N=T(∫W) S/(2 log T), where S=∏_{ℓ>2}(1−ρ(ℓ)/ℓ)/(1−1/ℓ). Fix 1.3≤h≤1.4 and select rows by their actual largest **prime** factor P>T^h (never a composite divisor mark). It is unique, and Ω(F)≤3 for sufficiently large T. Let B_j be the normalized W-mass in this same selection with Ω(F)=j, M=B₁+B₂+B₃, and L=−B₁+B₂−B₃ the normalized Liouville moment. All original-window primes are selected. Therefore B₁=(M−L)/2−B₃ without any probabilistic assumption.
 
 If Ω=3 the two other true primes p<q have exponents x,y>.30 and x+y≤2−h+O(1/log T). Drop the high-factor and squarefree requirements only **inside the upper bound for this branch**, while keeping both true low labels, original rough flag, AP4 and W. The limiting triangle has area (1.4−h)²/4 and xy≥.09. The two-label CRT linear upper sieve with residual level T^{h−1−η} has absolute remainder O(T^{1−η+o(1)}): pq≪T^{2−h} and sum of root errors for squarefree moduli is divisor-bounded. The standard upper function 2e^γ/s in this range gives normalized multiplier 2/(h−1−η). The proof may uniformly sieve to z=T^{(h−1−η)/3}<T^.30, which only weakens the rough test in this upper bound and uses s=3. The two true prime densities and their two roots give dx/x and dy/y; p<q is enforced by the integration region. Fixed η is removed after T→∞, and the limiting triangle can be reached by outer approximation at h=1.4. The [linear sieve formulas used here](https://gdz.sub.uni-goettingen.de/download/pdf/PPN356556735_0047/PPN356556735_0047.pdf#page=5) give
-[
-limsup B_3 le U(h):=rac{(1.4-h)^2}{.18(h-1)}.
-]
+$$
+\limsup_{T\to\infty} B_3\le U(h):=\frac{(1.4-h)^2}{.18(h-1)}.
+$$
 In particular U(1.39)<.001425 and U(1.4)=0 (the latter is a limiting bound rather than a pointwise claim when log_T F exceeds 2).
 
 Thus it would suffice to prove, on this actual high-prime and original rough selection, a strict inequality liminf(M−L)>2U(h). A lower bound for large prime factors on unsifted rows, controlling selected finite Liouville patterns, or an artificial divisor mark does not give either required input. This bound is not a route around the sign measurement: at h>1.4 the true prime-vs-semiprime distinction is exactly the Liouville distinction in the selected rows.
