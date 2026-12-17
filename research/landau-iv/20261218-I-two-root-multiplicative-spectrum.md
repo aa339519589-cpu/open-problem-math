@@ -28,3 +28,16 @@ The remaining family has order \(q\) and retains the coupled phase \(e_q(-ha\bar
 Write \(z=(b-a)\bar k\bmod q\) and use \(0<a<k\). Reflecting both roots to \(k-a,-b\) sends \(z\) to \(-z-1\bmod q\), not to \(-z\); the full physical phase goes to its negative modulo one. Put \(A=a-k/2\). Keeping \(b\) and replacing \(a\) by \(k-a\) gives the same \(z\) precisely if \(A\equiv0\bmod q\); also negating \(b\) gives the same \(z\) precisely if \(A\equiv b\bmod q\). These are exact tests, not automatic cancellations.
 
 For example take \(k=4\cdot5\cdot17=340,\ q=61,\ (a,b)=(242,11)\). The reflected pair is \((98,50)\), and both are true roots on their respective moduli with \(a\equiv2\bmod4\); \(A=72\equiv11\bmod61\). Both yield \(z=30\). Their physical CRT representatives are \(10442\) and \(10298\) mod \(20740\); the phases differ by \(144/20740<1/q\), rather than canceling on \(H\ll q\). This finite example does not claim balanced asymptotic occupancy and does not apply to a Gram expansion that by construction keeps \(b\) fixed.
+
+## A count for simultaneous near-matches (not the single-branch Gram)
+
+Fix \(q\), the source \(k,a,b\) with \(b^2=-1\bmod q\), and a branch matching \(\sigma\in\{\pm1\}\). Allow \(k'\) in an interval \(I\) of length \(B<q\). Keep each of \(a,a'\) fixed when simultaneously reversing the signs of \(b\) and \(\sigma b\). The two actual phase differences on the circle are \((\delta_\pm+\eta_0)/q\), where
+\[
+\delta_\pm=\pm b(\bar k-\sigma\bar k')-a\bar k+a'\bar k'\pmod q,
+\qquad \eta_0=a/k-a'/k'.
+\]
+If both phase differences are within \(R/q\) of zero, subtraction cancels the entire carry \(\eta_0\), and the reciprocal term \(2b(\bar k-\sigma\bar k')\) lies in an interval modulo \(q\) of length \(O(R+1)\). Drop the midpoint restriction. Completing the indicators of \(I\) and the reciprocal interval \(J\) by additive Fourier inversion now gives
+\[
+O\bigl(B(R+1)/q+\sqrt q\,\log^2q\bigr)
+\]
+choices of \(k'\) (excluding \(k'\equiv0\bmod q\)). The zero-zero term is \(B|J|(q-1)/q^2\); the one-zero complete sums are \(-1\) and give \(O((B+|J|)/q)\). For two nonzero frequencies use the prime Kloosterman bound \(2\sqrt q\) and the usual interval Fourier \(\ell^1\) bounds. Each admissible \(k'=4p'r'\) supplies only boundedly many root labels and orderings. This positive counting estimate needs both branches. It cannot pay the original Gram term, which only asks for proximity in **one** branch. Reversing \(a,a'\) as well makes the reflected phase difference the negative of the first and supplies no second condition.
