@@ -19,7 +19,7 @@ There is a safe absolute cut in the frequency regime. Let \(W\) be a fixed compa
 - the entire principal component is \(O(KT^{o(1)})\);
 - **any** \(q\)-dependent family of at most \(J\) chosen even nonprincipal characters per \(q\) contributes \(O(JK\sqrt Q\,T^{o(1)})\).
 
-In the original bin \(K\le T^{.601},Q\le T^{.560}\), this pays each such family with \(J\le T^{.10}\), for example the quadratic character or a bounded number of specified low-order characters. This also covers every character of order at most \(T^{.10}\) at once, since there are at most (T^{.10}	au(q-1)) such characters. The power bound is \(T^{.981+o(1)}\), not a cancellation statement for the entire nonprincipal spectrum. It uses the real marked-root phase unmodified.
+In the original bin \(K\le T^{.601},Q\le T^{.560}\), this pays each such family with \(J\le T^{.10}\), for example the quadratic character or a bounded number of specified low-order characters. This also covers every character of order at most \(T^{.10}\) at once, since there are at most \(T^{.10}\tau(q-1)\) such characters. The power bound is \(T^{.981+o(1)}\), not a cancellation statement for the entire nonprincipal spectrum. It uses the real marked-root phase unmodified.
 
 The remaining family has order \(q\) and retains the coupled phase \(e_q(-ha\bar k)\). Complete multiplicative orthogonality under \(t\mapsto t^{-1}\) does not transfer to the actual short additive \(h\)-window with that phase. In particular this does not estimate the original medium near-angle off-diagonal signed term or give a prime lower bound.
 
