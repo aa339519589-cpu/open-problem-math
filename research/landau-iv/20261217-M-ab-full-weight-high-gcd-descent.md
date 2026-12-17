@@ -1,0 +1,15 @@
+# Exact Fourier descent pays the high-gcd branch of the full signed AB weight
+
+Let p,q be the original true split prime labels in T^(.305,.310], T^(.555,.560]. Let λ_d^- be the original divisor-bounded lower-sieve weight supported on squarefree d≤T^.605 with all odd prime factors at most T^.30. Keep the original smooth row weight W(n/T) and AP4 class n≡2 mod 4. Remove inert factors of d, which give no roots. The claim here is a power saving for the part of the original nonzero Poisson remainder with gcd(|h|,d)≥T^.33. No coefficient is replaced by an unsigned weight on this part, and no assertion is made for the primitive or other small-gcd remainder.
+
+For odd K put R_K={x mod 4K : x≡2 mod 4, x²+1≡0 mod K}. A progression sum has Poisson expansion
+`T/(4K) ∑_h Ŵ(Th/(4K)) ∑_{x∈R_K} e(hx/(4K)).`
+The centered error omits h=0. To select the true high gcd exactly, insert
+`1_{gcd(|h|,d)≥T^.33} = ∑_{g≥T^.33; g|d,h} ∑_{e|d/g,h/g} μ(e).`
+This follows by Möbius inversion; summing over large common divisors without the inner signed filter would not select the same terms.
+
+Set u=ge, d=ut, h=uℓ. Squarefreeness gives (u,t)=1. Every prime in u and t is below both p and q, so R_pqut projects onto R_pqt with exactly 2^{ω(u)} lifts per root. The exponential and transform arguments only read h/(4pqut)=ℓ/(4pqt). The normalized prefactor contributes 1/u. Thus the high-gcd branch is exactly the sum over g≥T^.33 and e with squarefree split u=ge, carrying μ(e)2^{ω(u)}/u, of the centered lower-modulus errors for a product with long factor pq and short factor t weighted by λ^-_{ut}1_{(u,t)=1}. The support of the original d is still enforced on that short coefficient, for each fixed u; there is no need to factor λ^- itself. The inner terms ℓ remain nonzero, so no new zero mode enters.
+
+For T^.33≤u≤T^.49 the long exponent is at most .870, and t≤T^.275, giving m+4n≤1.970 with fixed slack. Apply [Grimmelt–Merikoski Cor. 7.2](https://arxiv.org/pdf/2505.00493v2) to that exact short coefficient after dyadic decomposition. The support of t is squarefree; long coefficients retain the prime labels (the windows are disjoint). The AP4 restriction is even n minus multiples of four; substituting n=2j or n=4j gives the allowed quadratic forms 4j²+1 and 16j²+1, with fixed rescalings of W and the same odd-modulus root density. The constants and power margin are uniform in u because the short coefficients have the original divisor bound up to a factor T^{o(1)}. For u>T^.49, pqt≤T^.985 and Ŵ at any nonzero ℓ has argument ≫T^.015, so Schwartz decay pays this tail absolutely. The possible degenerate t=1 or other reduced moduli well below T are likewise immediate by decay. Finally ∑_{g,e} 2^{ω(ge)}/(ge) ≪T^{o(1)} over the support, preserving a fixed power saving, hence the branch is o(T/log T).
+
+The proof is for the full nonzero Poisson remainder; a hard cutoff in h would leave a new weight after projection and does not follow automatically. The result is restricted to high gcd with the original sieve variable d. It supplies neither a positive prime count nor the required signed estimate for gcd(|h|,d)<T^.33. No Lean verification.
