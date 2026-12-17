@@ -40,3 +40,11 @@ H=(\ell+.4422+.30J)/2,\qquad
 a=(.4422+.30J)/H,\qquad \ell=1.01+\epsilon
 $$
 for \(\epsilon>0\) small. Fill the rest of the rough mother mass with the zero-score nonhigh triple \((.62,.65,.73)\). The construction has no prime, score \(.4422\), high logarithmic mass \(\ell\), and gives exactly the required pair masses in the two wedges. There are no low-balanced semiprimes in this abstract construction. This only demonstrates information loss for the listed moment inequalities; it does not impose actual divisibility by any integer or invalidate stronger arithmetic estimates.
+
+## The exact threshold \(x=1\) and the retained companion deficits
+
+At threshold \(x_{\max}>1\), remove rows with two factors above 1 before using the single-high identity. Both marks of such a row are in \([T,5T]\), and the octave upper bound gives \(O_W(N_T/\log T)=o(N_T)\) for these rows. Their scores and log weights are bounded. Every squarefree semiprime has its larger factor above \(T\), so there is no nonhigh semiprime remainder at threshold 1. Write \(H_1,L_1,C_{1,3},C_{1,4}\) for this threshold's high mass, logarithmic mass, and masses with three and four factors. Retaining the unspent parts of the high companion deficits gives
+$$
+\Pi\ge R^+ + L_1-2H_1+.70C_{1,3}+1.10C_{1,4}-o(N_T).
+$$
+The coefficients are the one- and two-unit deficits minus the largest possible pair credit \(.30\) and \(.90\), respectively. The previously proved limiting lower bound \(L_1/N_T>1.0178\) now enters with no fixed positive seam charge. Neither \(H_1\)'s sufficiently small upper bound nor lower bounds on these two high classes adequate to close the inequality have been proved.
