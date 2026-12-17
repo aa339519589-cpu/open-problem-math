@@ -1,0 +1,17 @@
+# Angular resolution for the Gaussian Im = 1 strip
+
+This is a finite-bandwidth criterion and an obstruction to a low-frequency continuous minorant, not a theorem on the number of primes of the form n²+1.
+
+Let r=|z| in [T,2T] and put I_r=(asin(1/(2r)),asin(3/(2r))) on the circle, with center b_r and half-width a_r. The two endpoints correspond to imaginary coordinates 1/2 and 3/2. For z in the first quadrant with integer coordinates, its angle lies in I_r exactly when Im z=1. A Gaussian prime in that strip has rational prime norm. We may sum over the subset with Re z ≡ 2 (mod 4); positivity in that subset along unbounded T would suffice, but is not an equivalent reformulation of the original infinitude claim.
+
+**Necessity for continuous minorants.** Let L be a real trigonometric polynomial of degree H on the full circle with L≤1_{I_r}. All its shifted equispaced (H+1)-point averages equal its zero coefficient, because the grid annihilates every nonzero frequency through H. If |I_r|≤2π/(H+1), a grid shift puts the whole open interval between two successive grid points. Every sampled value is nonpositive, so the zero coefficient is nonpositive. Thus a continuous pointwise minorant with positive mean requires degree of order at least T. No conclusion is asserted for minorants required only at the Gaussian lattice points. For example, on a circle of fixed exact integer norm N, a complex polynomial in e^{iθ} can interpolate 1 at a chosen lattice point and 0 at all other lattice points on the circle. Its modulus squared is a real trigonometric polynomial of degree at most r₂(N)−1, with positive continuous mean. This example depends on the exact norm and its representations and does not supply a smooth radial weight.
+
+**Matching finite upper bandwidth.** Let M=ceil(C T) for a sufficiently large absolute constant C. Write t=θ−b_r and K_M(t)=[sin(Mt/2)/(M sin(t/2))]^4 with the continuous value at multiples of 2π. Then
+`L_r(θ) = (cos(t) − cos(a_r)) K_M(t) / (1 − cos(a_r))`
+has degree at most 2M−1 and is pointwise ≤1_{I_r}. Indeed K_M lies in [0,1], and the cosine factor lies in [0,1] inside the interval and is nonpositive outside. With normalized circle measure, ∫K_M ≳ M⁻¹ by integrating |t|≤1/M. On −π≤t≤π one has K_M ≲ min(1,(M|t|)⁻⁴); splitting at 1/M yields ∫(1−cos t)K_M ≲ M⁻³. Since 1−cos a_r ≍ T⁻², the mean of L_r is at least c/M − C' T²/M³ ≫ 1/T for suitable fixed C. The same estimates give ∫|L_r|=O(1/T), hence |l_h(r)|=O(1/T) uniformly. This establishes the bandwidth scale for this continuous method.
+
+**Precise remaining estimate.** Write L_r(θ)=∑_{|h|≤2M−1} l_h(r)e^{ihθ}. For fixed nonnegative radial W supported in [1,2] and the same first-quadrant Gaussian prime sample throughout, set Z=∑_z W(r/T)l_0(r). It would suffice that Z>0 and that the real part of
+`∑_{0<|h|≤2M−1} ∑_z W(r/T) l_h(r)e^{ih arg z}`
+exceeds −Z along unbounded T. This is a sufficient signed, finite criterion, not a proved estimate. Keeping l_h(r) in the inner sum matters; the angular interval moves with radius. A smooth exact strip cutoff also has coefficient scale T⁻¹ up to a small constant multiple of T, and decay only in |h|/T. Its coefficient decay alone does not justify dropping its high-frequency tail at the much smaller thin-strip count scale; the finite minorant avoids that truncation issue but provides no prime cancellation.
+
+No new estimate on the Gaussian prime sum, no Lean verification, and no resolution of Landau's fourth problem.
