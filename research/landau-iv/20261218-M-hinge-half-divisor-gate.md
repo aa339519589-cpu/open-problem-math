@@ -86,3 +86,14 @@ a_b=\max\!\left\{1-\frac{30\eta}{13},\ \frac{.30}{.30+\eta},\ \frac{.30+6\eta}{2
 S_b\ge a_bR_1+.30(1-a_b)-o(1).
 \]
 The three comparisons come respectively from the four-factor lower \(2-3b\) at \(R_1=-1\), the high three-factor corner \(R_1=-\eta\), and the five-factor lower \(-6\eta\) at \(R_1=-2\). Those lower bounds and the nonnegative six-factor bound hold throughout \(.80\le b<1\). Since \(a_b\le1-\eta/.70\) on this range, the semi and prime comparisons also hold; the all-low three-factor comparison follows from \(a_b\ge1-30\eta/13\), so that the line at zero is at most \((9/13)\eta\). Summation gives \(\liminf\langle S_b\rangle/N\ge .4422+(1-a_b)(.30m_*-.4422)>.4422\). This extends only the limitation of the uncredited lower-score comparison, not a claim about the actual sign of \(G_b\).
+
+## A small actual failure interval at the endpoint
+
+For \(b\ge .975\), so \(\eta=1-b\le .025\), one can strengthen the composite credit to \(S_b-R_1\ge(1/3-\eta)C_{.65}-o(1)\). For three factors the paid-pair deficit is at least .35. For four factors the previous .35 credit suffices unless the maximum is high and all three pairs are paid. In that case the low-factor sum is at most .975, so the cutoff includes all their subsets with the linear weight and \(S_b=0+o(1)\), \(S_b-R_1\ge1.025-o(1)\). For five factors \(S_1=0\) and the slope bound gives \(S_b\ge-6\eta\), with \(C_{.65}\le6\). For six factors the preceding deficit is at least 4.
+
+Prime and semiprime responses combined are at most \(\eta M_T\), where \(M_T\) is the original rough mother mass. Only the higher-factor rows pay the pair credit. Consequently
+\[
+\left\langle G_b+(19/60)C_{.65}\right\rangle
+\le\eta M_T-(1/60-\eta)\langle C_{.65}\rangle+o(N).
+\]
+Using the verified \(M_T/N\le1.900+o(1)\) and \(\liminf\langle C_{.65}\rangle/N>.000978\), this is strictly negative in the limit for every fixed \(0<1-b\le8\cdot10^{-6}\). This is an actual negative-mean interval, not an estimate for all other tilts and not a statement about prime values.
