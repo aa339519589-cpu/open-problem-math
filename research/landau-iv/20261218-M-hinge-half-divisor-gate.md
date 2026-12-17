@@ -97,3 +97,18 @@ Prime and semiprime responses combined are at most \(\eta M_T\), where \(M_T\) i
 \le\eta M_T-(1/60-\eta)\langle C_{.65}\rangle+o(N).
 \]
 Using the verified \(M_T/N\le1.900+o(1)\) and \(\liminf\langle C_{.65}\rangle/N>.000978\), this is strictly negative in the limit for every fixed \(0<1-b\le8\cdot10^{-6}\). This is an actual negative-mean interval, not an estimate for all other tilts and not a statement about prime values.
+
+## Saturation of one additional low-prime marking
+
+There is a separate local obstruction to subtracting all six-short-pair five-factor rows via a positive upper envelope charged to just **one** additional low prime. Fix the original marked \(x\le y\) with \(s=x+y\in(.60,.65)\), and let \(E_0=1.25-s>.60\). The admissible test family with four low factors and one high factor has exponents
+\[
+(x,y,r,E_0-r,.75),\qquad .30<r<E_0-.30 .
+\]
+The other low pair sums are \(\le.65\): for example \(y+r<.95-x<.65\), and \(r+(E_0-r)=E_0<.65\). Consequently any nonnegative one-extra-low-mark weight \(k(r)\) dominating the indicator on this family must satisfy \(k(r)+k(E_0-r)\ge1\). Repeated exponent configurations may be removed by open limiting boxes.
+
+The standard positive third-mark upper-sieve price in this template, after isolating the original pair density, is \(2/[r(E_0-r)]\): the measure of a split true mark is \(dr/r\), and the remaining exponent level is \(E_0-r\). This price is invariant under \(r\leftrightarrow E_0-r\). It follows that **the numerical certificate cost** on the interval alone is at least
+\[
+\frac12\int_{.30}^{E_0-.30}\frac{2\,dr}{r(E_0-r)}
+=\frac{2}{E_0}\log\left(\frac{E_0-.30}{.30}\right).
+\]
+This is exactly the dimension-one true-AA lower coefficient available at that pair for level \(E_0\). It is not a lower bound on the actual six-pair contamination. It says that optimizing the allocation of nonnegative weights between the two possible extra low marks in this upper-sieve template cannot put the template's cost below the lower coefficient. A joint estimate for both additional low primes or a genuinely signed reduction would be different.
