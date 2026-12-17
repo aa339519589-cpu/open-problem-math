@@ -110,3 +110,17 @@ It follows that
 \ \le\ (\delta/2)\Pi+C_W\delta^2N+o_W(N).
 \]
 Prime and semiprime rows have no paid short pair. Thus any verified same-window short-pair lower bound can be used in this inequality, but it does not estimate the signed quadratic moment. In particular at \(\delta=0\) the positive actual short-pair mass gives a strictly positive lower bound on \(\langle S_2/L-R_1\rangle/N\); one cannot simply assume that unadjusted signed deficit is nonpositive.
+
+## A larger trade preserving the signed spectrum through 1.25
+
+For a row \(R=(x_1,\ldots,x_k)\) of total 2, take all \(r=2^{k-1}-1\) complementary pairs \(\{S,S^c\}\) of nonempty proper subsets, and replace each by the semiprime-model row of their two sums. Write \(E_R\) for the signed combination **row \(R\) plus \(r-1\) prime-model rows \((2)\), minus these \(r\) semiprime rows**. Its full unsigned divisor spectrum is zero, by grouping proper subsets into complementary pairs. Its singleton difference below 2 is minus the spectrum of all nonsingleton proper subsets. Its signed divisor difference below 2 is twice the spectrum of even-cardinality nonempty proper subsets: the comparison semis record every proper subset once with negative sign. The difference in the count of rows with at most two factors is \(-1\) for \(k\ge3\).
+
+Now set \(Q=(.44,.48,.51,.57)\), with six two-subset sums
+\[
+\mathcal U=\{.92,.95,.99,1.01,1.05,1.08\}.
+\]
+Use \(T_0=(.65,.66,.69)\) and, for \(\sigma\in\mathcal U\), \(T_\sigma=(\sigma/2-.01,\sigma/2+.01,2-\sigma)\). The only nonsingleton proper sum of \(T_\sigma\) through 1.25 is \(\sigma\), of even cardinality. \(T_0\) has none, and the corresponding sums of \(Q\) through 1.25 are precisely \(\mathcal U\), each of even cardinality. Therefore
+\[
+E_Q+5E_{T_0}-\sum_{\sigma\in\mathcal U}E_{T_\sigma}
+\]
+has zero full unsigned spectrum, zero singleton and signed divisor spectra through 1.25, zero total \(R_1\), and zero difference in the number of at-most-two-factor rows. Cancelling the common prime-model rows leaves 28 rows on each side: 4 primes, 18 semiprimes, and 6 higher-factor rows on the positive side; 22 semiprimes and 6 higher-factor rows on the negative side. All rows are .30-rough in exponent language without equal exponents within a row. In particular strengthening the signed spectral cutoff from the half threshold to 1.25 does not by itself determine prime counts if one still sees only these aggregated data. This is again a formal trade, not a claim about the original numerical arithmetic margins.
