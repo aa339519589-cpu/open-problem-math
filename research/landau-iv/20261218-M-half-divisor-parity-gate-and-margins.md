@@ -79,3 +79,15 @@ assert [sum(len(row)==1 for row in rows) for rows in (A,B)] == [4,0]
 ~~~
 
 These are exponent models, not claims about actual \(n\) or the earlier numerical bounds for the original window. They rule out inferring the prime count from the listed aggregated data alone. Per-row divisor information is stronger; for example, knowing all short divisors on each row already certifies the absence or presence of a proper divisor. The signed quadratic gate above is only a sufficient numerical test; the fact that its aggregated value can agree in the two models is consistent with that test not being met.
+
+## A separate trade hiding near-balanced semiprimes
+
+For pair-blocks \((a_1,a_2),(b_1,b_2)\), with block sums \(A,B\), define the alternating combination of exponent rows
+\[
+[(a_1,a_2,b_1,b_2)]+[(A,B)]-[(a_1,a_2,B)]-[(A,b_1,b_2)].
+\]
+Take the difference between this combination for the near blocks
+\[
+(.48-\epsilon/2,.52-\epsilon/2),\quad(.47+\epsilon/2,.53+\epsilon/2)
+\]
+and for the far blocks \((.35,.39),(.60,.66)\), with \(0<\epsilon<.009\). The positive and negative sides each have one two-factor row, two three-factor rows and one four-factor row. Their complete singleton spectra match because each alternating combination separately has zero singleton coefficient. Their complete unsigned subset spectra match because each alternating combination has the same polynomial \((X^{a_1}+X^{a_2})(X^{b_1}+X^{b_2})=X^{.95}+X^{.99}+X^{1.01}+X^{1.05}\). The signed alternate has additional terms \(-2(X^{a_1}+X^{a_2})X^B-2X^A(X^{b_1}+X^{b_2})+4X^2\), none below \(1.34\) in either combination. Thus even the signed spectrum through \(1.25\) agrees. Yet the only semiprime-model row on the positive side has exponents \((1-\epsilon,1+\epsilon)\), while the only such row on the negative side has \((.74,1.26)\). Setting \(\epsilon=c/\log T\) models a fixed near ratio. This again concerns information in aggregate spectra, not existence in the actual arithmetic sequence.
