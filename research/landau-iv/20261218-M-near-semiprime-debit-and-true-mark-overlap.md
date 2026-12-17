@@ -36,3 +36,19 @@ A fixed extra level .01 over \(1.25-x\) cannot be paid simply by combining known
 For the upper Rosser odd-position cubic cutoffs the four exponents are \(.246,.251,.255,.2573\), all below \(E=.2615\); all sieving primes are below \(T^{E/3}\). The sum for \(e\) is \(.252\). With the true \(p\) on the long axis and all of \(e\) on the short axis, \(m+4s=.9985+4(.252)=2.0065>2\). Splitting off any nontrivial factor of \(e\) to the long axis adds at least .0049 while only .0015 remains. Placing \(p\) on the short axis is impossible. These are strict inequalities on small open exponent boxes.
 
 With \(e\) as the Type I external modulus, the internal coefficient still selects the true prime \(p\) and is not the unrestricted inner average of the available theorem. With \(p\) external it exceeds the applicable Type I external level \(T^{1/2}\). The complementary factor \(F/(pe)\) has exponent near .7495 and does not give an admissible external modulus; switching also does not erase the true mark and sieve weight. This is a support obstruction for this reorganization, not an impossibility theorem for alternative weights or genuinely new signed distribution estimates. No prime lower bound is shown.
+
+## Two ways to check what is still missing
+
+**Fixed colors do not supply a second sieve gain.** For a fixed auxiliary modulus, condition on AP4 first. At an odd \(\ell\) coprime to the true \(p\), a fixed linear progression for \(n\) modulo \(4p\) covers every residue of \(n\bmod\ell\); the fraction causing \(\ell\mid Q\) is \(g(\ell)=\rho(\ell)/\ell\). CRT multiplies the surviving fractions over the auxiliary primes. The continuation sieve omits precisely these primes and multiplies its local product by the inverse fractions. Recombining all surviving classes preserves the original leading coefficient. This applies when each class uses the same effective level and all admissible classes are kept; it does not justify uniformity for auxiliary moduli growing with \(T\). Nor may the long and short residual budgets be maximized separately: with \(x=1-u\), \(m<1\) and \(m+4s<2\) imply \(x_e=m+s-x<.25+u\).
+
+**There are many real, weakly rough candidates.** In a fixed exponent box with \(u=1-x>0\) bounded away from zero, fix a true split prime \(p\), and write \(n=n_0+4pj\) in each of its two AP4 root classes. Then
+\[
+ Q=16pj^2+8n_0j+(n_0^2+1)/p .
+\]
+Its discriminant is \(-64\), and for any squarefree odd \(d\) coprime to \(p\) the congruence has precisely \(\rho(d)\) roots in \(j\bmod d\). The \(j\) window has length of order \(T^u\). Sieving the true quotient at \(z=T^{u/4}\) with lower-sieve level \(D=T^{3u/4}\) uses the ordinary linear sieve at \(s=3\). The per-\(p\) remainder is \(O_W(T^{3u/4+o(1)})\), since each progression contributes an error \(O_W(\rho(d))\); choosing the levels at the lower \(u\)-edge of each box gives a power saving after summing true \(p\) as well. The product and lower-sieve constants give a lower density, in the limiting boxed sense, of
+\[
+ \frac{8\log 2}{3u(1-u)}\,dx \qquad\text{in units of }N.
+\]
+Thus real geometry and any fixed locally admissible congruence flags should not be mistaken for the \(.30\) rough or prime flag. The weak-rough calculation is not uniform down to \(u=0\) and does not give a lower bound for true semiprimes.
+
+For contrast, an actual same-window lower bound \(L/N\ge -o(\eta^2)\) in the successive limits \(T\to\infty\) and then \(\eta\downarrow0\) would reduce the leading upper coefficient for \(B_\eta/N\) from \(4\) to at most \(2\): apply the same marked upper sieve to \(A\) and discard the nonnegative \(C_3\). The calculation in this note does not prove that sign bound.
