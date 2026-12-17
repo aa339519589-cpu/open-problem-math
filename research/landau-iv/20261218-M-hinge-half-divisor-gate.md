@@ -112,3 +112,9 @@ The standard positive third-mark upper-sieve price in this template, after isola
 =\frac{2}{E_0}\log\left(\frac{E_0-.30}{.30}\right).
 \]
 This is exactly the dimension-one true-AA lower coefficient available at that pair for level \(E_0\). It is not a lower bound on the actual six-pair contamination. It says that optimizing the allocation of nonnegative weights between the two possible extra low marks in this upper-sieve template cannot put the template's cost below the lower coefficient. A joint estimate for both additional low primes or a genuinely signed reduction would be different.
+
+The same obstruction has a global reference-measure version. On four labeled low exponents \(x_i>.30\), \(\sum_i x_i=1.25\), with fifth exponent .75, give the simplex measure
+\[
+\frac{2}{4!}\frac{dx_1\,dx_2\,dx_3}{x_1x_2x_3x_4}.
+\]
+All six pairs are within the short threshold. Its unordered two-mark marginal on \(x<y\) has coefficient \((2/4!)\binom42\cdot2=1\) before the integral over the remaining two coordinates; integration gives exactly the AA lower density above. Its unordered three-mark marginal on \(x<y<z\) has coefficient \((2/4!)\binom43\cdot3!=2\), and the remaining coordinate is \(1.25-x-y-z>.30\). Thus that marginal is exactly the positive three-mark upper-sieve density on this subdomain, and zero elsewhere. This constructs a consistent nonnegative reference measure meeting both the AA lower and the available nonnegative low-three-mark upper constraints while consisting only of six-pair rows. It is not a probability law for actual values of \(n^2+1\); it is a limitation of trying to use only those indicated marginals to rule out the saturated case.
