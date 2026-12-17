@@ -78,7 +78,7 @@ assert summarize(A)[3:] == (1321, 6)
 assert [sum(len(row)==1 for row in rows) for rows in (A,B)] == [4,0]
 ~~~
 
-These are exponent models, not claims about actual \(n\) or the earlier numerical bounds for the original window. They rule out inferring the prime count from the listed aggregated data alone. Per-row divisor information is stronger; for example, knowing all short divisors on each row already certifies the absence or presence of a proper divisor. The signed quadratic gate above is only a sufficient numerical test; the fact that its aggregated value can agree in the two models is consistent with that test not being met.
+These are exponent models, not claims about actual \(n\) or the earlier numerical bounds for the original window. They rule out inferring the prime count from the listed aggregated **exponent-model** data alone. In particular equal abstract exponents may carry different factor labels across rows. If a datum instead identifies the exact integer divisor, its prime factorization is unique and that extra constraint is not modeled here. Per-row divisor information is stronger; for example, knowing all short divisors on each row already certifies the absence or presence of a proper divisor. The signed quadratic gate above is only a sufficient numerical test; the fact that its aggregated value can agree in the two models is consistent with that test not being met.
 
 ## A separate trade hiding near-balanced semiprimes
 
