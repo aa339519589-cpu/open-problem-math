@@ -19,6 +19,24 @@ The known short-pair lower bound controls the first term, not the second. Even t
 
 Alternatively split composite \(R\) by its least true factor \(r\). If \(.50<x_r\le Y/2\), there are exactly two factors \(R=rs\). Swapping the two factors cancels the part of a mark's logarithmic weight that is antisymmetric about \(Y/2\). The two symmetric halves still cost \(Y\) for each unordered row; this switch does not estimate the **true double-quotient count**.
 
+## An elementary upper bound for the very top of the split branch
+
+Fix \(0<\eta\le .01\). On the new short wedge, suppose \(R\) is composite and its greatest prime \(Q\) has \(x_Q>1.06-\eta\). Necessarily \(R=Qr\) with a **unique** other prime \(r\): the logarithmic size left after \(Q\) is at most \(.30+\eta+o(1)<.60\), below the size of two rough factors. With \(s=x_p+x_q\), the remaining triangular domain is
+\[
+.64<s<.64+\eta+o(1),\qquad .30<x_r\le .94+\eta-s+o(1).
+\]
+Each actual marked row contributes to exactly one triple \(p<q,r\), for that pair. It suffices to upper bound all rows hits of the corresponding triple divisor \(m=pqr\le T^{.94+\eta+o(1)}\), retaining only auxiliary roughness \(T^{.02}\). Distinctness is preserved in \(m\), and any auxiliary sieving divisor \(e\le D=T^{.04}\) built from primes below \(T^{.02}\) is coprime to \(m\). Weighted CRT with modulus \(4me\) gives center \((T\int W/4)\rho(m)\rho(e)/(me)\); the total absolute error of the dimension-one Rosser upper sum is \(O_W(T^{.98+\eta+o(1)})\). Indeed each squarefree \(m\) arises from at most three pairs, there are at most \(T^{.94+\eta+o(1)}\) choices of \(m\), and each weighted CRT error is \(T^{o(1)}\), uniformly after summing its roots. The auxiliary level is twice the cutoff in logarithmic scale, where the linear upper sieve main term is \(2/.04\) times \(N_T\rho(m)/m\), with \(N_T\) as in the high-class note.
+
+Thus the composite marked mass in this near-cap strip has
+\[
+\limsup_{T\to\infty}\frac{\text{marked mass}}{N_T}
+\le 50\int_{.64}^{.64+\eta}
+\frac{\log((s-.30)/.30)}{s}\,
+\log\!\left(\frac{.94+\eta-s}{.30}\right)\,ds
+=O(\eta^2).
+\]
+Here each prime divisor root density supplies \(2/p\) on split primes; the split prime harmonic measure converges to \(dx/x\) on fixed exponent boxes. Integrating the two AA marks with \(x_p<x_q\) gives the displayed single \(s\)-density, without counting the pair twice. Enlarge the triangular region by fixed arbitrarily small outer boxes, take \(T\to\infty\), then shrink the cover; this also handles the original \(o(1)\) boundary. The logarithmic version costs at most another factor \(1.36\) in the limit. This controls only the almost-maximal composite strip. Using it to show that a prime complement exists still needs a lower bound on the **actual** conditional high-factor mass exceeding this upper bound.
+
 ## A finite margin trade, not a number-theoretic counterexample
 
 Take the following two equal-weight multisets of rows; entries are exact decimal exponents, not actual primes.
