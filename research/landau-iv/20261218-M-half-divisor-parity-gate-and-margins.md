@@ -91,3 +91,22 @@ Take the difference between this combination for the near blocks
 (.48-\epsilon/2,.52-\epsilon/2),\quad(.47+\epsilon/2,.53+\epsilon/2)
 \]
 and for the far blocks \((.35,.39),(.60,.66)\), with \(0<\epsilon<.009\). The positive and negative sides each have one two-factor row, two three-factor rows and one four-factor row. Their complete singleton spectra match because each alternating combination separately has zero singleton coefficient. Their complete unsigned subset spectra match because each alternating combination has the same polynomial \((X^{a_1}+X^{a_2})(X^{b_1}+X^{b_2})=X^{.95}+X^{.99}+X^{1.01}+X^{1.05}\). The signed alternate has additional terms \(-2(X^{a_1}+X^{a_2})X^B-2X^A(X^{b_1}+X^{b_2})+4X^2\), none below \(1.34\) in either combination. Thus even the signed spectrum through \(1.25\) agrees. Yet the only semiprime-model row on the positive side has exponents \((1-\epsilon,1+\epsilon)\), while the only such row on the negative side has \((.74,1.26)\). Setting \(\epsilon=c/\log T\) models a fixed near ratio. This again concerns information in aggregate spectra, not existence in the actual arithmetic sequence.
+
+## Compatibility with the paid short-prime-pair credit
+
+Let \(C_{.65}(F)\) count unordered genuine prime pairs with \(x_p+x_q\le .65\). The quadratic gate admits the same \(+.30C_{.65}\) credit on composites, without counting those pairs twice. Here are the additional pointwise checks. Normalize the factor exponents by \(L\), so their sum is exactly 2, \(S_2/L^2\) uses cutoff 1, and the roughness and pair cutoff in the normalized coordinates differ from .30 and .65 by \(O(1/\log T)\). All estimates below have at most \(o(1)\) scale error.
+
+For three factors, a paid short pair has smaller exponents \(a,b\) with sum at most \(.65+o(1)\); the third is at least \(1.35-o(1)\), so this is the only paid pair. Here \(S_2/L^2=2ab\ge .18-o(1)\) and \(R_1\le-.35+o(1)\). For four factors, the maximum exponent excludes itself from paid short pairs, so there are at most three; \(S_2=0\) and \(R_1\le-1+o(1)\). For six factors, \(S_2=0\), \(R_1=-3+o(1)\), and there are at most ten paid pairs: in every perfect matching of six vertices at least one of its three edges has sum \(>.65\), since their total is \(2L\); each of the fifteen edges is in exactly three of the fifteen matchings, so at least five edges are missing.
+
+For five factors, writing \(y_i=x_i/L\) and \(m=\max y_i\), complementing triples against pairs gives the exact identity
+\[
+S_2/L^2=-2+2\sum_i y_i^2-2\sum_{i<j}(y_i+y_j-1)_+^2 .
+\]
+Every pair above 1 involves the maximum: otherwise its two entries plus the maximum have total \(>1.5\), and the other two entries contribute at least \(.60-o(1)\), incompatible with total 2. If \(m\le .6\), each positive excess for a pair with the maximum is bounded by \((y_j-.4)_+\). If \(m>.6\), each pair excess is at most \(.1+o(1)\) by roughness of the other three, so their squares total at most \(.04+o(1)\le(m-.4)^2+o(1)\). In both cases the full excess-square sum is at most \(\sum(y_i-.4)^2+o(1)\), and \(S_2/L^2\ge-.4-o(1)\). For up to five paid pairs, this leaves a deficit of at least \(1.6-o(1)\) in \(G_\delta\), larger than the credit. If six pairs are paid, they are those among the other four entries; their six bounds force the sum of those four to be at most \(1.30+o(1)\), hence \(m\ge .70-o(1)\). In this case all four pairs involving the maximum are above 1 (or within \(o(1)\) of 1), and the identity simplifies to \(S_2/L^2=-2(1-m)^2+o(1)\ge-.18-o(1)\). The resulting deficit is at least \(1.82-o(1)\), again enough.
+
+It follows that
+\[
+\big\langle G_\delta+.30C_{.65}\big\rangle
+\ \le\ (\delta/2)\Pi+C_W\delta^2N+o_W(N).
+\]
+Prime and semiprime rows have no paid short pair. Thus any verified same-window short-pair lower bound can be used in this inequality, but it does not estimate the signed quadratic moment. In particular at \(\delta=0\) the positive actual short-pair mass gives a strictly positive lower bound on \(\langle S_2/L-R_1\rangle/N\); one cannot simply assume that unadjusted signed deficit is nonpositive.
