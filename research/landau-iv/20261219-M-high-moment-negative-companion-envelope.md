@@ -1,6 +1,6 @@
 # Same-window upper envelope for the negative high-factor moment
 
-Let \(F(n)=n^2+1\), \(L=\log T\), and let \(W\ge0\) be the original smooth weight supported in \([1,2]\). Retain \(n\equiv2\bmod4\), squarefree \(F(n)\), and true \(T^{.30}\)-roughness. Use \(N=T(\int W)\mathfrak S_{\rm odd}/(2L)\), with \(\prod_{p<z,\ p\text{ odd}}(1-\rho(p)/p)\sim 2\mathfrak S_{\rm odd}e^{-\gamma}/\log z\). For the unique prime \(q>T^{1+\delta}\), with fixed \(\delta>0\), put \(h=\log_T q-1\). The contribution of rows with at least three prime factors to the negative part of \(h^2-.70h\) is less than \(.09N\) in the limiting normalized upper bound. This does not establish positive mean for \(h^2-.70h\).
+Let \(F(n)=n^2+1\), \(L=\log T\), and let \(W\ge0\) be the original smooth weight supported in \([1,2]\). Retain \(n\equiv2\bmod4\), squarefree \(F(n)\), and true \(T^{.30}\)-roughness. Use \(N=T(\int W)\mathfrak S_{\rm odd}/(2L)\), with \(\prod_{p<z,\ p\text{ odd}}(1-\rho(p)/p)\sim 2\mathfrak S_{\rm odd}e^{-\gamma}/\log z\). For the unique prime \(q>T^{1+\delta}\), with fixed \(\delta>0\), put \(h=\log_T q-1\). The contribution of rows with at least three prime factors to the negative part of \(h^2-.70h\) is less than \(.08N\) in the limiting normalized upper bound. This does not establish positive mean for \(h^2-.70h\).
 
 ## Two true companion primes on the original window
 
@@ -37,10 +37,10 @@ There is no second factor for ordered pairs: \(\int_{.30}^{s/2}dx/[x(s-x)]=s^{-1
 
 ## Reproducible numerical upper certificate
 
-On the twenty intervals \([a,b]\) of width \(1/50\) partitioning \([3/5,1]\), use \(H(a)\) by monotonicity. The denominator is bounded below by \(D_{a,b}=\min(a(5/4-a),b(5/4-b))\) by concavity. With \(y=(b-.60)/b\), \(\log((b-.30)/.30)\le2(y+y^3/3+y^5/[5(1-y^2)])\). The rational upper sum
+On the two hundred intervals \([a,b]\) of width \(1/500\) partitioning \([3/5,1]\), use \(H(a)\) by monotonicity. The denominator is bounded below by \(D_{a,b}=\min(a(5/4-a),b(5/4-b))\) by concavity. With \(y=(b-.60)/b\), \(\log((b-.30)/.30)\le2(y+y^3/3+y^5/[5(1-y^2)])\). The rational upper sum
 \[
-\sum_{[a,b]}\frac{4}{50}\frac{H(a)}{D_{a,b}}
+\sum_{[a,b]}\frac{4}{500}\frac{H(a)}{D_{a,b}}
  \left(y+\frac{y^3}{3}+\frac{y^5}{5(1-y^2)}\right)
-<\frac9{100}.
+<\frac8{100}.
 \]
-For example, multiplying this rational sum by \(10^{11}\) and taking the floor gives \(8910939074\). The replacement concerns only the same-window negative moment on rows with at least three true prime factors. The true semiprime part is separate; no new positive high-tag mass or prime-value lower bound follows.
+For example, multiplying this rational sum by \(10^{11}\) and taking the floor gives \(7937002880\). The replacement concerns only the same-window negative moment on rows with at least three true prime factors. The true semiprime part is separate; no new positive high-tag mass or prime-value lower bound follows.
