@@ -14,9 +14,11 @@ K_y=-\sum_{n\equiv2(4)}W(n/T)1_{(F,M)=1}\lambda(F) B_y(F)
 \[
 (1-p^{-2})\prod_{\substack{q>y,\ q\equiv1(4)\\q\ne p}}(1-2q^{-2}).
 \]
-Its defect from one is \(O(1/(y\log y))\), uniformly in \(p\), by the split prime count. Summing the errors against \(\log p\) gives the claimed error since \(3^{\omega(M)}=T^{o(1)}\) and the total weighted true \(p\) mass is asymptotic to \(TI V_y\log y\asymp T\).
+Its defect from one is \(O(1/(y\log y))\), uniformly in \(p\), by the split prime count. Summing the errors against \(\log p\) gives the claimed error since \(3^{\omega(M)}=T^{o(1)}\) and the total weighted true \(p\) mass is asymptotic to \(TI V_y\log y/4\asymp T\).
 
 **What cannot replace the marked correlation.** With the same presieved measure, \(B_y=0\) has fraction \(V_{y^2}/V_y\to1/2\). Indeed, its exact condition is the presieve through \(y^2\); the CRT inclusion-exclusion error remains \(T^{o(1)}\), and the split Mertens product gives the ratio. Consequently an unmarked mean-zero sign does not force the required marked mean to vanish: the test sign \(+1\) on \(B_y>0\) and \(-1\) on \(B_y=0\) is asymptotically balanced but takes the full marked mass. This is a test of the observables, not a statement about the arithmetic sign \(\lambda(F)\).
+
+As a quantitative check, under the conditional weighted measure given the genuine presieve, the one-mark and two-distinct-mark CRT probabilities are \(2/p\) and \(4/(pq)\) up to negligible total errors. The split prime number theorem gives \(\mathbb E B_y\sim \log y\), \(\operatorname{Var}(B_y)\sim \tfrac32(\log y)^2\). Thus centering and Cauchy–Schwarz alone still permit an error of order \(T\), even if the unmarked sign mean is zero.
 
 **Same-root shift check.** For fixed eligible \(p\) and actual AP4 root class, put \(n_j=b+4pj,\ Q_j=F(n_j)/p\). Then \(Q_{j+h}-Q_j=8h(n_j+2ph)\). In particular,
 \[
