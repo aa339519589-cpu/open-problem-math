@@ -33,3 +33,18 @@ $$
 Here the prime number theorem in the split class gives $\sum_{y<p\le y^2}2\log p/p\sim\log y$ over split primes, and the odd Mertens product gives $V_y\sim2e^{-\gamma_{\rm E}}\mathfrak S_{\rm odd}/\log y$. This entire range lies below the true moving upper bound $F(n)/D_+$. For any fixed $0<a<b<1/2$ the split-prime range $T^a<e\le T^b$ gives absolute mass asymptotic to $(TI/4)V_y(b-a)\log T$ by the same uniform calculation.
 
 Thus even after the true growing presieve and the exact removal of $e=1$, the next allowed complementary divisors do not have $o(T)$ total absolute mass. None of these statements evaluates their signed sum, the signed transition, or the absolute value after first summing over $e$ on each physical row. No Lean verification was performed.
+
+## Absolute mass over all allowed moduli in a fixed power band
+
+For fixed $0<a<b<1/2$, one can sum the uniform formula over **all** supported $T^a<e\le T^b$ coprime to $M$, not just prime $e$. The mean constant of $\rho(e)1_{(e,M)=1}$ on odd moduli is
+$$
+c_y=\frac{1}{\pi}\prod_{p\mid M}\frac{p-1}{p+1}
+=\frac{V_y}{\pi}Q_y,\qquad
+Q_y\longrightarrow Q_{\rm split}:=\prod_{p\equiv1(4)}
+\frac{p(p-1)}{(p+1)(p-2)} .
+$$
+To see uniformity, delete the split Euler factors up to $y$ from the all-root series. The absolute coefficient norm of this finite correction at each fixed $\sigma>1/2$ is $\exp(O_\sigma(y^{1-\sigma}))=(\log T)^{o(1)}$. Convolve with the unrestricted mean $x/\pi+O(\sqrt x\log(2x))$; the result is $c_y x+O_\sigma(x^\sigma(\log T)^{o(1)})$. On $[T^a,T^b]$ this is power-small relative to the needed logarithmic main term after partial summation. Hence the grouped-by-modulus, individual-absolute sum in the anchored representation over all such $e$ is
+$$
+\sim \frac{TI}{8\pi}Q_{\rm split}\,V_y^2(b^2-a^2)(\log T)^2.
+$$
+The order is $T(\log T)^2/(\log y)^2$, with the true presieve, exact Möbius magnitude and original radial weight throughout. Again this is not the signed sum.
