@@ -19,3 +19,22 @@ Indeed after summing \(k\) the bound per root pair is \(O(L^2/(aQ^2))\); there a
  \ll \frac{\rho(as)^2 D^2(as)^{1/4}}{a\sqrt Q\,L^2}
 \]
 in the original signed sum. This saves a half power of the short prime scale relative to a pairwise absolute approach, but still misses the \(o(T^2/(aQ))\) target by close to a half power of \(Q\). An estimate for \(U_k\) with the further relative saving \(Q^{-1/2-\epsilon}\), or a signed joint \(k\) estimate of similar strength, would suffice on these boxes. Neither estimate is proved here.
+
+## All-frequency coefficient norm on the same fixed supports
+
+A second application of the additive large sieve avoids taking the triangle inequality over \(k\). The improvement requires the full product of two fixed supports after the same overlap corrections; it does not allow additional angle selectors depending on \(k\).
+
+Write \(z=kq/(aQ)\) and \(y=QT/(4q'd')\). Expand \(w(zaQ/H)\overline{\widehat W(zy)}\) only in the bounded \(y\) variable after a smooth cutoff. Its Fourier coefficients \(f_j(z)\) satisfy \(f_j(z)\ll_{A,B}(1+|j|)^{-A}(1+|z|)^{-B}\). Keep \(0<|k|<\min(q,q')\), with the remaining frequencies in the previously bounded Schwartz tail. Then the integer frequency \(n=kq\) determines \((k,q)\) uniquely among the true primes in the pool: otherwise one prime would divide the other strictly smaller nonzero \(k\). The entire frequency range has length \(O(Q^2)\ll Q D\sqrt{as}\), smaller than the reciprocal of the genuine root spacing. Consequently the squared coefficient norm is bounded by
+\[
+ \ll \frac{L}{Q}\sum_{k\ne0}|U_k|^2(1+|k|/a)^{-A}
+\]
+with arbitrary fixed \(A\), and with rapidly decaying factors for the Fourier expansion index. Use the same true second-root spacing and Cauchy bound within each low-root class as above. Restoring the masks costs the previous same-\(q\) and shared-large corrections. The result is
+\[
+ |\mathcal A_a|
+ \ll_A
+ \frac{\rho(as)D(as)^{1/4}}{a\sqrt Q}
+ \left(\sum_{k\ne0}|U_k|^2(1+|k|/a)^{-A}\right)^{1/2}
+ +O\!\left(\frac{\rho(as)^2D^2}{aQ L^3}
+     +\frac{\rho(as)^2D^2}{aX L^3}\right)
+\]
+up to the power-small tail. With the crude true \(|U_k|\) bound, the main term is \(O(\rho(as)^2D^2(as)^{1/4}/(a^{3/2}\sqrt Q L^2))\), gaining a factor \(\sqrt a\) over the per-frequency triangle inequality. As \(a=T^{o(1)}\) and \(Q\) is polynomial, this leaves the short-prime half-power gap; at \(a=1\) it gives no extra saving. A weighted bound for the actual \(U_k\) energy, with its near-collision signs, is still needed.
