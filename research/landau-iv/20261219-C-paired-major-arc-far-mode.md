@@ -28,3 +28,5 @@ Its inverse transform is a compactly supported physical cross-correlation minus 
 \]
 for every allowed \(u,v\), where \(C\) is a fixed support constant. On this paired far component, subtracting \(k=0\) leaves precisely
 \(-|\widehat W(0)|^2\int\psi(v)\,dv/v\) per pair inside the original outside weights, up to the replacement errors already bounded. This is a signed kernel identity, not a lower or upper bound for the complete signed alias. The paired far region may be empty, the original outside weights need not all have the same sign, and actual first-phase overlaps inside the shifted supports can compensate this negative baseline. A frequency truncation would not preserve the compact transform used for exact vanishing.
+
+The sign just computed is the sign of the single-alias group (K^q-K^{qq'}). This group is subtracted in (K^1-K^q-K^{q'}+K^{qq'}); its far sign must not be identified with the sign of the full primitive expansion.
