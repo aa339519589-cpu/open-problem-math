@@ -23,3 +23,13 @@ Consequently the original weighted debit \(C_{\rm edge}\) from this band satisfi
  <\frac{2\cdot .3311}{.4594}\frac{.00048}{.54}<.001282 .
 \]
 This leaves strictly more than \(.000010567\,N_T\) of normalized lower score outside this band (in the liminf sense); negative high-factor-count scores cannot help meet that lower bound. The remaining genuine semiprimes with \(x_q<1.45952\), including ones with both factors near \(\sqrt F\), can still account for all of it. No subtraction is asserted for those rows.
+
+## Wider edge when using the existing well-factorable remainder
+
+The same proven interface used in the strong-rough certificate extends the edge from \(x_q\ge1.45952\) to \(x_q\ge1.45926\). Now \(p\) is genuine in \((T^{.54},(4+o(1))T^{.54074}]\), with score \(\le .3318+o(1)\) and effective residual exponent at least .70916 in each \(p\)-dyad. Use \(D_P=T^{1.2499}/(2P)\), with the factor caps \(T^{.99995}/(2P)\), \(T^{.24995}\) from the original certificate. The positive score and short \(p\)-window are retained on the genuine \(p\) coefficient. The usual exact squarefree support coloring, AP4 difference, and smooth weight are unchanged. The long modulus exponent is \(\le .99995\) and its exponent plus four times the short one is \(\le1.99975\); these fixed margins permit the same well-factorable remainder estimate. Only the prime-companion condition is relaxed through positive residual upper sieving; it is not used as a smooth high-prime weight.
+
+The weighted debit in this wider edge has normalized limsup at most
+\[
+ \frac{2\cdot .3318}{.70916}\log\!\left(1+\frac{.00074}{.54}\right)<.001282 .
+\]
+For a rational check use \(\log(1+t)<t-t^2/2+t^3/3\) at \(t=.00074/.54\). The positive remaining lower score can still come entirely from the complementary semiprime range; this extension does not alter that limitation.
