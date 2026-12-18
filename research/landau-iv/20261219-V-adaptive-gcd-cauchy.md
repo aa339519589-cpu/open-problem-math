@@ -21,3 +21,12 @@ The scaled nonzero frequencies are still primitive at the original marks. Fixed 
 Only finitely many small primes are changed, and every local coefficient in brackets is at least \((1-2/p)^2/2>0\).
 
 This is a reduction in the Cauchy cost, not an upper bound for the remaining energy. In particular, the genuine \(a=1\) block still contributes \(V_M^2\Gamma_1\) in the exact-conductor decomposition. No desired signed bound for that block is implied by the local completion or by the improved reciprocal sum.
+
+## Saturation of the positive local coefficient
+
+The extremal choice \(A_p=(p-2)^2/4\) sets the coefficient in brackets to zero at each presieve prime. The expanded energy is then just \(A(M)\Gamma_M^{\rm true\ roots}\), not the original allowed-residue Gram. This can also be seen directly: at \(h=Dk\), the allowed local factor relative to the true-root factor is \(-1\) for \(p\mid a\), and \((p-2)/2\) for \(p\mid D\). After squaring and multiplying by \(A(a)\), the total factor is exactly \(A(M)\). The reciprocal sum is
+\[
+ R_A=\pi H_0\prod_{p\mid M}\big(1+(p-1)/A_p\big)
+      +O\!\left(\prod_{p\mid M}(1+2/A_p)\right),
+\]
+by summing on exact coprime frequency classes. The main factor is \(\asymp H_0(\log y)^2\) by the split-prime Mertens estimate. Within these multiplicative weights with nonnegative local coefficients, each \(A_p\) is bounded above by this saturated choice, so it minimizes the reciprocal sum. Replacing it by \((1-1/p)A_p\) keeps the same order with strictly positive local coefficients. This is still only an exact change of the required Gram estimate, not an estimate for the true-root Gram.
