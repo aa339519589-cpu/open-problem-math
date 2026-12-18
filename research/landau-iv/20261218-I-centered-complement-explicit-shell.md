@@ -53,3 +53,13 @@ $$
 H_{D'}(W)-H_D(W)-\log(D'/D)J_{D'}(W).
 $$
 For fixed $\theta$, the two centered short sums have the same main term and $J_{D'}(W)=o(T)$, so the signed shell is $o(T)$. In fact take $\theta=(\log T)^{-\xi}$ with any fixed $\xi>0$ and $\gamma+\xi<1/270$: the discrepancy estimate gives $J_{D'}(W)=O(T(\log T)^{\gamma+\xi-1/270})$ up to an arbitrarily small logarithmic center term, absorbing the extra $\log\log T$. This removes the shell without paying the positive absolute budget above. The residual $e<F/D'$ retains its original $\log(De/F)$ weight, not a re-centered weight, and is unestimated. The absolute calculation remains a separate statement about its positive majorant and does not extend to such a growing shell without checking its nonuniform errors.
+
+For comparison, the sum of the **actual individual absolute values** in this same fixed shell also has an asymptotic, without dropping $|\mu|$. In the divisor variable its modulus coefficient is $\mu^2(d)\rho(d)$, whose mean constant is
+$$
+c_{\rm sf}=\frac1\pi\prod_{p\equiv1\ (4)}\left(1-\frac{2}{p(p+1)}\right).
+$$
+The correction from all odd roots follows by replacing each split factor $(1+p^{-z})/(1-p^{-z})$ with $1+2p^{-z}$; the ratio is an absolutely convergent Euler product in $\Re z>1/2$. Its convolution with the odd-root mean gives $\sum_{d\le x}\mu^2(d)\rho(d)=c_{\rm sf}x+O_\epsilon(x^{1/2+\epsilon})$. The true squarefree-root discrepancy bound gives an error $O_{W,\theta}(D/(\log D)^{1/270})$ on this fixed shell with weight $\log(d/D)$, which is $o(T)$ in the stated range. Its center is
+$$
+\frac{TI\,c_{\rm sf}}8\log^2(1/\theta)+o(T).
+$$
+It is positive for fixed $\theta$: the signed $o(T)$ proved above is cancellation, not absence of physical rows.
