@@ -28,3 +28,21 @@ For example, for each logarithm use the first 20 terms of \(2\sum_{j\ge0}v^{2j+1
 \]
 
 This **replaces** .4422; it is not an additive increment to it. The separate low-AA correction is not included. The sufficient condition remains an upper bound strictly below the new threshold for the same-window true semiprime mass weighted by \(\min(1,\log_T p_{\min})\), as in the previous proof. That debit is not paid here.
+
+## Retaining the positive mother-term correction gives \(>.45160\)
+
+The original ideal comparison also discarded the positive continuation in the lower sieve function \(f(s)\) for \(s>4\). At the limiting mother ratio \(s=25/6\), the differential relation for \(f\) adds the following to the normalized score, with no extra analytic transfer:
+\[
+ \frac85\int_0^{1/6}\frac1{3+y}
+       \int_0^y\frac{\log(1+t)}{2+t}\,dt\,dy .
+\]
+The same fixed-parameter order as above applies. For \(0\le t\le1/6\), the inner integrand is at least
+\[
+ (t-t^2/2)(1/2-t/4)=t/2-t^2/2+t^3/8,
+\]
+and \((3+y)^{-1}\ge1/3-y/9\). Integrating the resulting two polynomials gives the exact lower correction \(9131/50388480>.00018121\). Use also the sharper rational comparison for the five-bin loss already displayed, \(12893254360761967/25275601189238400000<.00051011\), and the same \(>.4519311\) ideal lower bound. The final independently checked threshold is therefore
+\[
+ \liminf_{T\to\infty}N_T^{-1}\sum WR_1
+ >.4519311-.00051011+.00018121>.45160 .
+\]
+The \(.45142\) proof above is valid without this positive correction. Neither version includes an AA correction or a true weighted semiprime upper bound.
