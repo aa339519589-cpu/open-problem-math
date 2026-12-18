@@ -26,3 +26,11 @@ Taking finite partitions or applying reverse Fatou with the bounded rough mother
 <1.518 .
 \]
 The log bounds \(\log2<.693148\), \(\log(8/3)>.980829\), \(\log(25/18)>.328504\), certified by the positive \(2\operatorname{atanh}\) series with a geometric tail, already give an upper cap below \(1.517123\). All inequalities concern actual weighted semiprime rows; the larger sifted mothers only enter as upper bounds. This improves the direct mother and single-mark debit caps, but it is still far above the needed \(.45160N_T\) and is not a prime lower bound.
+
+**A score-weighted variant including primes.** Let \(P\) be true prime mass. At every \(0\le t\le1\), prime rows also lie in the same rough mother as the semiprime survivors. Using the mother at every layer therefore gives
+\[
+\limsup \frac{P+D_2}{N_T}\le1.6+.09+
+.4\left[\frac{301}{120}-\frac{15}{2}\log(25/18)\right]<1.708.
+\]
+Retaining prime rows only on the first \(3/4\) of the preceding mixed mother/single-mark bound gives
+\(\limsup(3P/4+D_2)/N_T<1.518\). Here \(P+D_2\) is the unit-cutoff score on primes and semiprimes. It is **not** the different moment \(P_2^{(w)}=\langle(X-1)1_{\Omega\le2}\rangle\) of the [exact factor-count ledger](20261218-C-high-excess-same-window-ledger.md): the two differ on semiprimes by their high-prime excess (up to the stated \(o(N_T)\) convention). No \(1.708\) or \(1.518\) cap on that different moment is claimed.
