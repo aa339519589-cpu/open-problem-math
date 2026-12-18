@@ -1,0 +1,17 @@
+# Nontrivial root mass in every remaining factor-count class
+
+This counts **unsigned roots of true squarefree moduli**, not actual weighted hits \(n\) in the physical interval. Let \(\rho_{\rm odd}(d)\) be the root count of \(-1\bmod d\) for odd \(d\), and zero otherwise. Use \(D=T(\log T)^\gamma\) with fixed \(\gamma\ge0\) and the dyadic band \(D/2<d\le D\). The complement of the [paid short-divisor sector](20261218-I-first-layer-all-short-divisor-sector.md) is
+\[
+d=s\,r_1\cdots r_k,\quad s<T^{.10},\quad r_i>T^{.28},\quad k=1,2,3.
+\]
+All relevant primes are split and the factors are distinct. The weighted proportion of \(\mu^2(d)\rho_{\rm odd}(d)\) in each of these classes tends to
+\[
+J_k=\frac1{k!}\int_{\substack{x_i>.28\\ .90<\sum_i x_i<1}}\prod_i\frac{dx_i}{x_i}.
+\]
+One may retain \((d,pM)=1\) for a true polylogarithmic mark \(p>y\) and the growing presieve of that note: it changes the common whole-band mean, not these proportions.
+
+To justify this, first use the harmonic root measure \(\mu^2(d)\rho_{\rm odd}(d)/d\). For fixed \(s\), the high-prime sums give a slice of width \(\log 2/\log T\) in \(\sum x_i\), by uniform split-prime harmonic approximation in a fixed positive-power range. The multiplicity \(2\) at each split prime is absorbed by the prime density \(1/2\); use \(dx_i/x_i\), and divide by \(k!\) for unordered products. Repeated high primes give negligible error. Sum the low factor with weight \(\mu^2(s)\rho_{\rm odd}(s)/s\). Its harmonic mean is \(c\,d(\log s)\), where \(c\) is the corresponding mean of the squarefree root function with the retained coprimality. For growing \(pM\), deleting the finite prime factors has absolute Dirichlet-convolution norm \(T^{o(1)}\) at a fixed real argument strictly between \(1/2\) and \(1\). On \(s\ge\exp((\log T)^{1/4})\) the norm is smaller than the corresponding fixed-power savings in \(s\), as here it is bounded by \(\exp(O(y^{1-\sigma}))\) times a fixed constant at the additional prime \(p\). The smaller \(s\)'s cost \(O((\log T)^{1/4})=o(c\log T)\) in harmonic mass. Thus, writing \(\log s/\log T\in[0,.10]\), the sum of slices tends to \(c\log 2\) times the displayed integral. The whole band has harmonic root mass asymptotic to \(c\log 2\). The same estimates hold for any fixed inner multiplicative subinterval, replacing \(\log 2\) by its log ratio. Fixed partition and partial summation then give the identical proportions for the non-harmonic root counts on the band.
+
+In particular \(J_1=\log(10/9)\), and \(J_2=\int_{.9}^1x^{-1}\log((x-.28)/.28)\,dx\). For \(J_3\), at total exponent \(x\) the two-dimensional simplex area is \((x-.84)^2/2\), and the reciprocal product lies between \(27\) and \(.28^{-3}\). This gives \(.00291\le J_3<.00491\). Bounding the increasing integrand of \(J_2\) by its endpoints gives \(.192<J_1+J_2+J_3<.210\). In particular the excluded sector has positive size far from the endpoints. A concrete interior three-large-factor box has low-factor exponent in \((.03,.04]\), two large exponents in \((.300,.305]\) and \((.310,.315]\), and the third determined by the dyadic product in the range \((.34,.36)\). Its unsigned harmonic root integral is strictly positive.
+
+These masses do not estimate \(\mu(d)\) cancellation (the signed *centers* were dealt with separately), nor the actual incidence discrepancy of the empty or occupied physical root positions. In particular the excluded sector is not just a two-prime or endpoint exception.
