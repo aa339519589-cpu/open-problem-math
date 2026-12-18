@@ -9,7 +9,7 @@ For a fixed $0<\theta<1$, the portion with $\theta F(n)/D\le e<F(n)/D$ has absol
 $$
 \frac{TI}{8\pi}\log^2(1/\theta)+o_{W,\theta}(T).
 $$
-Here this is an upper bound for the true contribution, not its signed main term.
+Here this is an upper bound for the sum of absolute values of the true terms, not its signed main term. The signed shell itself is in fact $o(T)$ by the cutoff identity below.
 
 Indeed, drop $|\mu|\le1$ and use the positive log $\log(F(n)/(De))$. For each admissible odd $e\asymp_\theta E$, the exact radial weight is $W(t)\log((T^2t^2+1)/(De))$ times the shell indicator. Its total variation is $O_{W,\theta}(1)$ uniformly, including the jump at the inner endpoint; at the outer endpoint the log is zero. The progression sum has the exact CRT center with factor $T\rho(e)/(4e)$ and error $O_{W,\theta}(\rho(e))$.
 
@@ -45,3 +45,11 @@ $$
 +o(T).
 $$
 The smaller-$e$ term still has its exact signed weight; it includes $e=1$. No estimate sufficient to control that term follows here. This does not give a positive prime lower bound. No Lean verification was performed.
+
+## Signed improvement on the same shell
+
+Let $D'=D/\theta$, and use the centered $H_D$ and unlogged $J_D$ of the [cutoff calculation](20261218-R-centered-divisor-discrepancy.md). The true shell condition becomes $D<d\le D'$ for $d=F/e$. Its exact signed weight is still $\mu(d)\log(D/d)$. Thus its sum is precisely
+$$
+H_{D'}(W)-H_D(W)-\log(D'/D)J_{D'}(W).
+$$
+For fixed $\theta$, the two centered short sums have the same main term and $J_{D'}(W)=o(T)$, so the signed shell is $o(T)$. In fact take $\theta=(\log T)^{-\xi}$ with any fixed $\xi>0$ and $\gamma+\xi<1/270$: the discrepancy estimate gives $J_{D'}(W)=O(T(\log T)^{\gamma+\xi-1/270})$ up to an arbitrarily small logarithmic center term, absorbing the extra $\log\log T$. This removes the shell without paying the positive absolute budget above. The residual $e<F/D'$ retains its original $\log(De/F)$ weight, not a re-centered weight, and is unestimated. The absolute calculation remains a separate statement about its positive majorant and does not extend to such a growing shell without checking its nonuniform errors.
