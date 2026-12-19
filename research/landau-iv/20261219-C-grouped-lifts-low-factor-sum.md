@@ -49,3 +49,12 @@ by factoring out the gcd and using \(\rho(n)\le\tau(n)\) in each harmonic sum. T
 for the raw contribution on this \(V,S\) box, with smaller arithmetic errors. Summing dyadic \(S\) costs a constant because of \(S^{-1/2}\); summing product dyads \(V\ll T\) costs a constant after factoring out \(\sqrt{T\,T}\). This proves the stated \(O(T\sqrt{V_y})\). In particular the full low-factor cutoff \(L^C\) here is not paid by summing separate fixed-\(s\) estimates.
 
 The argument keeps broad short and high prime spans and pays across low-factor scales on the stated corridor. It does not establish a growing top extension \(V\asymp TL^\gamma\), arbitrary joint mark/prime-leg cuts, the mark-divisible unmarked piece, or the full original remainder.
+
+## A modest superlinear extension
+
+The same argument covers \(V\le TK\) for \(K\ge1\) with \(\log K=o(\log y)\), still not an extension \(V=TL^\gamma\) with fixed \(\gamma>0\). For genuine \(s>1\), the original presieve forces every prime of \(s\) above \(y\), so \(S\gg y\) and \(U\ll TK/y=o(T)\). The same grouped-lift bound now sums to
+\[
+ O\!\left(T\sqrt K\,\sqrt{V_y}\,
+          \frac{(1+\log y)^3}{\sqrt y}\right)=o(T).
+\]
+For \(s=1\) on the additional superlinear dyads, use the direct same-presieve physical host with columns of sizes \(\sqrt V\) and \(T/\sqrt V\). Its real Haar scale is still \(T\); the shape parameters are subpower and the squarefree norm sieve and true \(M_y\)-conditions yield \(O(TV_y/L)\) for the input count and \(O(TV_yL)\) for the centered squared host. Hence the raw contribution is \(O(TV_y)\) per additional dyad, and their number \(O(1+\log K)\) is \(o(\log y)\) when it grows. This pays the extra superlinear portion on the same support. The usual bounded Gaussian weight in \(s\) is retained throughout; its tail beyond a sufficiently large fixed power \(L^C\) is negligible by the existing real and divisor-moment absolute bound. Neither this modest extension nor the initial corridor pays the mark-divisible unmarked piece.
