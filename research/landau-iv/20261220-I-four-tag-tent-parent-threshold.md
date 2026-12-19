@@ -1,0 +1,13 @@
+# Adding a true fourth mark does not force the tent parity
+
+Keep the genuine [three-mark rough parent](20261220-I-positive-tent-rough-parent.md), the original nonnegative weight \(W\), AP4, and the same \(p,q,r\) boxes. Put \(t=F/(pqr)\). Add a genuine split prime \(v\mid t\) with \(x_v=\log v/\log T\in(.043,.045)\), and require \(P^-(u)>T^{.041}\) for \(u=t/v\).
+
+Use the same well-factorable Iwaniec lower weight with a slightly lower nominal level than the new upper budget \(T^{.085}\), for example \(T^{.0845}\), and a sufficiently small fixed sieve loss. Its positive sieve parameter remains \(>.0845/.041-o(1)>2\). Factor the actual weight at \(T^{.035}\) and \(T^{.050}\). Place \(r\) on the long axis and \(p,q,v\) on the short axis. The exponent bounds for the two true axes are \(.996\) and \(.217\); therefore the bounds for \(M\) and \(MN^4\) are strictly below \(T\) and \(T^2\) respectively (\(.996\) and \(1.864\)). They give a fixed margin for the two conditions of [Grimmelt–Merikoski, Cor. 7.2](https://arxiv.org/html/2505.00493v2#S7). Coprimality, the short squarefree support, and AP4 are treated exactly as in the previous note. All four split prime harmonics are uniformly positive, the sieve is unchanged below \(T^{.041}\), and the same physical repeated-factor removal is \(o(T/\log T)\) on the actual rough rows. Hence this actual four-mark subset has weighted mass \(\gg_W T/\log T\). In particular \(t=vu\) still obeys the original tent rough condition.
+
+The true \(u\) has exponent in \([.872,.879]+o(1)\). For a common coarse size-and-roughness rule forcing at most two prime factors across the whole box, a cutoff exponent \(.293+o(1)\) is sufficient (with a positive margin), requiring lower sieve level exponent greater than \(.586+o(1)\). Even at their limiting boundaries, the same long and short axes allow budget only
+\[
+ (1-.961) + ((2-1)/4-.122-.045)=.0945
+\]
+when using these uniform top-of-box exponent caps. Indeed, pushing the long axis to its limiting 1 maximizes its level increase plus that allowed on the short axis. This is a restriction on this particular same-axis comparison, not a universal level barrier for other methods.
+
+Even if the at-most-two assertion were available, it would not fix the sign. On the actual squarefree subset \(\mu(t)=-\mu(u)\): a true prime \(u\) gives zero in the tent, while a true product of two primes \(u\) gives the positive value. Raising the cutoff enough to force \(u\) prime leaves the zero class, not the desired sign. The paid extra mark therefore supplies another rough subset, not a parity-sensitive lower bound.
