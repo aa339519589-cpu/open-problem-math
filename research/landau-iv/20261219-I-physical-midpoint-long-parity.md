@@ -67,3 +67,17 @@ For fixed \(\theta,A>0\), take actual long divisors \(T/(\log y)^A\le e<F/D\) fo
 Indeed \(n\) is even, so \(n+i,n-i\) are coprime in \(\mathbb Z[i]\): a common factor would divide \(2i\), impossible at their odd norms. For any actual \(e\mid F\) select the corresponding Gaussian factor \(\gamma\mid n+i\) of norm \(e\), using the correct direction and multiplicity at each split prime. The two columns \(\bar\gamma,(n+i)/\gamma\) form an injective determinant-one frame representation after choosing units, with squared norms \(e,F/e\) and dot product \(n\). At \(e\asymp E\) their scales are \(\sqrt E,T/\sqrt E\), whose shape distortion here is subpower, and the positive Haar scale is \(T\).
 
 Enlarge only the count of the true frames to the smooth positive host as in [same-presieve physical centering](./20261219-V-same-presieve-broadband-physical-centering.md). Keep the actual allowed presieve, which forces both norms to be units modulo \(M_y\); the low density is \(\asymp V_y^2\). Put the shallow Selberg norm sieve only on the deep-rough column, at a fixed power depth less than \(\theta\), using the same split-prime density \(2/(\ell+1)\) and excluding \(M_y\). It is one on that genuine column, and its positive main is \(O(\log y/L)\), \(L=\log T\). For the other orientation exchange columns and negate one to preserve the determinant; the sign of the dot does not change the presieve condition. The two positive majorants may be added. The same determinant-one class errors are power-small. Thus the actual frame count per fixed dyad is \(O(TV_y/L)\). Since \(|f(e)|\le\log e\ll L\) and there are \(O(1+\log\log y)\) dyads, the result follows. More generally the same estimate is \(o(T)\) for \(e\ge T/K\) with \(\log K=o(\log y)\). It does not pay the case where neither norm is genuinely \(T^\theta\)-rough or a fixed exponent-width interval of unbalanced norms.
+
+## Exact nonnegative interval between the two physical endpoints
+
+For the same completely additive \(f\ge0\), write \(B_n=F/D\). Suppose the true largest prime \(P=P^+(F)\) obeys
+\[
+ B_n\le P\le D,\qquad y>D^2/F .
+\]
+The latter condition holds uniformly for fixed \(D/T\), and also for the established modest \(D/T=y^{o(1)}\) extension. If \(P^2\mid F\), then \(1\le F/P^2\le D^2/F<y\), impossible: a residual integer \(>1\) would violate the original presieve, while \(F=n^2+1\) is not a square. Thus \(P\) occurs once. Put \(U=F/P\ge B_n\). No long complementary divisor \(e<B_n\) contains \(P\), and every proper divisor of \(U\) is below \(B_n\), since \(P^-(U)>y\) and \(U/B_n=D/P\le D^2/F<y\). This proves the exact identity for the **complete** long row,
+\[
+ \sum_{\substack{e\mid F\\e<B_n}}\mu(F/e) f(e)
+ = -\sum_{\substack{e\mid U\\e<U}}\mu(U/e)f(e)
+ =f(U)-(\mu*f)(U)\ge0 .
+\]
+The endpoint equality cases are included because the long cutoff is strict. Together with the complete block identity when \(P>D\), this reduces the possible negative mass of the band-deleted uncentered kernel to the actual giant semiprime debit (plus the already negligible prime-power partners) and the remaining rows with \(P^+(F)<F/D\). This is a nonnegative signed elimination, not a bound on the absolute mass of the interval. No sign is claimed for the latter, genuinely smoother rows.
