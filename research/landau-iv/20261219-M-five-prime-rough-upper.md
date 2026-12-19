@@ -34,3 +34,18 @@ Use the same actual two-prime envelope just on these short pairs, now without th
  < .078 .
 \]
 With 100 intervals of length \(1/400\), choose the upper endpoint logarithm and the smaller endpoint denominator, and reuse the exact logarithm bound above. The upward-rounded sum at unit \(10^{-10}\) equals \(763685637/10^{10}\), certifying the displayed comparison. This is still an upper count of this one genuine composite population, not a lower count or a bound on the full signed charge.
+
+## A stronger weighted cover: five-prime population below \(0.067N\)
+
+Let \(s_{ij}=x_i+x_j\) be the ten actual pair exponents on a five-prime row. Each \(x_i\) occurs in four pairs, hence \(\sum_{i<j}s_{ij}=4S\). The nonnegative pair weight \((.90-s_{ij})_+\) therefore satisfies
+\[
+ \sum_{i<j}(.90-s_{ij})_+\ge 9-4S=1+O(1/\log T).
+\]
+For the upper-bound inequality the right side can be replaced by \(1-O(1/\log T)\). This cover does not assume which pairs survive or which marks are largest. Apply the same fixed-cell, real pair upper bound with this nonnegative weight, which depends only on the two long-axis prime labels. Its support retains the fixed gap \(s\le .90<1\). The result is
+\[
+ \limsup_{T\to\infty}\frac{B_5}{N}
+ \le\int_{.60}^{.90}
+    \frac{2(.90-s)\log((s-.30)/.30)}{s(1.25-s)}\,ds
+ < .067.
+\]
+For an exact certificate use the 300 intervals \([u,v]\) of width \(1/1000\). In each interval upper-bound the numerator factors separately by \(.90-u\) and \(U((v-.30)/.30)\), and use \(d=\min\{u(1.25-u),v(1.25-v)\}\) for the denominator. Then sum \(\lceil 10^{10}\cdot 2(v-u)(.90-u)U((v-.30)/.30)/d\rceil\); this sum is \(667817817\). Dividing by \(10^{10}\) proves the bound. The earlier bounds remain valid but are weaker. This count still does not assert the occupancy or signed contribution of the other layers.
