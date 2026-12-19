@@ -22,3 +22,15 @@ An exact rational upper certificate for the integral divided by three is \(10125
 For every bin sum \(\lceil10^{10}(v-u)U(r)/(3d)\rceil\) and divide by \(10^{10}\). The displayed certificate uses this upper sum and not numerical quadrature.
 
 This only bounds a specific composite population in the true \(.30\)-rough window. It does not give its occupancy from below, pay the remaining signed charge, or imply a prime lower bound.
+
+## Sharpening: six pairs below exponent \(0.85+o(1)\)
+
+In fact the cutoff \(x+y\le .85+o(1)\) suffices to find six pairs on every genuine five-factor row. Write \(S=\log_T F\), and call a pair long here when its exponent sum exceeds \((S-.30)/2\). Two long pairs cannot be disjoint, because the fifth prime has exponent \(>.30\), contradicting the given total \(S\). A pairwise-intersecting family of edges on five vertices has at most four edges: if all share a vertex this is immediate; otherwise two edges \(ab,ac\) and an edge lacking \(a\) force the edge \(bc\), and no fourth edge can meet all three sides of this triangle. Thus at least six actual pairs have exponent sum \(\le(S-.30)/2=.85+O(1/\log T)\).
+
+Use the same actual two-prime envelope just on these short pairs, now without the slanted constraint. A fixed external enlargement releases the \(O(1/\log T)\) boundary before the limiting refinement. It follows that
+\[
+ \limsup_{T\to\infty}\frac{B_5}{N}
+ \le \frac13\int_{.60}^{.85}\frac{\log((s-.30)/.30)}{s(1.25-s)}\,ds
+ < .078 .
+\]
+With 100 intervals of length \(1/400\), choose the upper endpoint logarithm and the smaller endpoint denominator, and reuse the exact logarithm bound above. The upward-rounded sum at unit \(10^{-10}\) equals \(763685637/10^{10}\), certifying the displayed comparison. This is still an upper count of this one genuine composite population, not a lower count or a bound on the full signed charge.
