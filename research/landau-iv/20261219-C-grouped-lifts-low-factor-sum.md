@@ -10,7 +10,7 @@ By [exact physical centering](./20261219-V-same-presieve-broadband-physical-cent
 \[
  X_q(n)=\log q\left(1_{q\mid F(n)}-2/q\right).
 \]
-Keep all original signs, weights, congruences and squarefree supports in this identity. For the upper bound, squarefreeness of the full value may be omitted by first removing the exceptional repeated-factor rows absolutely on this rough high-tag support, or by taking the original squarefree truncation before applying the same bound; an arbitrary new \(n\)-mask is not part of the argument below. In the original decomposition repeated/shared powers are already removed. The support may include bounded independent coefficients on true base records and low-label weights, including the Gaussian weight in \(s\).
+Keep all original signs, weights, congruences and the squarefree support of the divisor \(d\) in this identity. No new full-value squarefree indicator is inserted in the physical lift sum. Any additional joint physical mask not expressible in the stated host would require a separate estimate. The support may include bounded independent coefficients on true base records and low-label weights, including the Gaussian weight in \(s\).
 
 For one low-factor dyad \(s\asymp S\) (including \(s=1\) separately), set \(U\asymp V/S\) and place the genuine \(u\) in the finitely many matching product dyads. A base record consists of \(u=rt\) and an actual root \(\beta\bmod4u\) in \([0,4u)\), \(\beta\equiv2\bmod4\). Use \(\alpha=\beta-2u\) and write every physical lift as
 \[
