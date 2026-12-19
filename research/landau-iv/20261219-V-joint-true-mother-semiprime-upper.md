@@ -82,3 +82,13 @@ The exact ledger and the \(R_1\) upper estimate give \(D_2+B_1-\Gamma\le(1.378+o
  <(1.49880+o(1))\mathcal N.
 \]
 It improves the direct \(1.512\) debit cap on exactly the same true rows but does not force a positive lower bound for \(B_1\). The prime gap and the distinct weak-presieve parity terms are still open.
+
+## Better joint charge using the known rank-six upper bound
+
+The same row inequalities give \(E_3\ge .15\,\Gamma-.15\,B_6+o(\mathcal N)\): at ranks up to five the \(\Gamma\) fee is at most \(2+O(1/L)\) and the least exponent \(>.30\); at rank six \(\Gamma\)'s fee is three and one allows the worst loss .15. Unlike a positive mass refund, this is precisely where a genuine upper estimate for \(B_6\) can help. The actual bound \(B_6\le(1/1215+o(1))\mathcal N\) was established under the same flags in [the rough six-prime note](20261219-V-layer-cake-six-prime-debit-genuine-rough.md). Inserting the efficiency loss into the mother inequality and adding .15 times the exact \(D_2+B_1-\Gamma\) upper yields
+\[
+ D_2+\frac{18}{23}B_1
+ \le\left(\frac{20C_D+3(1.378)+3/1215}{23}+o(1)\right)\mathcal N
+ <(1.49365+o(1))\mathcal N .
+\]
+This is an upper bound for the true half-prime debit on one common rough ledger, not a claim of prime positivity. In particular the separate centered six-prime logarithmic debit constant is not inserted in place of the genuine \(B_6\) mass.
