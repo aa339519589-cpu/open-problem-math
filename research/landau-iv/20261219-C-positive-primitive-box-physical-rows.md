@@ -56,3 +56,14 @@ The other conductor sum, \(\sum c(a)\rho(a)^2/a^2\), is exactly \(V_{M_y}^2\). T
        + v V_{M_y}^2 L^{-1+(c/2)\log 3+o(1)}\right].
 \]
 In particular, at \(v=L^\gamma\), \(\gamma\ge0\), the fixed box is paid when \(2\gamma+c\log 3<1\). This is an adaptive **fixed-box** result, not a sum over all \(Q\), \(s\), or high-leg dyads. The naive common-period reciprocal \(M_yH_0\) is still not warranted by an ordinary unweighted conductor sum.
+
+## Sharper Haar blocks from the real lift coordinate
+
+For the actual row profile, the only frequency-dependent \(\xi\) factor is \(e(h\xi/p)\); the original radial transform, frequency multiplier and radial amplitude are functions of \(u,p,h\) and not of \(\xi\). A common bounded smooth envelope in \(\xi\) is harmless. In the same-prime Haar integral, use \(\alpha\bmod p\) to restrict to a single residue \(h=j+mp\). Next integrate in the real rank-one column \(w=t z\), with \(\xi=t/B\), \(dt=B\,d\xi\). The common term \(e(j\xi/p)\) cancels in the square, and the \(\omega\) phase depends only on \(j\). The remaining sum over \(m\) is an actual Fourier series in \(\xi\). Since \(\xi\) ranges over a fixed bounded interval, cover it by a fixed number of unit intervals and apply Parseval after using a constant upper bound on the common envelope. This bounds the main block by the sum of squares of the actual frequency coefficients, with **no** \(1+\kappa\) repetition cost. The congruence-count errors and all primitive flags are unchanged.
+
+Thus on this support the stronger uniform bound is
+\[
+ \Gamma_a\ll \frac{\rho(as)^2D^2}{Q L\,\kappa^2}
+ =\left(\frac{\rho(s)}s\right)^2\frac{T^2}{QL}\frac{\rho(a)^2}{a^2}.
+\]
+With the shallow Selberg host this holds with \(L^{1-o(1)}\) in place of \(L\) also across the broad large-prime union at fixed short-prime dyad. The adaptive conductor sum now only needs \(\sum c(a)\rho(a)^2/a^2=V_{M_y}^2\), so one can take the saturated positive choice \(A_\ell=(\ell-2)^2/4\). Its exact reciprocal cost is \(O(H_0(\log y)^2)\) and \(V_{M_y}^2\asymp(\log y)^{-2}\); these factors cancel. At \(H_0\asymp Qv\) the squared scalar readout is therefore \(O((\rho(s)/s)^2 T^2 v/L^{1-o(1)})\) on the stated fixed short-prime box, with no extra \(L^{c\log 3}\) factor. This uses the actual common real lift profile just specified; arbitrary new frequency-dependent \(\xi\) masks need not have the Parseval property. It does not sum a broad short-prime range and broad high legs simultaneously.
