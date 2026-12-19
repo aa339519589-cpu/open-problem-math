@@ -60,3 +60,17 @@ t^{-d\log L}\prod_{Z_0<q\le z}(1+t\nu(q))
 Multiplying by the upper-sieve price gives exponent \(-[d\log(d/A)-d+A]<0\), and the remaining \(p\) and dyadic costs are \(L^{o(1)}\). This proves absolute \(o(T)\) on the upper count tail as well.
 
 These bounds leave the typical band \(|\omega(N)-A\log L|\le\delta\log L\), as well as all-active rows, unpaid. They give no net sign for the high even layer and no lower bound for the prime rows.
+
+
+## Removing the auxiliary total-rank cutoff
+
+For a real squarefree \(F=n^2+1\) with \(k=\omega(F)\), the product \(d\) of its \(\lfloor k/2\rfloor\) least prime factors satisfies \(d\le\sqrt F<3T\) and \(4^k\le4\,16^{\omega(d)}\). Thus the sum of \(4^k\) over the real squarefree AP4 rows is at most
+\[
+\ll T\sum_{\substack{d\le3T\\d\ {\rm squarefree}\\q\mid d\Rightarrow q\equiv1(4)}}\frac{32^{\omega(d)}}d
+\ll T\prod_{\substack{q\le3T\\q\equiv1(4)}}(1+32/q)\ll TL^{16}.
+\]
+The root-count estimate here is \(\ll (T/d+1)2^{\omega(d)}\), with \(1\le3T/d\) on its actual range. Each absolute centered row is \(O_W(L2^k)\). Hence the contribution with \(k>30\log L\) is \(O_W(TL^{17-30\log 2})=o(T)\). This removes the auxiliary cutoff \(\omega(F)\le C_0\log L\) from the two off-typical conclusions above, by taking \(C_0=30\).
+
+## A noncancelling covariance pair in the unpaid band
+
+For squarefree even \(F\), with unmarked \(p\), let \(I=[\sqrt F/p,\sqrt F)\). On the surviving divisors \(e\in I\), \(p\nmid e\), the map \(e\mapsto e'=(F/p)/e\) is a fixed-point-free involution of the true stripe. There are no endpoint equalities because \(F\) is squarefree and nonsquare; \(F/p\) is also squarefree and nonsquare. Its active complementary weights are centered at \(f(F)/2\), since \(f(p)=0\). Thus \(\mu(e')=-\mu(e)\) and \(f(e')-f(F)/2=-(f(e)-f(F)/2)\). The signed summands match, not cancel. In the square of the stripe sum, the ordered companion-swapped terms provide a second copy of the nonnegative diagonal. A second-moment strategy must control genuinely distinct complementary orbits; retaining or cancelling only the swapped pairs does not evaluate the moment.
