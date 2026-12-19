@@ -11,3 +11,9 @@ The D-tag sum is bounded by Σ_{j≤J} S_1^j/j! ≤ (J+1)(eS_1/J)^J, since S_1>J
     T H^{9−A/2+κ log(eA/(2κ))+o(1)} + o(T).
 
 The second arm has the same bound. For A=30, κ=1/2, the exponent is strictly negative, so the union of the two low-count exceptions has absolute weight o(T). This proves that even the particular residue class carrying the unknown parity cannot be confined to very few unseen factors at this lower cutoff. It supplies no signed estimate, no averaging assertion for the remaining parity, and no conclusion at the distinct, higher observation cutoff.
+
+## Sharper summation using the true stripe ratio
+
+The two original midpoint conditions imply 1/p < u/v < p. In the positive outer sum it is legitimate to retain that relation. Define f(m)=μ²(m)2^{ω(m)} on integers containing only split primes greater than Z, and zero otherwise. For X≥Z, Euler products give Σ_{m≤X} f(m)/m ≪ log X/log Z. Expanding log n by its prime factors and using Σ_{q≤Y}log q ≪Y gives Σ_{n≤X} f(n) log n ≪ X log X/log Z. Splitting at sqrt(X) and applying the same harmonic bound to the lower part yields Σ_{n≤X} f(n) ≪ X/log Z. Thus every dyadic bin for v>1 that can contain a valid factor has harmonic G(v)-weight O(1/log Z), where G(v)=∏_{q|v}2/(q+1)≤f(v)/v. For each u, the actual stripe ratio allows O(1+log p) such bins. Including v=1 gives total O(1) since p≤Z. Summing the first arm now costs only O(log B_*/log Z), replacing the former (1+log B_*)² bound, without enlarging the moduli. The original T log Z factor becomes O(T log B_*), and log B_*=H^{4+o(1)}.
+
+This proves the stronger sufficient bound with exponent 4−A/2+κ log(eA/(2κ))+o(1), so already A=13 and κ=1/2 suffice. The statement still concerns only the positive absolute weight of low-count exceptions at the lower cutoff.
