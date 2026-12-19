@@ -1,0 +1,38 @@
+# The surviving reduced-frequency Gram: exact mask, paid slices, and genuine positive bulk
+
+This concerns only the original 340-bin signed remainder. Keep W nonnegative, fixed, with I_W>0; real p,r_i and the original upper-sieve weights. These are tests of a proposed L² mechanism, not additional paid linear frequencies and not a semiprime debit.
+
+## Exact squared sum with all sieve flags
+
+After the exact lifting from the [reduced-frequency proof](20261220-V-reduced-low-frequency-payment.md), the entire signed remainder for bin j is Σ_{m,v} x B_j(v) (T/(4q)) Σ_{k≠0,(k,v)=1} Ŵ(kT/(4q)) C_q(k), with q=m v, m=p r_1r_2r_3, k=h/gcd(|h|,d), and B_j(v)=Σ_a λ^+_{j,av}ρ(a)/a. The coefficient λ is zero unless av is legal squarefree; its upper-sieve cutoff is already in λ, and the true m/bin mask is unchanged. The q box depends on m,v, not a, so it does not change B_j(v). Work with the full convergent sum first; if using Schwartz, discard whole distant dyads K≫T^ζ P/T in a q box rather than putting a sharp, q-dependent truncation into the smooth kernel. A cutoff |h|≤T^ζ md/T itself becomes |k|≤T^ζ q/T, independent of a; by contrast an unrelated sharp cutoff on original h would not justify pulling it through B_j. A smooth boundary of the already-paid low reduced-k branch can be used without changing its verified estimate.
+   
+Now fix a geometric box q∈[P,2P] and a frequency dyad of scale K with nonnegative smooth mask φ(k/K), supported away from k=0. Every record i is a true tuple (m_i,v_i,ν_i), where ν_i is an AP4 root mod 4q_i, and θ_i=ν_i/(4q_i) mod 1. Put b_i=x_i B_j(v_i)P/(4q_i); these are signed and ≪T^{o(1)}. The original box contribution is (T/P) Σ_k φ(k/K) S(k), where
+S(k)=Σ_i b_i 1_{(k,v_i)=1} Ŵ(kT/(4q_i)) e(kθ_i).
+The exact squared sum is M=Σ_k φ(k/K)|S(k)|²=Σ_{i,i'} b_i overline{b_{i'}} K_{ii'}(θ_i−θ_{i'}), with
+K_{ii'}(z)=Σ_k A_{ii'}(k/K) 1_{(k,[v_i,v_{i'}])=1} e(kz),
+A_{ii'}(t)=φ(t) Ŵ(KtT/(4q_i)) overline{Ŵ(KtT/(4q_{i'}))}.
+Cauchy bounds the linear box by (T/P)√(O(K)M); the per-box sufficient scale is M=o(P²/(K L²)), with further logs or any power margin if summing all boxes. The shared mode in this Gram is the integer REDUCED k, not the original h: two records may have come from h=a k and h'=a' k, already summed exactly into B_j(v) and B_j(v'). Forming a difference on the common circular denominator lcm(4q_i,4q_{i'}) below does not identify their moduli or root classes.
+
+Keeping the exact coprimality mask, Poisson gives
+K_{ii'}(z)=Σ_{d|[v_i,v_{i'}]} μ(d) (K/d) Σ_{n∈Z} Â_{ii'}(K(n/d−z)).
+One can discard d>O(K) in the original k sum; other d give alias centers n/d and physical angular width 1/K. All fixed derivatives of A_{ii'} are uniform, by W Schwartz on the support of φ. Thus pairs away from all allowed aliases by more than T^ζ/K are absolutely negligible for any fixed ζ>0, using high Fourier decay. The integral of each kernel over the whole circle is zero; there is no automatic annihilation after cutting a short arc. The exact B_j(v) mask is not unweighted near-angle statistics.
+
+## Root spacing and genuine paid Gram subsets
+
+Put g=(q_i,q_{i'}), u=q_i/g, u'=q_{i'}/g. For an integer t giving the nearest circular difference, D=ν_i u'−ν_{i'}u−4g u u't. Then
+  u u' | D²+(u−u')²,
+because the first or second true root applies modulo u or u', respectively, and u,u' are coprime. Distinct q imply u≠u'; as q_i/q_{i'}∈[1/2,2], (u−u')²≤u u'/2, so absolute circular spacing is ≫1/P. For same q distinct roots the AP4 numerators differ by a multiple of 4 and are separated by ≥1/q. Consequently all q=q' contribute O(KP T^{o(1)}), and all actual pairs with ||θ−θ'||≤T^-η/K² for a fixed η>0 contribute O(KP T^{o(1)}(1+P T^-η/K²)). These are absolute bounds on the indicated kernel terms even when v is nontrivial.
+
+If two labels share at least two true named primes, product ≥T^.612, elementary multiples counting and ρ(q)≤T^{o(1)} give O(P² T^(-.612+o(1))) ordered records. Their kernel contribution O(K P² T^(-.612+o(1))) is below the target for all effective K≤T^(.275+ζ) with fixed ζ<.031. No root independence was used.
+
+For one shared prime r≥T^.306, partition the r-constrained records by the two true root classes mod r. Within a fixed class, the same numerator satisfies r u u' | D²+(u−u')² for distinct moduli (the moduli here are squarefree), yielding spacing ≫sqrt(r)/P. Same modulus and matching root mod r has spacing ≥r/q and causes no exception. Comparing either sign class to any fixed target angle, then summing r, gives an absolute bound O(KP T^{o(1)}[1+P δ T^(-.153)]) for the one-shared pairs with ||θ−θ'||≤δ. This pays a very narrow part, but at the ordinary close scale δ∼1/K its second term is P² T^(-.153+o(1)), not sufficient when K exceeds T^.153. These are physical zero-centered angular cuts, not all moving aliases.
+
+## A true positive central leaf too large for an absolute treatment
+
+Take v=1 in the original bin j=209, and real split primes in fixed multiplicative boxes, e.g. [P_i,1.01P_i], with exponent centers (.325,.307,.309,.31205) for (p,r_1,r_2,r_3). Their total is 1.25305, inside the true j bin with fixed margin; all ordering and A_x tests hold for large T. Here P=T^1.25305. Fixed-congruence PNT gives a number of actual distinct true moduli ≍P/L^4, and each has exactly 16 real CRT/AP4 root records. This says nothing about positive physical n occupancy. The exact B_j(1)=Σ_d λ_{j,d}ρ(d)/d is positive and ≍1/L: its lower bound is the ordinary sieve product by pointwise upper majorization averaged in the finite independent CRT reference, and the upper is the fixed-ratio linear-sieve bound.
+
+Choose K=c_W P/T. By continuity at zero choose ω_W>0 such that |Ŵ(t)−I_W|≤I_W/20 for |t|≤ω_W, and let c_W≤2ω_W if φ is supported in 1≤|k|/K≤2. For τ≤1/(40π) and ||δ||≤τ/K one has |e(kδ)−1|≤.1. The complex product Ŵ(kT/(4q_i)) overline{Ŵ(kT/(4q_{i'}))} differs from I_W² by at most (2/20+1/400)I_W², so its product with e(kδ) has real part at least .79 I_W², uniformly. Partition the true angle circle into O(K) bins of diameter τ/K. Cauchy on their populations gives ≫P²/(K L^8) ordered pairs in the same bin. Remove all pairs sharing a true prime: for any such prime r, at most O(P/r) admissible integer moduli and at most 16 roots per modulus give O((P/r)^2) pairs. Summing r≥T^.306 gives O(P²T^(-.306)); its ratio to the near count is O(K L^8 T^(-.306))=o(1), because K has exponent .25305. This includes same q and leaves genuinely distinct, disjoint true labels.
+
+For each surviving close pair, every term in the kernel has real part at least a fixed positive constant times φ(k/K), since the phases are within τ/K and the two Ŵ values are close to I_W. Consequently this exact v=1 central collection contributes at least c P²/L^10 to the real Gram, using b_i b_{i'}≫1/L². This one positive leaf exceeds the above sufficient full energy scale by a factor ≫K/L^8. It does NOT lower-bound the full signed Gram, which contains negative leaves and the actual other coefficients. It does rule out paying the near sum by taking its absolute value or merely using noncoincidence of the true phases.
+
+In the same alias expansion, finite differencing replaces each smooth coefficient profile by differences at step d, at the price (1−e(dz))^(-J). For |z−n/d|∼1/K the nominal derivative scale (d/K)^J cancels that denominator exactly in size; at the center the identity gives no bound. To get the remaining polynomial k, one needs a signed off-diagonal phase correlation (including genuine prime products and auxiliary aliases), not another absolute near/far split.
