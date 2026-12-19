@@ -1,0 +1,34 @@
+# Actual midpoint derivatives and what the positive diagonal does not imply
+
+Keep the genuine squarefree one-unmarked AP4 row \(F=pm=n^2+1\), the true p-free stripe \(E=\{e\mid m:\sqrt F/p<e<\sqrt F\}\), \(t_e=\log(e/\sqrt m)\), \(x_e=\mu(e)t_e\). Its mate \(\bar e=m/e\) satisfies \(t_{\bar e}=-t_e,\ \mu(\bar e)=\mu(m)\mu(e),\ x_{\bar e}=\mu(F)x_e\). No endpoint or fixed mate exists on these composite squarefree rows. The parity \(\mu(F)\) is **unchanged on the same row**, whatever weights, translates or ordering are applied.
+
+## Kernel translation and the exact diagonal/mate trade
+
+For any odd test \(f\) on real divisor logs write \(S_s=\sum_{e\mid m}\mu(e)f(t_e-s)\). Then \(S_{-s}=\mu(F)S_s\). Thus its difference is genuinely odd-only, and a smooth derivative \(S'_0=-\sum\mu(e)f'(t_e)\) is odd-only since \(f'\) is even. For the original sharp stripe, a fixed row has a gap from the endpoints, so the local derivative of the translated linear kernel is exactly \(-\sum_{e\in E}\mu(e)\) until the first boundary crossing. There is a uniform gap on the order of 1/T in logarithmic coordinates on the shell: e and pe are integer divisors of F and cannot equal n, so each lies at distance at least 1/2 from sqrt(F) when n is large. It permits a derivative for tiny moves, not a finite-scale ensemble lower bound. This is a derivative of an observable, not a variation of \(F\).
+
+For the weighted original diagonal, put \(Z_F(\xi)=\sum_{e\in E}\mu(e)|t_e|e^{i\xi t_e}\). It is real on odd total rank, purely imaginary on even. Hence \((\Re Z_F)^2=(|Z_F|^2+\Re Z_F^2)/2\). A smooth normalized frequency average of width \(T^3\) kills nonzero log differences/sums, since the integers \(e,e',m\) are \(O(T^2)\): the only resonances in \(|Z_F|^2\) are \(e=e'\), contributing \(\sum t_e^2\); the only resonances in \(Z_F^2\) are \(ee'=m\), contributing \(\mu(m)\sum t_e^2\). Nonresonant tails are power-small after the actual divisor bounds. Consequently this gives exactly \((D+H_1)/2\), the desired odd diagonal, not a known fraction of \(D\): its additional real mate term is the **unknown** \(H_1=\sum W\,\mu(m)t_e^2\) with all true masks. No wider frequency average removes an exact mate resonance.
+
+The same issue occurs for a positive comparator kernel: if \(D_r(e,e')=a^{-r}\) and \(R\) complements the second divisor, then \(D_rR\) has multiplier \((m/a)^{-r}\). The odd-total projector for an even log kernel is \((D_r+D_rR)/2\). This is a legal PSD projector, but contains the exact long companion. More generally a comparator mask selecting a row parity solely by the one-column complement must be symmetric or antisymmetric under \(a\mapsto m/a\); a nonzero coefficient on the known diagonal \(a=1\) entails a coefficient on its mate \(a=m\).
+
+## A genuine positive derivative, and why its lower bound is missing
+
+Normalize the true signed comparison as \(B_r(F)=m^{r/2}\sum_{e,e'} a^{-r}x_e x_{e'}\). One-column complement gives \(B_{-r}=\mu(F)B_r\). With \(\chi_q(e)=(-1)^{1_{q\mid e}}\), the exact derivative is
+\[
+ B'_0(F)=\tfrac12\sum_{q\mid m}\log q\,
+                 \Big(\sum_{e\in E}x_e\chi_q(e)\Big)^2 .
+\]
+Indeed \(\tfrac12\log m-\log a=\tfrac12\sum_q\log q\,\chi_q(e)\chi_q(e')\). This is nonnegative and exactly odd-supported (all single-bit inner sums cancel on an even row). The diagonal of this expression is \(\tfrac12\log m\sum t_e^2\), but the other terms cancel it **on every even row**. Hence the previously paid positive true diagonal cannot give a lower bound for \(B'_0\). The admitted \(r>0\) tensor spectrum uses all subsets of primes, while \(B'_0\) isolates singletons at \(r=0\); differentiating its lower bound is not justified.
+
+On a fixed odd row with exactly one true mate pair the derivative is \(2\log m\,t_e^2>0\). More generally, setting \(M_{q\ell}=\sum_{e\in E}\mu(e)\chi_q(e)\chi_\ell(e)\in\mathbb Z\), each inner sum is \(-\tfrac12\sum_\ell M_{q\ell}\log\ell\). Thus unique factorization makes the derivative vanish iff all these actual signed second-bit entries vanish. No positive-scale lower for their odd occupancy follows. In particular this is a usable exact odd detector, not a paid odd mass.
+
+## Actual frame translation is different again
+
+Keeping an oriented first Gaussian divisor \(e\), a true shear replaces \(n\) by \(n+\Delta e\) and \(d=F/e\) by \(d+2\Delta n+\Delta^2e\). AP4 requires \(\Delta\equiv0\bmod4\). Since \(p\nmid e,\ p\mid d\), retaining \(p\mid d'\) requires \(\Delta\equiv0\) or \(-2n e^{-1}\bmod p\). In the same chosen p-root branch a distinct row would move by at least \(4pe>4T\), impossible in the shell. The opposite p-root gives a different actual cofactor; its squarefreeness, sole-p flag and high sign are not inherited. A continuous Haar horizontal derivative is not either integer operation. No finite 2-adic example or new prime claim is used.
+
+A concrete obstruction to extrapolation from the paid \(r>0\) spectrum is the actual mate block: in \(M_r\) it is \(\mu(F)m^{-r}\sum_e t_e^2\) per row. At \(r=\kappa\log L/L\) it is suppressed by \(L^{-2\kappa+o(1)}\), but its contribution to \(B'_0\) is exactly \(-\tfrac12\mu(F)(\log m)\sum_e t_e^2\), of the same possible scale as the known positive derivative diagonal. The mate and the diagonal together display the original true parity projector. A large fixed \(\kappa\) suppresses this genuine block further while paying other tails; that is not uniform control of its derivative at zero.
+
+## Scope of the positive-matrix obstruction
+
+Let \(R\) be the actual permutation exchanging mates in the stripe. Suppose \(Q\) is a Hermitian positive semidefinite matrix meant to vanish on the entire \(R=+1\) subspace, by using complement symmetry alone. Then \(Q=P_-QP_-\) with \(P_-=(I-R)/2\); in particular \(Q_{e,\bar e}=-Q_{e,e}\) and \(Q_{\bar e,\bar e}=Q_{e,e}\). It is impossible to use a positive diagonal while omitting its equal-amplitude true long mate under this certification. Quantitatively, if the quadratic form at \((\delta_e+\delta_{\bar e})/\sqrt2\) is at most a fraction \(\delta\) of \((Q_{e,e}+Q_{\bar e,\bar e})/2\), then \(-\Re Q_{e,\bar e}\) is at least \(1-\delta\) times that same positive average. This does not constrain kernels exploiting genuinely new arithmetic beyond the complement symmetry.
+
+For nonempty stripe \(E\) the exact odd detector can be calibrated by \(A(F)=2B'_0(F)/(|E|\log m)\), taking zero on empty stripes. Cauchy–Schwarz gives \(0\le A(F)\le 1_{\mathrm{odd\ rank}(F)}\sum_{e\in E}t_e^2\), with equality on a true odd row with a single mate pair. A positive lower bound of order \(D\) for the original weighted sum of \(A(F)\) would therefore give the desired fixed fraction of true odd weight; it is not known here. The normalized diagonal and mate are still equally large before their parity cancellation.
