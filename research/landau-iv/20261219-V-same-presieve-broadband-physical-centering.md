@@ -43,3 +43,6 @@ The same host with test \(X\equiv1\) bounds the actual input count itself. Indee
  \asymp \frac{\rho(s)}s\,\frac{T}{\log y} .
 \]
 Thus both short and high prime spans can be broad on one actual common-support near-linear dyad at fixed \(s\). The gain comes from retaining the **original** allowed presieve in the physical positive host, not from summing separate conductor estimates. It does not pay a sum over \(s\) whose harmonic mass grows faster than the gain, any joint hard mark/input masks, the nonprimitive frequency piece, or the full original remainder.
+
+**Pointwise scope for the raw bound.** If a label selector depending on \(q\) is genuinely preserved with the same support in the physical marked term and its \(2/q\) subtraction, the **fixed-\(s\) raw estimate** also follows without the common-support CRT variance. On a true record any such subset of marks has absolute centered sum at most
+\(\sum_{q\mid n^2+1}\log q+2\sum_q\log q/q=O(L)\). Multiply by the \(X=1\) positive host bound for the full input support. Thus some joint label cuts known to preserve the exact mark-divisible projection are harmless for this fixed-\(s\) *raw* upper bound. This does not extend the local-mean argument for the quadratic form, nor does it justify moving a varying cut outside a signed \(s\)-sum.
