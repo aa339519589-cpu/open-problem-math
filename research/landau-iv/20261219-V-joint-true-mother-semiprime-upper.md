@@ -54,14 +54,31 @@ for j in range(301,651):
 assert lower == 521265676
 ```
 
-Consequently \(R_1/\mathcal N\le1.379+o(1)\). This is an upper estimate for the same score, not a replacement for a separate lower estimate in the prime criterion.
+A slightly sharper rational audit is below. For the parent, substitute \(z=(v-2)/v\) and expand \(2\operatorname{atanh}(z)/(1-z)\) through degree 8, bounding the integrated tail by \(2r^{10}/(1-r)\), where \(r=7/19\). For \(C_D\), use the same integrand enclosure from the linked ledger and the elementary logarithm bounds. These give \(R_1/\mathcal N<1.378+o(1)\) and \(C_D<1.51087\).
+
+```python
+r = F(7,19)
+mother_i = 2*sum(r**(j+1)/(j+1)*sum(F(1,2*k+1)
+            for k in range((j-1)//2+1)) for j in range(1,9))
+mother_i += 2*r**10/(1-r)
+assert F(8,5)*(1+mother_i) < F(18992224,10**7)
+assert F(8,5)*(1+mother_i)-F(lower,10**9) < F(1378,1000)
+A, B = 1/(3-r), 1/(3*(1-r*r))
+cd_integral_upper = F(4,3)*(r**2/2+A*r**3/3+B*r**4/4+A*B*r**5/5)
+z = F(1,7)  # (4/3-1)/(4/3+1)
+ln_four_thirds_lower = 2*sum(z**(2*i+1)/(2*i+1) for i in range(6))
+CD = F(6,5)+F(4,5)*upper_log(F(2))-F(6,5)*ln_four_thirds_lower+cd_integral_upper
+assert CD < F(151087,100000)
+```
+
+The bound for \(R_1\) is an upper estimate on that same score. This is an upper estimate for the same score, not a replacement for a separate lower estimate in the prime criterion.
 
 ## Joint consequence
 
-The exact ledger and the \(R_1\) upper estimate give \(D_2+B_1-\Gamma\le(1.379+o(1))\mathcal N\). The parent subtraction gives \(D_2+.75B_1+.10\Gamma\le(C_D+o(1))\mathcal N\). Add the former to ten times the latter, eliminating the unknown \(\Gamma\). This proves
+The exact ledger and the \(R_1\) upper estimate give \(D_2+B_1-\Gamma\le(1.378+o(1))\mathcal N\). The parent subtraction gives \(D_2+.75B_1+.10\Gamma\le(C_D+o(1))\mathcal N\). Add the former to ten times the latter, eliminating the unknown \(\Gamma\). This proves
 \[
  D_2+\frac{17}{22}B_1
- \le \left(\frac{1.379+10C_D}{11}+o(1)\right)\mathcal N
- <(1.49991+o(1))\mathcal N.
+ \le \left(\frac{1.378+10C_D}{11}+o(1)\right)\mathcal N
+ <(1.49880+o(1))\mathcal N.
 \]
 It improves the direct \(1.512\) debit cap on exactly the same true rows but does not force a positive lower bound for \(B_1\). The prime gap and the distinct weak-presieve parity terms are still open.
