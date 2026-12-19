@@ -1,6 +1,6 @@
 # Quantitative small short-axis estimate and the top first-mark band
 
-This note uses [Goudout–Maynard v2](https://arxiv.org/pdf/2505.00493v2), in particular Theorem 2.1 and Lemmas 3.1–3.2. The logarithmic saving below is not obtained by substituting a drifting margin into Corollary 7.2. The spectral estimate is used only with fixed power room; the critical diagonal and Haar terms are counted separately with explicit divisor losses.
+This note uses [Grimmelt–Merikoski v2](https://arxiv.org/pdf/2505.00493v2), in particular Theorem 2.1 and Lemmas 3.1–3.2. The logarithmic saving below is not obtained by substituting a drifting margin into Corollary 7.2. The spectral estimate is used only with fixed power room; the critical diagonal and Haar terms are counted separately with explicit divisor losses.
 
 ## A restricted bilinear estimate
 
