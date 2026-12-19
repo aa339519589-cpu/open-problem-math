@@ -36,10 +36,10 @@ Indeed multiplying the low densities by the Euler deletion factors gives \(\rho(
 
 After this positive enlargement expand the shallow square and apply the smooth determinant-one class asymptotic at \(sM[e,f]q q'\) (or \(sM[e,f]q\) for equal marks). The same low-unit CRT pivots work even when the filtered sieve primes have norm zero: the first column of a determinant-one matrix is never zero modulo such a prime. All extra shear, derivative, coefficient and divisor-pair costs are at most \(T^{C\delta+o(1)}\) for fixed \(C\); with sufficiently small fixed \(\delta\), the summed class errors are power-smaller than \(T\), using \(q,q'\le T^{.01}\). In the Haar main term the two distinct-mark residues separate by CRT, so their contribution is zero by the exact local means. For equal marks use \(\sum_{q}(\log q)^2/q\ll L^2\). The positive host is therefore \(O((\rho(s)/s)T V_M L)\) including the smaller arithmetic error.
 
-Taking the square root after the true-record Cauchy factor yields the raw bound
+The same host with test (Xequiv1) bounds the actual input count itself. Indeed every input frame injects, the envelope is at least one, and all retained local conditions and the shallow Selberg square have value one there. With no mark rows, the same congruence calculation gives (N_{m actual}ll (ho(s)/s)T V_M/L); the power-small arithmetic error is harmless. Taking the square root with this sharper true-record Cauchy factor yields the raw bound
 \[
  \left|R_{s,V}^{\rm prim}\right|
- \ll \frac{\rho(s)}s\,T\sqrt{V_M}
- \asymp \frac{\rho(s)}s\,\frac{T}{\sqrt{\log y}} .
+ \ll \frac{\rho(s)}s\,T V_M
+ \asymp \frac{\rho(s)}s\,\frac{T}{\log y} .
 \]
 Thus both short and high prime spans can be broad on one actual common-support near-linear dyad at fixed \(s\). The gain comes from retaining the **original** allowed presieve in the physical positive host, not from summing separate conductor estimates. It does not pay a sum over \(s\) whose harmonic mass grows faster than the gain, any joint hard mark/input masks, the nonprimitive frequency piece, or the full original remainder.
