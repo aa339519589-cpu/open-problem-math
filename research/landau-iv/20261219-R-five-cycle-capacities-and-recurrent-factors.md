@@ -46,6 +46,15 @@ The small labels and the two reduced quotients \(A/h,B/h\le3T/H\) give at most \
 impossible for integers. For each fixed row pair and small labels, choosing full \(G\mid F_1/p_1\) costs \(T^{o(1)}\), the two endpoints are then fixed, and the other edges propagate as before. Hence cycles in this branch number \(\ll (T/H)^2T^{o(1)}\), and \(H\ge T^{1/2+\eta}\) pays them absolutely without knowing \(D,B,C\).
 
 The original edge weights are \(O_W((\log Z)^2)=T^{o(1)}\), so each power-saving count above also gives \(o(T)\) possible packing weight in that sector. These are true conditional support bounds, not existence proofs for a sector. The fully unshared, high-\(D\), high-unpivoted-product remainder with tiny rational content remains uncounted below \(T\).
-## Adjacent small-part corollary
+## Optimizing the true pivot and sign choice
 
-Let \(m_i\) be the lesser of the two root parts at vertex \(G_i\). If two adjacent vertices have \(w=m_1m_2\le T^{1/2-\eta}\), fix the relative choices there to their minima. The remaining three vertices form the consecutive path \(G_3,G_4,G_5\) and have just one prescribed parity for their relative signs. Among their four choices the least possible product is at most \((G_3G_4G_5)^{1/2}\), by geometric averaging, and can occur with all three minimal or with exactly one nonminimal choice. At least one endpoint of this three-vertex path is therefore minimal. Choose the other two adjacent vertices as the pivot. On this same sign assignment \(D/T\ll w\sqrt T\), while \(D/B\ll w\sqrt T\) since the unpivoted path endpoint is minimal. Both budgets are power-saving, so this entire actual adjacent-small-part sector contributes \(o(T)\) with the original weights. The argument does not say that a pair of small parts at nonadjacent vertices suffices.
+For a fixed pivot edge, select the smaller root part \(m_i\) at each of its three unpivoted vertices. The two pivot endpoints have a single remaining parity constraint. If both endpoint minima are compatible, use them. Otherwise complement only the endpoint with the larger minimum, leaving the other at its smaller one. In that case \(B=(G_{\rm large}/m_{\rm large})m_{\rm small}\le G_{\rm large}<3T\), and \(B<3T\) in the compatible case as well. Thus this one true sign selection simultaneously realizes
+\[
+ D/B=\prod_{\rm unpivoted}m_i,\qquad D/T\le 3\prod_{\rm unpivoted}m_i.
+\]
+No sign selection can make \(D/B\) below this product for that pivot. Consequently, up to constants, the optimized sufficient threshold in the one-pivot argument is
+\[
+ \min_{\rm actual\ pivot\ edge}\ \prod_{\rm three\ unpivoted\ vertices}m_i
+ \ \le T^{1-\eta}.
+\]
+In particular if **any** two vertices, adjacent or not, have a joint minimum product at most \(T^{1/2-\eta}\), the remaining three vertices contain an adjacent pair that can be the pivot. The one remaining unpivoted minimum is at most \(\sqrt{3T}\), so both budgets are paid. This optimization is for the ordinary strip-plus-pivot upper bound; it says neither that triangles or pentagons in the remaining balanced core exist, nor that another method cannot bound them.
