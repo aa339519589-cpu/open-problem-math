@@ -46,3 +46,7 @@ For any sign assignment the complementary product divides \(I=N_1N_2+N_2N_3+N_3N
  \ \gg\ \frac{T^{1/2}}{Z^{5/4}},
 \]
 using \(G_iG_j=F_k/p_k\) and \(G_k^2=(F_i/p_i)(F_j/p_j)/(F_k/p_k)\). In this sign type the product of the three largest prime factors of the vertices is also at most \(12T^2+1\), since each lies in a root part bounded above by \(M_G\) and \(\prod M_G\mid I\). If \(\sigma=-1\), the third choice is forced to be \(M_k\), and the same calculation gives \(q_iq_j\gg q_k/p_k\). These relations are necessary conditions on genuine triangles only. No assertion of occupancy for either sign type, or a positive weighted odd-cycle packing, follows.
+
+## Quantitative near-row consequence
+
+If two incident actual rows satisfy \(0<|n_i-n_j|\le \Delta\le T\), let \(b_+\) be their shared vertex's sum-root part and \(b_-\) the complementary difference-root part. Use opposite signs for the small difference in the slope; with \(b=b_+\) the number of allowed nonzero integer slopes for a fixed \(b\) is \(O(\Delta Zb/T)\), without a constant term when the interval is too short. For \(b_+\le B_0\), the same Pell bound thus counts at most \((\Delta/T)B_0^2T^{o(1)}\) triangles. For \(b_+>B_0\), use the other sign and \(b_-=O(T/B_0)\), counting at most \((T/B_0)^2T^{o(1)}\). Taking \(B_0=T^{3/4}\Delta^{-1/4}\) gives \(O(\sqrt{T\Delta}\,T^{o(1)})\) true triangles, also absorbing the original polylogarithmic weights. The bound is for a proper triangle with a close genuine incident pair, not a global count.
