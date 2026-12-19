@@ -44,3 +44,21 @@ The actual witness \(f_0\) repays exactly the upper surcharge: by symmetry the s
 The substitution is \(v=E/y-1\).
 
 Consequently no choice of real tag subwindow or soft retention rule can improve the price \(2/E\) using just these already paid lower-tag and upper-overlap prices. The same cancellation occurs if one instead keeps the actual least factor and uses cutoff \(y\) for the remainder, within the proven range \(y\le E/3\). This does not forbid a new true signed overlap bound or a strictly larger actual least-factor lower bound on the same weighted candidate pool. It is a barrier for this particular certificate, not a claim about true semiprime density.
+
+## A different pointwise coupon also breaks even
+
+For a nonnegative integer \(k\) the polynomial \(\frac23 k-\frac13\binom{k}{2}\) lies below \(1_{k\ge1}\), and agrees at \(k=2,3\). Apply it to the retained actual tag count, using the same real lower and upper prices. Normalize \(E=1\) in the exponent variables and let \(r=g/E\). Up to the overall \(2/E\) factor the resulting functional has linear weight \(2/3\) and pair weight \(1/3\). Positive semidefiniteness is unchanged. For the prefix \(f=1_{[r,h]}\), its first variation has the sign of
+\[
+ \log\frac{(1-y-r)(1-y-h)}{r h}.
+\]
+With \(h=(1-r)/2\) this changes sign exactly at \(y=h\); hence this prefix is the global maximizer within this second prescribed certificate by the same quadratic argument. Its value, divided by \(2/E\), is
+\[
+ V_*(r)=\frac13\int_r^{(1-r)/2}
+           \frac{\log((1-y-r)(1-2y)/(r y))}{y(1-y)}\,dy .
+\]
+The logarithm vanishes at the upper limit and equals \(2\ell(r)\) at the lower limit, for \(\ell(r)=\log((1-2r)/r)\). Differentiation gives the lower-limit term \(-2\ell(r)/[3r(1-r)]\) and the integral derivative
+\[
+ -\frac1{3r}\int_r^{(1-r)/2}\frac{dy}{y(1-r-y)}
+ =-\frac{\ell(r)}{3r(1-r)} .
+\]
+Thus \(V_*'(r)=-\ell(r)/(r(1-r))\), exactly the derivative of the normalized linear upper surcharge, and both vanish at \(r=1/3\). This second coupon also breaks even. The proof constrains these specified certificate functionals, not every possible joint arithmetic estimate.
