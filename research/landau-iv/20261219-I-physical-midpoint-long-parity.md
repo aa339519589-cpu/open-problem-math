@@ -37,3 +37,25 @@ More generally, if \(p>\sqrt F\) is a true prime factor, its exponent is one and
 At a fixed \(D=CT\), the pointwise centered-hinge change from the midpoint is at most \(2^{\omega(F)}|\log(D/\sqrt F)|\). For bounded \(\omega(F)\) under the actual growing presieve this costs \(o(T)\) in the physical sum, since the presieved weighted parent count is \(O(TV_y)+O_W(3^{\omega(M_y)})=o(T)\). This observation is not needed for the moving midpoint main term and must not be extended to unbounded \(\omega(F)\) or to an uncentered endpoint shell.
 
 The remaining lower-bound problem is genuine: true semiprimes, even squarefree layers with at least six factors, and the uncovered nonsquarefree layers may contribute negative mass. The positive centered short main does not control that mass. If a positive \(T\)-scale average of \(\Lambda(F)\) were obtained, prime powers with exponent at least two would contribute \(o(T)\) (even exponents are impossible for \(n^2+1\), and the others have prime base \(O(T^{2/3})\)). No such lower bound follows here.
+
+## The high-prime part of the band-deleted uncentered linear kernel
+
+This is a different kernel from the pointwise centered hinge above. In the original \(D=CT\) split choose \(C>3\) fixed, so \(\sqrt F<D\) throughout the physical window. For the established deleted short-prime band \(\mathcal Q\), put
+\[
+ f(e)=\log e-\sum_{q\in\mathcal Q}v_q(e)\log q .
+\]
+This is completely additive and \(0\le f\le \log\). Work with the actual long kernel \(\sum_{d\mid F,d>D}\mu(d) f(F/d)\), keeping the original AP4, weight and presieve.
+
+Let \(P>\sqrt F\) be the true high prime, necessarily of exponent one, and set \(R=F/P<\sqrt F<D\). If \(P>D\), the long divisors are exactly \(P t\) for \(t\mid R\). Their signed sum is therefore
+\[
+ -(\mu*f)(R).
+\]
+For a completely additive \(f\), this is zero unless \(R=r^m\), when it is \(-f(r)\); it is also zero for \(R=1\). This uses actual divisors and holds without assuming that \(F\) is squarefree. If \(\sqrt F<P\le D\), only the \(t=1\) term can be absent from this complete block, because all prime factors of \(R\) exceed \(y\) on the true presieve and \(Pt>D\) for \(t>1\) once \(T\) is large. This boundary costs \(O(L)\) per row. The true weighted count of rows with \(P\asymp_C T\) in the allowed presieve is \(O(TV_y/L)\): use the positive input count with \(X=1\) in [physical same-presieve centering](./20261219-V-same-presieve-broadband-physical-centering.md), with one genuine high prime and a fixed number of product dyads. The exponent-one root count and host argument there do not require two high legs for this positive count. Thus the boundary is \(o(T)\).
+
+The actual cases \(R=r^m\), \(m\ge2\), also cost \(o(T)\) in this kernel, since \(r>y\), \(r^m\ll T\), and ordinary true-root counting gives a total absolute bound
+\[
+ \ll\sum_{\substack{r>y,\ m\ge2\\r^m\ll T}}
+     \log r\,(T/r^m+1)
+ \ll T(1+\log y)/y+\sqrt T\,L^2=o(T).
+\]
+So the entire original high-prime branch of the **band-deleted** long kernel is exactly the negative actual semiprime debit \(-\sum_{F=Pr,\,P>r>y} W(n/T)f(r)\), up to \(o(T)\). This uses the complete high-prime divisor block, not an illicit restriction to one layer of the previously proved aggregate band deletion. The semiprime debit itself and the remaining all-primes-at-most-\(\sqrt F\) signed kernel are not estimated here.
