@@ -1,0 +1,43 @@
+# Natural internal carry: exact bulk center, inverse-product residual and bin criterion
+
+Keep the same true third-overlap Gram in one original bin and one P,K box, with q=m v, m=p r_1 r_2 r_3, both original B_j(v), v,v'≤V=T^η containing the same preassigned genuine split prime l_*≈T^{3η/4}. As before K≥T^κ, η<min(κ/8,.0005). Expand BOTH masks (k,v)=(k,v')=1 by μ(d), d|[v,v']; do not alter the original true roots or their half signs. This is a partial study of that Gram, not an estimate for the entire signed third-overlap correction.
+
+## 1. Exact carry bulk, with all mixed and continuous terms paid
+
+In one d term, put d_i=(d,v_i), u_i=d/d_i, Q_i=m_i v_i/d_i. Write dθ_i=j_i+t_i for the original actual positive half-angle. On carry 1 the alias b=j_1+j_2+1 is unique, and setting s=1−t_2 gives d(θ_1+θ_2−b/d)=t_1−s. The same identity applies to the reference half-position variables. Consequently summing all b WITH THIS CARRY gives the real-line kernel
+ω^(-1) G_{q,q'}((s−t_1)/ω),   ω=d/K.
+Here G is the even Fourier transform of the original smooth dyadic profile φ(k/K) Ŵ(kT/(4q)) overline{Ŵ(kT/(4q'))}, with variables scaled by K. It is the same exact q-dependent W kernel. Its Schwartz bounds are uniform and ALL moments ∫ y^r G(y)dy vanish, since the Fourier profile is smooth and supported away from 0.
+
+The pushforward of the original uniform half probability U=2·1_(0,.5)dx under t={dx} is EXACTLY
+f_d(t)=1+d^(-1)(2·1_(0,.5)(t)−1),   0<t<1,
+since d is odd. Indeed d/2=(d−1)/2+1/2, and a point below 1/2 has one extra preimage in (0,d/2). The reflected second reference is f_d(1−s). For each q the folded signed measure remains the actual counting measure (with actual original half-lift multiplicities) minus r_q times this density, r_q=ρ(q)/2. In particular these two conditional references are not substituted by uniform densities.
+
+Take γ=η/32, H=T^γ, b_0=Hω. Use a smooth cutoff χ(t) equal to zero within b_0 of {0,.5,1}, equal to one beyond 2b_0, with Jth derivatives O_J(b_0^(-J)); use χ on both reflected positions. Since b_0≪1, the reference tests χ f_d and χ(t)f_d(1−t) extend by zero to smooth functions on R with those same derivative bounds. For every real t,
+|∫ ω^(-1)G((s−t)/ω) χ(s)f_d(1−s)ds|≪_A H^(-A)
+by Taylor to degree A−1 with all moments zero (and similarly for the other reference). Summing over the genuine weighted q lists, d and v costs at most a fixed polynomial in T, so all mixed and continuous terms of this smooth bulk are negligible to arbitrary power. The entire signed profile G is essential. If using a literal natural annulus with test G(s) times a smooth shell cutoff, the zeroth moment c_0 is not necessarily zero; in a flat part of the exact conditional density the integral equals c_0 times that density, not zero. One must keep that local reference (plus the cutoff transition), rather than taking the annular term as an already centered kernel.
+
+This smooth bulk differs from the actual carry-1 operator only by already controllable terms. If |t_1−s|>Hω our exact alias kernel is Schwartz-small. Otherwise a discarded position in the 2Hω buffer forces both folded angles into endpoint/half-grid regions of width O(Hω). The true [auxiliary endpoint bound](20261220-V-true-auxiliary-alias-endpoint-piece.md) then applies at t=O(H), while the kernel is bounded by K/d rather than falsely claiming H-scale decay there. Thus using the earlier divisor-sum margin the buffer costs at most (P²/(K L²))T^(−η/4+2γ+o), still a power saving, including reference and mixed terms. The bulk actual pair sum remains signed and unpaid.
+
+## 2. What a natural-scale product-inverse averaging proof must estimate
+
+Write Q_1=g A_1,Q_2=g A_2, (A_1,A_2)=1; let ξ_2^♯=4Q_2−ξ_2 be the actual reflected second root. For D=ξ_1 A_2−ξ_2^♯ A_1, define ζ_i=ξ_i^(or reflected)·u_i^(-1) modulo A_i; these are genuine roots ζ_i²=−1(A_i). The actual congruences are
+D≡u_1 ζ_1 A_2 (mod A_1),    D≡−u_2 ζ_2 A_1 (mod A_2).
+Equivalently recovering ζ_i requires the other true moduli's product inverse. Writing ξ_i^(or reflected)=r_i+A_i t_i gives D=r_1 A_2−r_2 A_1+A_1 A_2(t_1−t_2); the t_i retain the shared-prime residue, AP4, and original half-lift conditions. They are not independently chosen phases.
+
+At the natural angle width the D interval has scale Q_1 Q_2 d/(gK), a fraction ≍gd/K of the coprime modulus A_1 A_2. Even if the lift/geometric restrictions were dropped just for analysis, completing this interval would introduce frequencies up to K/(gd). In the disjoint true-prime core g≤V and d≤V², so for physical K≈P/T this is still a large polynomial range, not the previously paid tiny mode range. A putative product inverse step must average the two congruences on their genuine prime-product support jointly with their root/half-lift data.
+
+For scale comparison, in the optimistic separated unit-frequency problem with the other modulus split into independent blocks B,C of products and invertible residues c distinct mod A_1, complete Cauchy and Parseval give |Σ_b α_b Σ_c β_c e_{A_1}(λ b^(-1)c^(-1))|≪T^{o(1)} sqrt(A_1 B C). At comparable sizes BC≈A_1 (in particular v=v' and d_1=d_2) this gives no power. Even allowing the auxiliary ratio Q_2/Q_1 as large as O(V) only permits sqrt(V) saving at best in this optimistic calculation, and the actual second-root/half-lift coefficients are not independent product blocks. This is a limitation of this elementary completion, not a theorem excluding deeper arithmetic cancellation. A different direct marginal transfer faces physical translation as well: a conditional interval in the second true numerator has length X≈P u_2/K and center of size Q_2. Even pretending GM's ordinary unshifted test and polynomial hypotheses applied, the real shortest marked factor has exponent ≥.306 and requires Q_2 T^.918≤X². At K≈P/T the left exponent is at least 1.238−η+.918 while the right is ≤2+2η; impossible for these η.
+
+## 3. Rigorous limits of making the packing boxes thinner
+
+For fixed v',d and one true normalized root class mod w_2, the arithmetic packing proof permits physical q' boxes of relative width β≤c min(1,sqrt(w_2)/u_2). Its guarantee comes from D'^2≥w_2 A B−u_2²(A−B)²; making β smaller only changes the constant toward sqrt(w_2 A B), not the spacing power sqrt(w_2)/(P/d_2). Thus at the natural alias scale each box can use at best from these two positive inputs
+min(1+βP/v', 1+P u_2/(K sqrt(w_2))).
+The first is integer modulus inventory; when β≥T^-0.16, for each fixed three witnesses the actual p interval has length ≍βp≥T^.16 up to constants, so the prime interval upper and three bounded harmonics give O(βP/(v'L)) records instead. The second term is root packing. Over β^(-1) boxes the positive upper is the minimum of P/v'+1/β and (1+P u_2/(K sqrt(w_2)))/β, both nondecreasing when β shrinks. Using the extra log does not change this power conclusion. Under a mere uniform subdivision and triangle-sum the divisibility sum from the previous proof still leaves the factor K T^(−η+o(1)) relative to the budget. This is a statement only about this certificate, not a lower bound for the real signed sum.
+
+There is nevertheless an actual modulus-diagonal part at this natural angular scale: if |q−q'|≤W_0, for each real first arm there are O(1+W_0/v') possible integer moduli on the second arm. The original kernel is O(K/d) per alias (one retained alias per pair), and one can take total variation also for each centered half-reference. Summing the true lists O(P/(v L)), the exact B weights and d divisor weights gives O(K P (V+W_0)T^{o(1)}/l_*²). Thus W_0=P l_*² K^(−2)T^(−γ) gives power-small near-modulus boxes. This does not pay the DISTINCT modulus boxes left by such a subdivision.
+
+## Exact remaining estimate
+
+After the genuine buffer payment and the powered continuous-center cleanup in §1, the precise unpaid natural-carry target is the following ONE signed sum being o(P²/(K² L²)):
+Σ_{v,v'} Σ_{d|[v,v']} (μ(d)/d) Σ_{q,q'} b_q overline{b_{q'}} Σ_{actual original half roots x,y} χ({dx}) χ(1−{dy}) G_{q,q'}((K/d)(1−{dy}−{dx})).
+Here each original label/q bin and actual half lift is kept, and the apparent absence of the continuous terms is justified only by §1 on this smooth bulk. Multiplying this sum by K restores the full box Gram budget P²/(K L²). It is the signed product-inverse/root correlation of the two actual marked moduli, not a counting or averaged-density criterion. Neither completion, thinner boxes, nor the arithmetic partial masks above prove it.
