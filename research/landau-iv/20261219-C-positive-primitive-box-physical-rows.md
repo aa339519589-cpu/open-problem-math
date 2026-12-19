@@ -36,3 +36,23 @@ Consequently
           \frac{1+\kappa}{\kappa^2}.
 \]
 For \(av\ge1\) this is \(O(\rho(as)^2TV/(a s^2 Q L))\). With fixed \(a,s\) and \(V\asymp T\) it is below \(T^2/(aQ)\), controlling the positive primitive energy of the single smooth true box. This is not a complete estimate after summing broad short-prime ranges, genuine mixed supports, or the original adaptive conductor weights. No conclusion on the whole Landau IV remainder follows.
+
+## Adaptive fixed-box readout
+
+For this complete positive fixed-box bound the earlier obstruction for the separate single-alias bound does not apply. Use the [exact adaptive conductor expansion](./20261219-V-adaptive-gcd-cauchy.md). At each split prime \(\ell\mid M_y\) choose \(A_\ell=(\ell-2)/2\), which is below the positivity cap for \(\ell\ge5\). With
+\[
+ c(a)=A(a)\prod_{\ell\mid M_y/a}\big[(1-2/\ell)^2-4A_\ell/\ell^2\big],
+\]
+the two conductor sums needed for the \(1+\kappa\) bound factor exactly. The reciprocal Cauchy factor at \(\ell\) is \(1+(\ell-1)/A_\ell\); paired with the Euler factor in \(\sum c(a)\rho(a)^2/a\) the product is
+\[
+ \left(1+\frac{\ell-1}{A_\ell}\right)
+ \left((1-2/\ell)^2+\frac{4(\ell-1)A_\ell}{\ell^2}\right)
+ =(3-4/\ell)^2.
+\]
+The other conductor sum, \(\sum c(a)\rho(a)^2/a^2\), is exactly \(V_{M_y}^2\). The split-prime count for \(y=c\log L\log\log L\) makes the first paired product \(L^{c\log 3+o(1)}\), and the reciprocal product on its own \(L^{(c/2)\log 3+o(1)}\). With \(H_0\asymp Qv\), the fixed-\(s,Q,V\) squared scalar readout is thus
+\[
+ \ll (\rho(s)/s)^2 T^2
+ \left[v^2 L^{-1+c\log 3+o(1)}
+       + v V_{M_y}^2 L^{-1+(c/2)\log 3+o(1)}\right].
+\]
+In particular, at \(v=L^\gamma\), \(\gamma\ge0\), the fixed box is paid when \(2\gamma+c\log 3<1\). This is an adaptive **fixed-box** result, not a sum over all \(Q\), \(s\), or high-leg dyads. The naive common-period reciprocal \(M_yH_0\) is still not warranted by an ordinary unweighted conductor sum.
