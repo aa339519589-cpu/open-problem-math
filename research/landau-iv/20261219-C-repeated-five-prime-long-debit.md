@@ -1,4 +1,4 @@
-# The actual negative long debit from four distinct factors with a repeat at \(\Omega=5\)
+# The actual negative long debit from at most four distinct factors with a repeat
 
 In the original window let \(F=n^2+1\), \(n\equiv2\bmod4\), \(D=CT\), \(B=F/D\), \(W(n/T)\ge0\), and \(R_y=1_{(F,M_y)=1}\). Let \(f(e)=\sum_{\ell>T^{.01}}v_\ell(e)\log\ell\) be the actual long-row weight after the globally signed mark deletion; put \(H(F)=\sum_{e\mid F,\,e<B}\mu(F/e)f(e)\). The result below is about this resulting actual long sum, not about the localization of a globally paid error.
 
@@ -35,3 +35,21 @@ The balanced host has Haar volume \(O(Q)\); thus for each dyad the main bound af
  O\!\left(T\sum_{p>y}\frac{1+\log p}{p^2}\right)+o(T)=o(T).
 \]
 This is a bound on real records, not on a model sign. It removes a full bounded nonsquarefree debit from the surviving long kernel, without bounding the squarefree or higher-order smooth component.
+
+## Extension to all nonsquarefree rows with at most four distinct primes
+
+In fact the weighted negative part from all nonsquarefree \(F\) with \(\omega(F)\le4\) is \(o(T)\), with no bound on \(\Omega(F)\). This is a one-sided statement, not a negligible signed or absolute whole-layer assertion.
+
+The large repeated prime argument above remains valid because the number of nonzero Möbius terms is at most \(2^{\omega(F)}\). If all repeated primes are \(\le T^{.01}\) but \(A>T^{.02}\), then \(A\operatorname{rad}(A)\mid F\). Construct a squarefull divisor \(b\) (every included prime occurs at least twice) of this latter modulus by adding each repeated \(p\) first with \(p^2\), then in steps of \(p\). The first crossing of \(T^{.02}\) satisfies \(T^{.02}<b\le T^{.04}\). Counting actual roots for all such \(b\) gives \(O(T^{.99+o(1)})\): the squarefull count up to \(X\) is \(O(\sqrt X)\) by \(b=a^2c^3\), and \(\rho(b)\le b^{o(1)}\), so the two CRT sums are \(T\cdot T^{-.01+o(1)}\) and \(T^{.02+o(1)}\). This is negligible even with the long weight.
+
+In the remaining range \(A\le T^{.02}\), take a fixed deterministic \(p(A)\mid A\). The exact radical graph now has vertex threshold \(Av<B\) and edge threshold \(Avw<B\). For \(\omega=4\) and \(P^+(F)\le D\), any isolated marked vertex must be in
+\[
+  Av<B\le A p(A)v,\qquad \theta=A\operatorname{rad}(A)\mid F .
+\]
+The marked prime \(v\) is coprime to \(\theta\). Repeat the balanced-frame upper bound with \(m=\theta[e_1,e_2]\). The unit-norm conditional density is \(\rho(\theta)/\theta\), since the determinant companion parameter is uniform at each prime power, also after the shift by \(jv\). Exclude all primes of \(\theta\) from the norm sieve; there are at most four, and this costs a bounded factor. The pivot may be chosen using seven consecutive high choices in the low progression, avoiding at most four repeated primes and at most one small real projection, since these actual primes exceed \(y\) and the low progression is coprime to them. As before the prime powers do not change the completion. A conservative class error is \(O(Q^{3/4}T^{O(\delta)+o(1)})\) per class: \(m^3\ll T^{.12+O(\delta)}\) bounds the class count, there are at most \(T^{.02}\) choices of \(A\) and \(O(T^{.03})\) lifts (\(Q\gg T^{.97}\)). With the dyadic factors the total is \(O(T^{.92+O(\delta)+o(1)})=o(T/\log T)\). For the main term, the weighted sum is at most
+\[
+ T\sum_{\substack{A>1,\ P^-(A)>y}}\frac{\rho(A\operatorname{rad}(A))}{A\operatorname{rad}(A)}\,O(1+\log p(A))=o(T).
+\]
+Indeed the unweighted local tail at any split \(\ell\) is \(\sum_{j\ge1}2/\ell^{j+1}=2/[\ell(\ell-1)]\). Bound \(\log p(A)\) by \(\sum_{\ell\mid A}\log\ell\); the resulting product/tail sums converge and tend to zero as \(y\to\infty\). At \(\omega\le3\) the graph is unnecessary, since the original rank calculation gives a nonnegative row.
+
+Finally, in the giant branch \(P=P^+(F)>D\) with \(C>3\), \(P\) occurs once, and putting \(U=F/P\) makes the entire row \(-(\mu*f)(U)\): exactly all divisors of \(U\) are eligible. It vanishes unless \(U\) is a prime power, and nonsquarefreeness then forces its base to be a repeated prime. Repeated primes \(\le T^{.01}\) are unmarked, and larger repeats were disposed of above. Thus the stated nonsquarefree negative bound also holds across the giant branch. Genuine giant **semiprimes** are squarefree here and remain unpaid.
