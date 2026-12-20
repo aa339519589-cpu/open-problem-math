@@ -37,3 +37,25 @@ This is a positive Euler enlargement over the actual unique prefix with all its 
 ## Consequence for the moving four-smallest-prime endpoint
 
 Use the exact same \(\log_T B\) threshold, active-row condition, and original lower strip as in the [unique-prefix result](./20261220-I-unique-prefix-short-axis-in-moving-end.md). Choose the fixed \(\kappa>0\) small enough for the present residue-class error. The two true cases \(\log_T B\le 1/3-\kappa\) and \(\log_T B>1/3-\kappa\) are complementary. The first is bounded by the unique-prefix argument, with any preliminary small-largest omission accounted for on its actual support by the [six-largest estimate](./20261220-I-moving-end-small-largest-complement-factor.md). The second is bounded by the present joint-norm upper sieve. Thus the actual all-active squarefree lower-strip contribution of two-prime central legs with every one of the four smallest primes at most \(\exp(L^\beta)\), fixed \(\beta<1\), is \(o(T)\) without a rank restriction. This is one endpoint in the signed even-factor problem; it is not an estimate for all negative terms, for inactive marks, or for the separate semiprime debit. Older moving sub-sector estimates may be used for verification but are not credited again.
+
+## Endpoint with a fixed small fourth-prime exponent
+
+The same two-part bound also gives, for all sufficiently small fixed \(\delta>0\),
+\[
+ \limsup_{T\to\infty}\frac{\text{absolute negative charge on this strip with }p_4\le T^\delta}{T}
+ \ll_W \delta(1+\log(1/\delta))^3 .
+\]
+The truth restrictions (all-active, squarefree, two central primes, lower strip) are unchanged. The order of limits is \(T\) first, then \(\delta\downarrow0\).
+
+In the upper jump use the same reduced complementary frame with \(E\gg T^{1-\delta}\). The normalized derivatives are still bounded because \(jE/T=O(1)\). The error after lifts in a dyad is \(T E^{-1/4+o(1)}\), at most \(T^{3/4+\delta/4+o(1)}\). Enumerating the four marked primes costs at most \(T^{4\delta}\) and their contribution to the modulus cube at most \(T^{12\delta}\); thus the total exponent is \(3/4+(65/4)\delta+4(\kappa+\xi)+8\theta+o(1)<1\) with fixed sufficiently small parameters. Keep the actual order of the four smallest primes in the main harmonic sum rather than bounding each separately. Combined sieve, true \(U\)-harmonic, number of dyads, and charge give the factor \((1+\log p_1)^2/(L\log p_4)\). In the optional true-small-central-prime branch it is multiplied by at most \(O(1+\log(L/\log p_4))\), using that this additional prime exceeds \(p_4\).
+
+In the successful-prefix part, also partition the actual \(\log P\) into dyads \(U_1\le\log P<2U_1\), alongside \(R_1\le\log P^+(B)<2R_1\) of the prefix proof. For fixed \(p_4\) there are at most \(O((1+\log(L/\log p_4))^2)\) eligible pairs of such dyads. The \(B,C\) Euler factors are bounded by \(O(R_1/\log p_4)\) and \(O(U_1/R_1)\), respectively (the actual \(P\) bounds the primes of \(C\)); the true \(P\) window intersected with its dyad has harmonic sum \(O((1+\log p_1)/U_1)\). Thus \(U_1\) cancels, including when \(P\) has no fixed positive exponent. Each true fine \(B\) cell is counted only once; its uniform prime-window upper needs no factor for the number of fine cells in the main term. Prime order may be kept by finite Fourier separation of the integer comparator, of polylogarithmic absolute norm, or widened in these outer bins for the positive upper. The four markers stay in the divisor-bounded long coefficient, rather than being individually frozen in the error sum. Take \(\delta\) small compared with the fixed prefix margin so \(A\le4\delta\) preserves both transfer inequalities. The optional small central mark costs the same extra logarithmic factor as in the jump.
+
+Thus either piece is dominated in the main term by the ordered four-marker sum with weight
+\[
+ \frac{(1+\log p_1)^2}{L\log p_4}\,
+ \big(1+\log(L/\log p_4)\big)^3 .
+\]
+Nested prime-harmonic summation over \(p_1,p_2,p_3\) leaves \(O((\log p_4)^2)\) in the numerator. The final prime harmonic sum is bounded, by partial summation, by a constant times
+\(\int_0^\delta(1+\log(1/v))^3\,dv\ll\delta(1+\log(1/\delta))^3\).
+All constants in the main bound may be fixed while \(\delta\downarrow0\). The two physical cases are disjoint. This extension replaces overlapping moving endpoint bounds; it gives no signed estimate for the rest of the even-factor term.
