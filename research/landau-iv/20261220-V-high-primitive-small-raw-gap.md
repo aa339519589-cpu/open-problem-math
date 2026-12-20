@@ -12,7 +12,7 @@ Let \(B\) be the centered integer representative of \(s j_r-r j_s\bmod rs\); it 
  |s-r|\ge cN,\quad |k_r-k_s|\le U,\quad |B|\le R,\quad
  (h,mv)=1,\qquad h=s k_r-r k_s,
 \]
-where \(R=U=T^{.010}\) (integer parts are harmless) and \(c>0\) is fixed. Since \(U=o(K)\) in the original natural box, this subdomain has \(|h|\asymp NK\), not small \(|h|\).
+where \(R=U=T^{.010}\) (integer parts are harmless) and \(c>0\) is fixed. Here \(m\ge T^{.320+2(.306)}=T^{.932}\) and \(N\gg T^{.306}\), so \(K\gg T^{.238}\) and \(U=o(K)\). Thus this subdomain has \(|h|\asymp NK\), not small \(|h|\).
 
 Fix \(u\), \(r\) and its chosen actual root. For any nonzero \(B\) of this size, the congruence modulo \(r\) has \(j_r\ne0\) and fixes \(s\equiv B j_r^{-1}\pmod r\). In the genuine \(s\)-octave there are only \(O(1)\) possible integers \(s\), and then \(j_s\bmod s\) is fixed by the same numerator equation modulo \(s\). Do not claim those integers satisfy primality or the actual root flag; retaining them gives an upper count. Thus nonzero \(B\) gives \(O(N R/\log T)\) candidate short root pairs by the true \(r\)-prime upper bound. If \(B=0\), the two congruences force \(j_r=j_s=0\); both true short primes then divide \(u^2+1\). Since the canonical integer \(u\) is \(O(mv)\) and the short primes exceed \(T^{.306}\), only \(O(1)\) such pairs exist, including all possible root choices.
 
