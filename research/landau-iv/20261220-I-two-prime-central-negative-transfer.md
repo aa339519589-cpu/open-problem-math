@@ -11,3 +11,11 @@ More generally, fixed boxes in the strip with \(A+y+D<1,\ A+y+D+4x<2-4\eta\), pl
  \frac{2}{D}\int_{\mathcal B}\frac{2t}{a_1a_2a_3a_4xy}\,d\mathbf a\,dx\,dy.
 \]
 Count actual pair contributions, not merely rows: if a row owns multiple eligible pairings, each is charged; within one pairing use the lesser divisor and \(r<s\) once. This pays a delimited negative upper-cover sector, not its arithmetic occupancy, the remaining central strip, or the full signed debit.
+
+## Fixed box where splitting beats every atomic allocation in the same budget
+
+For six markers of total exponent \(1+t\), a short-axis exponent \(n\), and the residual sieve placed entirely on the long axis, the admissible level satisfies \(D<\min(n-t,1-4\eta-t-3n)\). Thus compare all allowed subset sums of short markers. If \(rs\) is kept atomic, this includes all sub-sums of the four small marks, not just the assignment with all four long.
+
+Take instead the positive-width box centered at \((.137,.139,.141,.143;.221,.229)\), halfwidth .00025 per coordinate. Here \(t\) is between .0085 and .0115 and all smaller-leg and lower-strip sign conditions have strict margins. A synthetic rank-eight complement can have two distinct exponents near .495; no arithmetic realization is presumed. Splitting the two true primes and assigning only \(x\) to the short axis allows \(D=.20\) throughout: the long exponent with residual level is at most .99025 and the joint exponent at most 1.87525. A cutoff .08 is below every original marker and true complement factor.
+
+Keeping \(rs\) atomic, a single short small mark gives level below .135; any two short small marks have sum at least .2755, giving level at most \(1-.0085-3(.2755)=.165\) even without the spectral margin. Larger subsets and short \(rs\) only worsen that joint cap. Thus in this box, against all atomic placements with the sieve on the long axis, the same six-marker normalized integral coefficient \(2/D\) falls by at least 17.5 percent via the split. The common integrand is unchanged and strictly positive on the box. This is a comparison of formal upper-envelope costs, not a measured fall in actual negative mass or a claim about arbitrary factorable allocations of the sieve.
