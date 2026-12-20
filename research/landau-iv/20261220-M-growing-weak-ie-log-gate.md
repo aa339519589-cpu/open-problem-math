@@ -1,0 +1,13 @@
+# A growth threshold for summing the fixed-d smooth budget
+
+Keep the true dyadic boxes, the annular \(h\)-profiles and the smooth nonzero dual-frequency slice of [the fixed-\(d\) estimate](./20261220-M-fixed-d-dyadic-log-margin.md). Let \(P(y)\) be the product of the split primes actually used in the weak pre-sieve, and \(d\mid P(y)\), so \(d\) is squarefree and coprime to the genuine polynomial-size labels. This note estimates the cost of literal absolute summation over these \(d\)'s for this one slice; it does not replace the pre-sieve or treat other slices.
+
+For the true lift write \(k=4md\), \(0\le A<k\) for the actual root, and scale each leg at \(H_d=pk/T\). In the \(x,\nu\) shells of sizes \(2^i p/H_d,2^j p/R\), one has \(kx=O(2^iT)\) and \(A\nu=O(2^j d\,T^{.904+o(1)})\) at the central scales and \(\sigma\ge .32\). The original \(d\le P(y)=T^{o(1)}\) allows fixed margins also after narrowing the exponent boxes. Thus the true integer lift still ranges over \(O((T/p)(2^i+2^j))\) values in a shifted interval, uniformly in \(d\). The mandatory \(b\)-prime root condition gives \(1/\log T\) per leg as in the fixed-modulus calculation. The lift count for each genuine \(m\) now includes precisely the possibility of \(\rho(d)\) extra root choices, by CRT. There is no extra reciprocal \(d\) in the normalized leg bound: its Poisson amplitude and its frequency length use the same \(H_d\).
+
+The smoothing controls the enlarged shells with uniform constants. The two-leg bound inside the square carries at most \(\rho(d)^2\); after the same genuine prime support Cauchy bound it gives
+\[
+ O\bigl(\rho(d)\,T/(\log T)^2\bigr).
+\]
+Putting \(L=\log T\), taking the triangle inequality across \(d\), with the literal \(\mu(d)\) coefficients, gives an upper bound \(O(T L^{-2}3^{\pi_1^*(y)})\), where \(\pi_1^*(y)\) counts the split primes actually present in \(P(y)\). This uses the Euler identity \(\sum_{d\mid P(y)}|\mu(d)|\rho(d)=3^{\pi_1^*(y)}\); it is not a lower bound on the cost of a signed \(d\)-sum.
+
+In particular \(3^{\pi_1^*(y)}=o(L)\) suffices for \(o(T/L)\) for this isolated slice. If all split primes up to \(y=c\log L\log\log L\) are present, the fixed-modulus prime number theorem gives \(\pi_1^*(y)=(c/2+o(1))\log L\); any fixed \(c<2/\log3\) passes. This calculation does not establish that changing the pre-sieve parameter to such a \(c\) is compatible with every other part of the original ledger. It also does not remove the dual zero, annular restrictions, or cross-box accumulation. A positive upper sieve cannot simply replace the signed weights within this square: that replacement needs its own physical and centered error estimate.
