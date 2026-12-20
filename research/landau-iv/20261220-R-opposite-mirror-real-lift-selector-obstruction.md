@@ -13,3 +13,12 @@ are in \((T,2T]\), both \(2\bmod4\), and have exactly opposite roots at both pri
 (n^2+1)/g=11861=29\cdot409,\qquad (n'^2+1)/g=6581.
 \]
 Both rows are squarefree. In the source, \(29\) is a genuine split tag in \((y,Z]\), the only allowed tag, and \(h=409<g\). In the target, \(6581\) is prime (test the split primes up to \(\sqrt{6581}<82\)); there is no allowed tag. In particular \(N\bmod29=9\) is neither \(0\) nor \(2n\bmod29=24\). The failure is in the actual selector \(p\mid F\), not an absent opposite reduction on \(g\). The example is a finite local obstruction, not an asymptotic obstruction on the mass of any specified moving-weight window or a disproof of the original conjecture.
+
+## Exact weight transport on an unchanged \(W\)-level is sparse
+
+For a shared actual high \(g\ge T/K\), write \(F(n)=pgh_n\). The original incidence weight is \(w(n,g)=W(n/T)(\frac12\log(g/h_n))^2\), and \(h_n/g\le(4+T^{-2})K^2/y=o(1)\). If \(W(n/T)=W(m/T)>0\), equality of the original row weights forces \(h_n=h_m\), as the unsquared logarithms are positive. With the same tag \(p\) this gives \(n=m\). Otherwise orient the endpoints as \(n<m\); then \(r=p'/p=F(m)/F(n)\in(1,4)\). Two distinct such pairs \((n,m),(u,v)\) for the same ratio would have \(u>n\) after relabeling. The top endpoints \(m,v\le2T\) and the relation \(m^2=rn^2+r-1\) put \(u/n<2/\sqrt r\). Hence
+\[
+0<mu-vn=\frac{(r-1)(u^2-n^2)}{mu+vn}<
+\frac{(r-1)(4-r)}{4r}\le\frac14,
+\]
+contradicting integrality. Thus there is at most one pair per ordered pair of tags in this orientation. There are at most \(Z^2\) such tag pairs, at most \(T^{o(1)}\) actual \(g\) per physical pair, and total actual middle-label weight \(\sum_{q\mid g}\log q/\log T=O(1)\). The original degree is not replaced: \(w(n,g)w(m,g)/d(g)\le\min(w(n,g),w(m,g))\ll_W(\log Z)^2\). It follows that the exact equal-positive-\(W\), equal-weight cross-side sector has total original mass \(T^{o(1)}\). This does not bound near-equal weights or transport between unequal \(W\) levels.
