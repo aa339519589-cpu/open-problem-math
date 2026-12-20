@@ -32,3 +32,13 @@ The first term has magnitude between .25 and .27, and the integral is nonnegativ
 This accounts only for this prime-\(b\) slice; even though higher powers of \(b\) are small in the harmonic center, they do not get a physical estimate from this short-squarefree transfer.
 
 There are hard configurations outside the swap. For \(x_p=.748,x_b=.215\) and \(a\) a product of primes of exponents .130 and .131, no allocation of these indivisible true labels with \(p\) on the long axis attains both Type II margins. With \(p,b\) long the spectral sum is 2.007, with \(p,a\) long the long exponent is 1.009, and adding \(b\) and either factor of \(a\) to \(p\) also exceeds 1. Keeping only \(p\) and one factor long leaves \(b\) and the other factor short, again above the spectral cap. The two-factor example is an exponent obstruction to this transfer, not an assertion of a true occupied count. No complete semiprime debit follows.
+
+## Physical higher prime powers are negligible before transfer
+
+The squarefree transfer above is only invoked for prime \(b\). To handle \(b=\ell^j\) with \(j\ge2\), instead bound the physical sum before opening the weak presieve. For each \(n\) and actual \(b\mid F(n)\), the remaining actual labels occur at most \(\tau(F(n))^{O(1)}=T^{o(1)}\) times; the weak prefilter is at most \(1\), and the smooth factor is bounded. For odd prime powers there are at most two roots modulo \(b\); the even prime powers are absent on AP4. Therefore this part is bounded by
+\[
+ T^{o(1)}\left(T\sum_{T^{.200}<\ell^j\le T^{.220},j\ge2}\frac{\log\ell}{\ell^j}
+  +\sum_{\ell^j\le T^{.220},j\ge2}\log\ell \right)
+ \ll T^{.960+o(1)}.
+\]
+The first harmonic sum has Rankin bound \(T^{-.040}\sum_{\ell,j\ge2}\log\ell/\ell^{.8j}\), and the second has \(T^{.110+o(1)}\) bound. The corresponding CRT center is also negligible by its actual modulus and the same harmonic estimate. Consequently this disjoint large-factor-swap subfamily has the displayed positive prime-center bound on its **entire original \(b\)-window**. The unsettled medium-factor configuration described above is unchanged.
