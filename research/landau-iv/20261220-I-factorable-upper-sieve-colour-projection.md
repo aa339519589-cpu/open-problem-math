@@ -1,0 +1,13 @@
+# Splitting a well-factorable upper remainder without a common-prime loss
+
+On the [same genuine six-marker box](https://github.com/aa339519589-cpu/open-problem-math/commit/54d0b3367f50f667410c3eed5dc963105e1ffedc), with true shorter prime \(r\) short, put residual sieve level exponents .207 long and .025 short. The maximal long axis is .99725 and the joint exponent is at most 1.98225. The total level .232 and cutoff exponent .10 give sieve ratio 2.32. Every named true prime exceeds the sieve cutoff. All original pair weights remain positive for this upper comparison.
+
+Iwaniec's dimension-one upper sieve as stated in [Lichtman, Theorem 2.10](https://arxiv.org/pdf/2109.02851) has center \(F(s)+O(\varepsilon)\) and a remainder that is a finite sum of well-factorable sequences of level \(D\), summed over \(d\mid P(z)\). Use the specified factorization \(D=T^{.207}T^{.025}\) for each component. The local density is \(2/\ell\) at odd split sieve primes, zero at inert primes; the dimension-one product condition follows from Mertens in the fixed classes modulo four. If the two factors overlap on a prime one cannot silently broaden the remainder to nonsquarefree moduli. The following exact projection avoids that.
+
+For each convolution component \(a*b\), first restrict both factors to divisors of \(P(z)\); terms with \(d\mid P(z)\) are unaffected. Give each sieve prime an independent fair \(L/S\) color. Replace
+\[
+ a(d_L)\ \text{by}\ a(d_L)2^{\omega(d_L)}\mathbf1_{\{\text{all primes of }d_L\text{ have color }L\}},
+\]
+and similarly for \(b(d_S)\) using color \(S\). A shared prime makes the colored product identically zero. For disjoint supports, the probability of the simultaneous color event is exactly \(2^{-\omega(d_L)-\omega(d_S)}\). Thus averaging recovers the exact original restriction \(d_Ld_S\mid P(z)\) term by term, without an added common-divisor modulus. For each fixed coloring the coefficient separates on the original axes and the increased size is only a divisor bound; the genuine short product \(rd_S\) is squarefree. The quadratic-root transfer applies uniformly to every coloring before expectation, so no number-of-colors factor enters the error. This uses the published selected upper remainder, not an arbitrary upper sieve sequence.
+
+The all-long cap on the identical box is .21225. The new dominant center coefficient \(2/.232\) is about 8.5 percent smaller than \(2/.21225\) before \(O(\varepsilon)\); choose a fixed sufficiently small \(\varepsilon\), then let \(T\) grow. This gives a strict improvement of the actual upper-cover bound in that box, not a measured change of its arithmetic occupancy or a global signed-debit estimate.
