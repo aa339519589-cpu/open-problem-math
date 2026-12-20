@@ -1,0 +1,38 @@
+# Off-p true-root band: exact excluded-lift shifts and a mixed class projection
+
+This is the [two-prime root test](https://github.com/aa339519589-cpu/open-problem-math/commit/c192e8535f5626f73bc3e800bf5967d32a268600) in the same inner box U=T^.15, Q=T^.46, R=T^.39; not original occupancy. All q∼Q,r∼R are genuine split primes; b=qr≡c_u=ω_u/(2k) (mod u) is the actual fixed u-root branch with u∼U squarefree split Z-rough and (k,u)=1. Fix genuine high split p∼exp(A^(1/3)) with p|k, s=2bk, x=2uj, the same actual AP4 physical inner test Ψ((j−J₀)/H), H≍T/u≍QR. D=2p², e(t)=exp(2πit), Ψ̂(ξ)=∫Ψ(t)e(−ξt)dt. Both q,r root signs are the actual CRT directions and neither prime is relabelled. The full original sole/squarefree filters outside the tested local flags are not declared proved.
+
+## 1. The two genuine exclusions: b cancels out of their relative shift
+
+Pick either actual p-root sign and its Hensel lift ω̃_p (mod p²). Let ā (mod D) have the true parity ā+k odd and 2u ā≡ω̃_p (mod p²). The excluded j lifts are a±=ā±δ_b (mod D), where δ_b is even and δ_b≡kb/u (mod p²): indeed the two bad row tests are 2u j≡ω̃_p±s (mod p²). Since p|k, write δ_b=2p d_b with d_b≡(k/p)b·overline{2u} (mod p). If p||k these two exclusions are distinct; if p²|k they coincide and are counted ONCE.
+
+For p∤h the complete p-lift sum vanishes, hence the accepted phase is exactly −e_D(h ā·bar b) V_h, where
+  V_h=e_p(h(k/p)·overline{2u})+e_p(−h(k/p)·overline{2u}) if p||k,
+  V_h=1 if p²|k.
+In particular the relative phase at p has no dependence on qr left. In the first case V_h never vanishes (p odd), and Σ_{h=1}^{p−1}|V_h|²=2p−4. For C₀=(k/p)/(2u) mod p in the first case, Σ_{η≠0 mod p}V_η e_p(η y)=p(1_{y=C₀}+1_{y=−C₀})−2 (and in the second case p·1_{y=0}−1). This bare complete Fourier transform detects one or two shifted lift indices, not sparse frequencies of the weighted sum: the actual archimedean factor, base p² phase and other arithmetic phases still depend on h. The p²|k case has one shift throughout. Summing the two genuine p-root signs is allowed, but is not used as an extra cancellation hypothesis.
+
+The original CRT phase has positive e_D(h a·bar b) and e_b(h ω_b·overline{4up²}), with physical e(−hJ₀/(Db)) and multiplier H/(D b) Ψ̂(hH/(Db)). Here ω_b is the TRUE joint CRT root from q and r. These conventions will be used unchanged below.
+
+## 2. Reciprocal split and exact p² lift annihilation on the actual class
+
+Let C+iS be the Gaussian product of the two actual split-prime sign representatives, norm b, so ω_b=C/S mod b. Initially use a deterministic unit chart. The set (CS,u)>1 is absolutely payable: for each λ|u its true norm conic C²+S²≡c_u admits ≤4 classes with CS=0 mod λ, hence at most O(u Σ_{λ|u}1/λ) exceptional product classes mod u. Fixing a genuine q direction maps each to O(1) r Gaussian residue classes by invertible multiplication. Since sqrt R≫u, the two-dimensional prime-norm upper sieve bounds r in each by O(R/(u²L)); even the bare lattice bound O(R/u²) suffices. Thus the exceptional pair count is at most O(QR/(u L) Σ1/λ) before using the extra prime log. Each pair contributes O(1) to the absolute off-p band since |V_h|≤2, H/(Db)≍1/p² and the smooth effective width is p². On good u this is o(N/p), where N≍QR/(u L²) counts the genuine directional q,r pairs in the actual class, because pL Σ1/λ ≪ p L²/(A Z)=o(1). No root occupation is assumed.
+
+On the complement, if p|S rotate by i, sending (C,S) to (−S,C), and use the common negative unit if necessary to make S>0. This preserves C/S mod b since −1/t=t for t²=−1 mod b, so the q and r root signs have not been altered. Both coordinates are u-units after the exceptional deletion; the chosen S is also a p-unit. For actual b₂=b mod p² (a unit), reciprocity on 4up²S followed by CRT gives exactly
+  e_D(h ā·bar b) e_b(h ω_b·overline{4up²})
+   = e(hC/(4up² S b)) e_2(h ā) e_{4S}(−hC·overline{u p² b})
+       · e_u(κ_h C/S) e_{p²}(h(ω̃_p−C/S)·overline{4u b₂}),
+  κ_h=−h·overline{4p² c_u} (mod u).
+The last numerator uses 2u ā=ω̃_p mod p². This is a CRT decomposition of the true pair phase; in particular the remaining e_{4S} is not suppressed.
+
+In the last factor fix the actual norm b₂ and a base mod-p pair γ₀=(C₀,S₀), C₀²+S₀²=b₂ mod p and S₀≠0. Set t₀=C₀/S₀ mod p and choose a representative modulo p². The norm-b₂ lifts with that base class are exactly t=C/S=t₀+p z for z∈F_p, one pair per z: 1+t² is a unit and S²=b₂/(1+t²) has one lift of the given S₀. The p² phase is a fixed phase times e_p(τ_h z), τ_h=−h·overline{4u b₂}≠0. Thus the complete constant projection on these p lift coordinates is **exactly zero for every actual b₂, γ₀ and u class**, in both val1 cases. This is specific to p∤h; p-multiples have τ_h=0. It does not count physical prime pairs as evenly distributed lifts.
+
+## 3. Mixed projection and the exact missing norm
+
+Let G_u(c_u) be the complete conic C²+S²=c_u mod u, S a unit. For this formal class vector use all its classes, even those zeroed by the true chart gate. For each h, b₂, γ₀, γ_u∈G_u(c_u) and p-lift z, let F_h(γ_u,z;b₂,γ₀) sum over the actual q,r prime/sign pairs in that cell. Normalize 1/p² outside: entries retain −H/(2b) Ψ̂(hH/(Db)) V_h, physical e(−hJ₀/(Db)), e(hC/(4up² S b)), parity e_2(h ā), and e_{4S}(−h C overline{u p² b}). The two p-root directions and actual u directions can be summed separately. Thus the remaining phases acting on this genuinely weighted vector are exactly e_u(κ_h C/S) and the fixed base p² phase times e_p(τ_h z). Empty classes have zero load.
+
+Let P_p be the average over z for fixed (b₂,γ₀,γ_u), and P_u the average over the entire G_u(c_u) for fixed (b₂,γ₀,z). They commute as projections on the formal full class array. P_p F_h gives exactly zero. For the P_u component the complete u-conic estimate from the [weighted-conic estimate](https://github.com/aa339519589-cpu/open-problem-math/commit/620048c6ba464d92606312d60652200647ca07aa) is O(u^(1/2+o)) on the effective band 0<|h|≤p² Z^(1/4)<Z, so all λ|u have κ_h nonzero; the smooth tails are O(N Z^−C) and h=0 is separate. Hence P_u(I−P_p)F_h costs O(N u^(−1/2+o))=o(N/p). No uniformity of real Gaussian primes is used for either projection. They remove only the constant pieces, not their mixed fluctuation
+  G_h=(I−P_u)(I−P_p)F_h.
+
+For w_h=(1+|h|/p²)^−2 define D_mix=Σ_{h effective,p∤h} w_h^−1 Σ_cells |G_h|². There are O(p²) possible b₂, O(p) base conic classes γ₀, p lifts z and O(u) u-conic classes: O(u p⁴) cells, while Σ w_h=O(p²). The prefactor 1/p² and two Cauchy steps bound the mixed band by O(p sqrt(u) sqrt(D_mix)). Thus D_mix=o(N²/(u p⁴)) suffices for o(N/p). More narrowly one needs only the selected nonzero lift Fourier coefficient R_h=Σ_z G_h e_p(τ_h z) for each (b₂,γ₀,γ_u); its weighted norm o(N²/(u p³)) suffices. Both retain the genuine prime tags and the oscillation outside u,p² in F_h.
+
+The actual prime-norm class cap does not supply this. For fixed q direction, a full (γ_u,b₂,γ₀,z) cell fixes (C,S) mod u p², hence the r-Gaussian coordinates in O(1) classes mod u p² (allow the fixed unit charts). With Y=sqrt R/(u p²)=T^.045−o, the two-dimensional prime-norm sieve gives O(R/(u²p⁴L)) r per q/cell. Thus on good u max cell load ≪N/(u p⁴), using N≍QR/(uL²). Orthogonal centering and the weight bound give D_mix≪N²/(u p²), still a factor p² above the sufficient requirement. This is only a verified absolute cap, not a lower bound for the mixed norm. Exact exclusions and constant conic/lift projections are settled; the true oscillatory mixed norm and actual r-root occupation remain pending.
