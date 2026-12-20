@@ -35,3 +35,17 @@ The same sector is also \(o(T)\) under the weaker sufficient condition \(\omega(
  \ell^{A/(2R)}-1\le(e^A-1)\frac{\log\ell}{2R}.
 \]
 The log of the tilted-to-untilted Euler ratio is therefore \(O(e^A)=O(\sqrt U)\), whereas the actual lower bound on \(\log b\) gives an exponential moment factor \(\exp(-AU+A+O(AL^\beta/R))\). For \(U\to\infty\) this yields \(O((R/\log p_4)\exp[-cU\log(2+U)])\). Sum the geometric bands as before. The original residual polylogarithmic factor is then beaten under the weaker stated condition. No change to the actual retained marks, rough flag or CRT error is involved.
+
+## Removing the lower cutoff in the all-active branch
+
+In the original [centered ledger](./20261219-V-whole-repeated-removal-centered-ledger.md), \(Z_*=\exp(y\log y)\) with \(y=c\log L\log\log L\), so \(\log Z_*/\log L\to\infty\). In this extension assume the actual row is all-active: every one of its true primes is strictly above \(Z_*\). The same upper cutoff \(Q\le\exp(L/\omega)\) and the stronger tilt condition above now suffice with **no** lower bound \(\log Q\ge L^\gamma\).
+
+Delete the actual six largest primes \(Q_1>\cdots>Q_6\) of \(e\), with \(Q_1=Q\), and take dyadic \(R\le\log Q_6<2R\) starting at \(\log Z_*\). The six primes exist since \(\log e=L-o(L)\) and \(5L/\omega=o(L)\). Retain \(b=e/(Q_1\cdots Q_6)\), the four globally smallest primes, and the actual \(p_x\) only if \(\log p_x\le R/10\). The true quotient has the six deleted primes and one or two true central primes, all passing cutoff \(e^{R/20}\). Given a true row and its retained marks, at most \(\binom82=28\) partitions of those residual primes can recover the true pairing; the actual largest-six rule is retained, and none of the deleted primes earns harmonic credit.
+
+Keep sieve level \(D=e^{R/5}\). The four globally smallest primes have total logarithm at most \(4\log Q_6\), while the removed block has total logarithm at least \(\log Q_1+5\log Q_6\). Hence the exact modulus cap is
+\[
+ \log(MD)\le L-\log Q_1-.7R+O(1).
+\]
+This comparison uses the true order of the factors; it does not charge the four smallest by a cruder common subpower upper bound. The averaged fixed-divisor-moment error is now negligible at every band because \(R\ge\log Z_*\gg\log L\) with ratio tending to infinity. The weak \(R_y\) alone would not furnish that last inequality.
+
+Each factor of the true \(b\) is in \((p_4,e^{2R}]\). Also \(\log b\ge L-6L/\omega-\log p_1-O(1)=(1-o(1))L\). The stronger tilt from the preceding section still yields \((R/\log p_4)\exp[-cU\log(2+U)]\), \(U=L/(2R)\), because the moment loss in the logarithmic cutoff is \(o(AU)\). The same \(1/R\) sieve factor and true \(\log p_1\) weight remove the \(R\) prefactor, and \(U\ge\omega/2\) pays the remaining factors under the stated condition. This replaces the older lower-cutoff bound on overlapping actual rows; to combine with the rank estimate, first restrict the real pairs to the unpaid rank range. It does not cover rows with inactive marks or a larger largest prime.
