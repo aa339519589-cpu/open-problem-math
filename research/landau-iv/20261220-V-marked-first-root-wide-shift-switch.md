@@ -13,7 +13,7 @@ The exact one-sided difference sums over m,e,r≠s,ν,ω_s,t,b the old weight, �
 For e=1 or a single long prime e, at physical scale the b length is B≍T/m≤T^.068 and the first t length is X≍T/(m₀r)≤T^.082 since m₀r≥T^.918; for e=1 it is ≪T^(-.238). Thus (1+X)(1+B)≪T^.150 while s>T^.306. Each genuine second root gives at most O(1) b lifts for fixed t, not a full cycle. Completing b has an s-zero mode corresponding to 2/s after summing both roots; it does not evaluate the other modes:
   (1/s) Σ_{λ≠0 mod s} e_s(−λc_s) Σ_{t,b} A(t,b)e_s(λrt+λeb)
        [Σ_±1_{t≡ξ_± (ℓ)}−2/ℓ],
-with A the unchanged weight and both genuine tags, roots and κ_e summed outside. The marked t shift changes the second affine residue. Even under a smooth b arch, ≍s/B nonzero classes satisfy ‖λe/s‖≪1/B because e is a unit modulo s. No cancellation of the actual two-arm modes follows from the completion.
+with A the unchanged weight and original box, gap and shared-radical flags. The second-root indicator just expanded is not also inserted into A; the root ω_s is summed outside, and A has no separate ω_s dependence. The genuine s label and its actual q box are not discarded. The factor 2/s is only the reference zero mode of this completion. The marked t shift changes the second affine residue. Even under a smooth b arch, ≍s/B nonzero classes satisfy ‖λe/s‖≪1/B because e is a unit modulo s. No cancellation of the actual two-arm modes follows from the completion.
 
 ## 2. A genuinely payable subfamily in this ordering
 
