@@ -17,3 +17,11 @@ The original weight and this window contribute \(a_1(a_1+1/L)\) after the \(1/L\
  \sum_{p_1<p_2}\frac{a_1(a_1+1/L)}{p_1}\ll a_2^2+a_2/L
 \]
 and then applying the same prime harmonic bound successively up to \(p_4\le T^h\). This gives \(O(h^2+h/L)\). Thus in this specified true negative sector the upper amount is \(O_W(h^2T)+o_h(T)\); in particular a fixed relative small box \(a_i\asymp\varepsilon\) has \(O_W(\varepsilon^2T)+o_\varepsilon(T)\). The statement takes the \(T\)-limit before sending \(h\) or \(\varepsilon\) to zero. It does not estimate arbitrary complementary shapes or the full signed even-factor term.
+
+## Two large primes in the true complementary leg
+
+A second fixed-margin branch retains the actual complementary leg \(e=BPQ\), with \(P<Q\) its two largest true primes and \(B\) the actual product of its two smaller primes. Put \(s=\log B/H\), and let \(A\) be the sum of the four global small exponents. If both true factors of \(B\) and both true factors of the central quotient have fixed positive lower exponents, choose a fixed sieve cutoff below all four. This hypothesis is separate from the axis margins. Take \(B\) as squarefree short axis, with the four smallest primes and both \(P,Q\) as long. Before adding sieve level \(D\) the exponents are \(1+A-u-s\) and \(s\). The conditions are fixed positive margins in
+\[
+ s-A+u-D>0,\qquad 1-A+u-3s-D>0.
+\]
+The product is again \(\sqrt{n^2+1}\,(p_1p_2p_3p_4)\exp(-uH)\), so the prior AP4 and margin argument applies. Tile the actual short product \(B\) into the same logarithmic mesh. Both \(P,Q\) are in the long coefficient, so their exact order can be kept. The true \(Q\) window now comes from \(H-\log p_1-\log(BP)<\log Q<H-\log(BP)\). Its harmonic weight is \(O(a_1+1/L)\) after enlargement; \(P\)'s harmonic sum is bounded, since \(P\ge\sqrt{B}\) in the real ordering. The unused central quotient has the genuine rough flag and fixes its unique sorted two-prime pair. The same \(O_W(h^2T)+o_h(T)\) bound follows for this stated branch. If \(B\) is too small for the first margin or too large for the joint margin, this calculation does not cover it; dropping one of \(P,Q\) does not preserve the true short-window factor.
