@@ -34,3 +34,27 @@ For \(b=\ell^j\) with its actual \(\Lambda(b)\), \(\ell\ne v\), the local root r
 where \(F_v\) omits the actual weak small-prime set and \(v\), and \(F_{v,\ell}\) also omits \(\ell\). Larger shared \(\ell\) are negligible by the extra \(1/\ell\) factor and elementary harmonic bounds. All surviving shifted endpoints meet \(x\ge.135\). When \(\ell=v\) the local bracket is instead \(\frac12 F_v'(1)\Delta_\beta(0)/L\); this overlap itself is negligible because \(v^j\ge T^{.200}\) and the number of possible powers per \(v\) is uniformly bounded.
 
 The outer center still uses the original \(p,v,b\), masks and smooth integral, with the factor \(-2/v\) from \(\mu(v)\rho(v)/v\). Uniform \(o(L^{-1})\) here is safe in that sum: the true \(p,v\) harmonic sums in fixed positive exponent windows are \(O(1)\), the \(b\) harmonic sum weighted by \(\Lambda(b)\) is \(O(L)\), and the original smooth ratio includes its \(1/L\) normalization against \(\Lambda(b)\). The preserved weak presieve product is bounded. No sign for \(\Delta_\beta\), the final weighted sum, or the full semiprime debit is inferred.
+
+## Absolute size of this tagged center
+
+In the stated \(b\)-window the total harmonic weight of the genuine higher prime powers is negligible, since
+\[
+\sum_{\ell^j\ge T^{.200},j\ge2}\frac{\log\ell}{\ell^j}
+ \le T^{-.040}\sum_{\ell,j\ge2}\frac{\log\ell}{\ell^{.8j}}
+ \ll T^{-.040}.
+\]
+The other harmonic absolute weights cost only fixed logarithmic powers. For prime \(b>T^{.200}\), its shared correction also has an extra \(1/b\) and is negligible. Thus only the unshifted endpoints matter at main order. They satisfy \(x\ge.235\), and each excluded-prime exponent is at most .025, so only \(j\ge10\) contribute. Uniformly,
+\[
+0\le D_\beta(x)
+\le125\sum_{j\ge10}\frac{(\log 3.125)^{j-1}}{j!}
+<.00014 .
+\]
+The last bound follows by substituting \(1.14\) for the logarithm and bounding the tail by its first term divided by \(1-1.14/11\). The difference of two numbers in this interval has the same absolute bound.
+
+Let \(F_0\) be the base \(\mu\rho\) series on odd integers before omitting split primes, and let \(V_y=\prod_{\ell\mid P(y)}(1-2/\ell)\). On the actual split prime tags \(v>y\), \(V_yF_v'(1)=F_0'(1)/(1-2/v)\). In the odd singular-product convention \(\mathfrak S_{\rm odd}=\prod_{\ell>2}(1-\rho(\ell)/\ell)/(1-1/\ell)\) (natural prime order), \(F_0'(1)=2\mathfrak S_{\rm odd}\), by factoring out \(1/\zeta(s)\) and restoring its factor at 2. With \(\mathcal N=T(\int W)\mathfrak S_{\rm odd}/(2L)\), the actual AP4 coefficient \(1/4\), the harmonic masses \(\log(75/74),\log(3.125)\) for the actual split \(p,v\), and \(.020L\) for the \(2\Lambda(b)/b\) window, give
+\[
+\limsup_{T\to\infty}\frac{|\mathrm{Center}_{\rm tagged}|}{\mathcal N}
+\le .00014\cdot .600\cdot\log(75/74)\cdot\log(3.125)\cdot .020
+<2.7\cdot10^{-8}.
+\]
+Here \(.600+o(1)\) bounds \(x_p/(X-x_p)\); keeping more original admissibility flags cannot enlarge the absolute argument. Along with the physical transfer this also bounds the absolute tagged contribution. It has no asserted sign and does not bound the term with no eligible factor \(v\), so it is not a negative credit against the whole semiprime debit.
