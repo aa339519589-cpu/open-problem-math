@@ -1,0 +1,40 @@
+# Selected off-p lift DFT: exact Gram, payable prime strips, remaining signed deficit
+
+Use the [actual off-prime lift decomposition](https://github.com/aa339519589-cpu/open-problem-math/commit/6eca2c6c4ad63d287ec423e0d65c7e2237240720), not original occupancy: U=T^.15, Q=T^.46, R=T^.39, p∼exp(A^(1/3)), H≍T/u≍QR, D=2p², M=4up². Fix true u,k,p, one actual u root direction c_u=b mod u (b=qr), and one real p-root sign/parity. Keep genuine split-prime q,r and actual CRT directions, the off-p h condition and exact val1 exclusions of that decomposition. Write Z=C+iS for the deterministic, possibly unit-rotated Gaussian product; after the already paid chart gate, S>0 and (S,up)=1. Let X=sqrt(QR). The good-u count of prime-direction records in the true q,r class is N≍QR/(u L²).
+
+## 1. Same-cell equality and the exact large-sieve Gram
+
+Use the that decomposition base cell B₀=(b₂,γ₀,γ_u), where b₂=b mod p², γ₀=(C,S) mod p, γ_u the actual norm conic mod u. Two records in B₀ have Z'≡Z mod up and norm b'≡b mod p². Since N(Z) is a unit at p, their ratio mod p² is 1+ipv for some v mod p: its real first-order part vanishes by the norm equality. Thus C'=C−pvS, S'=S+pvC mod p², and the lift index difference is z'−z=−v(1+(C₀/S₀)^2) mod p. In particular under a fixed true q' Gaussian direction, its genuine r' representative lies in at most p residue classes mod up² (up to the finite units), explicitly from Z'≡Z mod u and Z'≡Z(1+ipv) mod p² and multiplication by the inverse q' representative. The scalar r' norm is also fixed by b/q' mod up². None of these are assumptions of independent class occupancy.
+
+Let tilde R_h(B₀)=Σ_z F_h(B₀,z)e_p(−h·overline{4u b₂} z), with F_h the original weighted that decomposition vector. Because p∤h, the selected Fourier coefficient of P_p F_h is zero, and R_h=(I−P_u)tilde R_h. Its squared norm is exactly the sum of |tilde R_h|² over cells minus the nonnegative square of the u-conic mean (with its cardinality); we use only the resulting contraction, not a sign assumption on individual terms.
+
+For a record β in B₀ define the arithmetic phase
+  θ_β=−J₀/(Db)+C/(M S b)−C·overline{up²b}/(4S)−z·overline{4u b₂}/p  (mod 1)
+with inverses at the indicated moduli. The −C inverse term is the actual e_{4S}; the fixed parity factor cancels in a Gram product. Thus tilde R_h(B₀)=−V_h e_2(h ā) Σ_{β∈B₀} [H/(2b) Ψ̂(hH/(Db))] e(hθ_β), retaining the exact p||k versus p²|k factor V_h. For the norm one can equivalently use w_h=(1+(h/p²)^2)^−1 in place of the comparable previous weight. For an ordered record pair β,β' in this same cell, let d=θ_β−θ_β' and put
+  g(t)=H²/(4bb')·(1+t²) Ψ̂(tH/(2b)) overline{Ψ̂(tH/(2b'))}.
+This is uniformly Schwartz. Write |V_h|²=Σ_σ c_σ e_p(σh), with c₀=1 alone when p²|k, or c₀=2, c_±2C₀=1 when p||k and C₀=(k/p)/(2u) mod p. The exact off-p kernel is
+  K_{β,β'}(d)=p² Σ_σ c_σ Σ_{l∈Z} ĝ(p²(l−d−σ/p))
+             − p(Σ_σ c_σ) Σ_{l∈Z} ĝ(p(l−pd)).
+This is Poisson on the formal off-p template extended to all h minus those same h≡0 (mod p) terms; the subtraction is NOT the actual coefficient of the former p-multiple band. It has finitely many narrow height-p² peaks at d≈−σ/p and height-p subtractions near all d≈a/p, each width p^−2, with Schwartz decay. It integrates to zero in d at fixed b,b'. The u-centered norm uses this same kernel, with the exact extra negative square; its sufficient uncentered bound is Σ_{B₀}Σ_{β,β'∈ B₀} K_{β,β'}(d). The same-cell count is ≪N²/(up³), by the full prime class cap of that decomposition and at most p lifts. Extending the original effective h range to this exact Gram adds at most O(p² Z^−C N²/(up³)) for arbitrarily large C by its Schwartz factors, negligible at the required scale. The diagonal is O(p²N)=o(N²/(up³)).
+
+## 2. A true Gaussian strip removal at second-moment scale
+
+For any first record β, fix a unit normal v. Restrict its same-cell second records to |v·(Z'−Z)|≤D₀, D₀≤X (including |S'−S|≤D₀ and the narrow ray around the first Gaussian direction). For each fixed genuine q' direction and one of the finitely many actual product units, multiplication by the q' Gaussian representative is rotation times sqrt(q'). The pullback of this strip intersected with the r' norm dyad lies in a rotated rectangle of sides O(sqrt R) and O(D₀/sqrt Q), uniformly in the first record and strip direction. Each of the p permissible residue classes of the r' coordinates mod m=u p² becomes a translated rotated lift rectangle with sides bounded by constant multiples of
+  Y₁=sqrt R/m,     Y₂=D₀/(sqrt Q m)=(D₀/X)Y₁.
+This uses the true cell conditions; it does not detach r' from the q' Gaussian direction.
+
+If Y₂≥T^δ₀ for a fixed 0<δ₀<.045, the number of TRUE prime norms in each such rectangle is O(Y₁Y₂/L). Indeed in any lattice coset mod d its count is area/d²+O((Y₁+Y₂)/d+1) by the boundary-neighborhood bound for a rotated rectangle. Sieve split primes ℓ not dividing m through Y₂^σ with fixed small σ, whose simultaneous norm-zero classes number 2ℓ−1. For squarefree lcm d, at most d² such classes give error O(Y₁d+d²). Selberg cutoff Y₂^.1 and weights |λ_d|≤d give total O(Y₁Y₂^.6+Y₂^.8), negligible here. The denominator is ≍log Y₂ by Mertens and the usual truncated-product Markov estimate, uniformly after omitting ℓ|m. The true r' are primes of size R, hence survive this upper sieve. No prime equidistribution in the strip is invoked.
+
+Consequently per first record the number of actual same-cell second records in the strip is ≪(Q/L) p·Y₁Y₂/L = O((N/(u p³))·D₀/X) on good u. With the original Gram bound |K|≪p², the absolute strip contribution is
+  ≪ N²/(u p) · D₀/X.
+In particular all these strips for a SINGLE chosen direction per first record and D₀≤X/p^(2+ε), fixed ε>0, cost o(N²/(u p³)). The actual q,r tags and exact off-p modes are retained; this is an upper on a piece of the genuine Gram, not a claim that phase weights are uniform.
+
+For thin rectangles the direct uniform lattice bound is O((1+Y₁)(1+Y₂)) per residue, including the endpoints BELOW one lattice period. It gives total strip Gram ≪ N QR/(u² p L)·D₀/X + N Q sqrt R p/(u L). Relative to N²/(u p³), these are O(p² L·D₀/X) and O(u L p⁴/sqrt R). Thus when Y₂<T^δ₀ (take δ₀=.01), both are o(1) by a power of T; no invalid proportional-to-width bound is used for a fixed or zero-width strip.
+
+The same-cell records sharing a fixed q (or a fixed r) are likewise absolutely negligible at this scale: hold that true Gaussian direction fixed and use the same p classes in the full r (respectively q) rectangle. The ratios to N²/(u p³) are O(p² L/Q) and O(p² L/R). This does not bound the genuine all-distinct far off-diagonal.
+
+## 3. The remaining signed comparison
+
+For the rational part −C·overline{up²b}/(4S)−z·overline{4u b₂}/p, exact alias after adding any σ/p to the difference forces S=S'. Indeed b is squarefree and gcd(C,S)=1, so after discarding the p part the reduced denominator has odd part S_odd, and if S is even its denominator is exactly 4S; the even-S and odd-S 2-adic ranges are disjoint. The bare denominator argument only guarantees nonzero arithmetic spacing ≥1/(4pSS'), a scale far below p^−2; no realization at that spacing is asserted. The physical carries in θ stay in the exact kernel; the rational observation is not an orthogonality assertion for the far rows.
+
+After deleting the verified strips and shared factors, a sufficient outstanding bound is the signed sum of the remaining same-cell K_{β,β'}(d) being o(N²/(u p³)), or the corresponding truly u-centered Gram. For a fixed sufficiently large B, set A_σ=Σ_far (1+p²||d+σ/p||)^−B and A_sub=Σ_far (1+p||p d||)^−B, with the exact physical phase d. A sufficient absolute bound is A_σ=o(N²/(u p⁵)) for each of the finitely many centers and A_sub=o(N²/(u p⁴)). Merely assigning a uniform phase reference to the O(N²/(u p³)) same-cell pairs reaches those scales only at their boundary, not little o; the needed comparison is signed. No such far discrepancy bound, occupied original r-root count, or original-graph conclusion is asserted.
