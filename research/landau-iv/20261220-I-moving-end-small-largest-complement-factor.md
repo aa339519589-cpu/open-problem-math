@@ -27,3 +27,11 @@ Thus the sum over these actual \(b\) is bounded by
         \exp\!\left[-\frac{L}{2R}+1+O(L^\beta/R)\right]\right).
 \]
 The \(1/R\) upper-sieve factor and the actual weight \(2\log p_1\) cancel the \(R\)-scale, with \(\log p_1/\log p_4\le1\). The four named prime harmonics and optional \(p_x\) cost at most \(O((1+\log L)^5)\), uniformly in the band. The remaining sum over \(R\) is at most a constant times \(\exp(-c\omega(T))\), by geometric progression. This pays the asserted endpoint under the stated growth of \(\omega\). Merely requiring \(\omega(T)\to\infty\) would not justify dropping the remaining polylogarithmic factors. The other ranges of the genuine \(Q\), and the general signed even-factor contribution, are not treated here.
+
+## A stronger tilt on the same rows
+
+The same sector is also \(o(T)\) under the weaker sufficient condition \(\omega(T)\to\infty\) and \(\omega(T)\log(2+\omega(T))/\log\log L\to\infty\). This is a replacement of the preceding error budget, not an additional contribution. Put \(U=L/(2R)\) and choose the moment exponent \(A/(2R)\), where \(A=\frac12\log(2+U)\). For \(\ell\le e^{2R}\), convexity gives
+\[
+ \ell^{A/(2R)}-1\le(e^A-1)\frac{\log\ell}{2R}.
+\]
+The log of the tilted-to-untilted Euler ratio is therefore \(O(e^A)=O(\sqrt U)\), whereas the actual lower bound on \(\log b\) gives an exponential moment factor \(\exp(-AU+A+O(AL^\beta/R))\). For \(U\to\infty\) this yields \(O((R/\log p_4)\exp[-cU\log(2+U)])\). Sum the geometric bands as before. The original residual polylogarithmic factor is then beaten under the weaker stated condition. No change to the actual retained marks, rough flag or CRT error is involved.
