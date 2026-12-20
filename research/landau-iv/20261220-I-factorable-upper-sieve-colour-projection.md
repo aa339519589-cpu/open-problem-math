@@ -25,3 +25,19 @@ For nonnegative sieve levels on both axes, strict feasibility at total level \(D
 Indeed the joint cost is \(4D-3D_L\); for fixed \(D\) maximize the part \(D_L\) allowed on the long axis. The second ceiling simplifies to \((B+3L_0-4(1+t))/4\), independent of \(n\); it is the active one when \(n\le (B-L_0)/4\). The actual rough cutoff still has to admit the desired linear-sieve ratio. A positive split level always presupposes bare long and joint margins, hence splitting enlarges a *specified level* domain, not the domain on which some positive level exists.
 
 For the fixed box above, even the ideal caps \(L_0=1, B=2\) with **all** residual level on the long side at \(D=.232\) would need a genuine short marker set of sum between .2405 and .25317. There is none: every single is at most .22925, and every two or more sum to at least .2755. The actual split therefore adds a nonempty domain at the specified level, compared with all unsplit allocations. This is a geometric comparison of upper covers, not a claim about actual row counts.
+
+## Finite-domain volume for the total complementary product ratio
+
+The six tags determine the **total** complementary product ratio: for \(d=rs\), complementary remainder \(e\), and lower-strip coordinate \(t=A+x+y-1\),
+\[
+ \log(e/d)/H=A-2t.
+\]
+Thus any predetermined interval for this ratio can be retained as a six-marker condition, without assuming a distribution of the two individual factors of \(e\).
+
+On the part of the lower negative strip \(0<t<\min(a_1,\eta)\) satisfying the true ordering and smaller-leg flags, restrict all six marked exponents to be at least a fixed \(\xi>0\). Also restrict to a region where one of the permitted actual short subsets gives a fixed strictly feasible residual level \(D\ge D_0>0\), with an admissible cutoff below all genuine markers. Choose a predetermined order of short subsets and assign each point to the first admissible one. Take fixed boxes with strict margins, with piecewise partitions or limiting box refinements to avoid charging a pair twice. The upper-sieve weight is applied only to the nonnegative paired bad amount; dropping the true smallest-factor cutoff on the unmarked complement after a valid positive upper sieve does not identify its individual primes.
+
+If the interval for \(A-2t\) has length \(\omega\), the total normalized positive upper cost on these regions is at most
+\[
+ \frac{2\eta^2\omega}{D_0\xi^6}.
+\]
+Indeed \((a_1,a_2,a_3,x,t,A-2t)\) has absolute Jacobian \(1\) relative to the original six variables, the other four variables range in intervals of length at most \(1\), and the integrand \( (2/D)\,2t/(a_1a_2a_3a_4xy)\) integrates to the displayed bound. Cutoff windows and margins are fixed before sending \(T\) to infinity. There is no factor \(\omega\) for a window on the ratio **inside** the unmarked complement (even if it is known to have two prime factors); its total product alone does not encode that restriction. The boundary with no uniform level or marker margin is not covered.
