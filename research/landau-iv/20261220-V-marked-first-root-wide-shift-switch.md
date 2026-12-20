@@ -1,0 +1,24 @@
+# Wide physical shift, one auxiliary prime: marked-first switch and actual opposite-root overlap
+
+Use the exact signed spatial covariance from [the short physical inversion](./20261220-V-short-physical-covariance-slice.md) and [the big shared radical decomposition](./20261220-V-wide-shift-large-extra-shared-radical.md). Here ℓ=v is a true split auxiliary prime, distinct from the genuine outer prime P₀ in m=P₀r₂r₃ and from the two distinct genuine short primes r,s. Keep the original j and q boxes, their true role/order masks and coefficients, both Schwartz profiles, T^(1−δ)<|Δ|≤C T and D_*<T^.05. Write Δ=4m b. An e summand means e|m in the full Möbius expansion, with m₀=m/e and κ_e=μ(e)ρ(e)/e. The short scale assertion in section 1 below refers only to e=1 or a genuine single long prime. The AP4 first root is imposed on m₀, not on the artificial e component. The exact local polynomial on ℓ∤b is Γ_ℓ=−(R_ℓ(n)+R_ℓ(n′)−4/ℓ)/ℓ.
+
+## 1. Real switch and the surviving two-tag congruence
+
+Fix m,e,r,s, take a genuine AP4 root ν modulo 4m₀r and a genuine root ω_s modulo s. Set n=ν+4m₀r t, n′=n+4m b and c_s=(ω_s−ν)(4m₀)^−1 mod s. The unchanged true second tag is exactly r t+e b≡c_s mod s. For the first one-sided difference let ξ_±=(±ω_ℓ−ν)(4m₀r)^−1 mod ℓ, where ω_ℓ²=−1 mod ℓ. Then R_ℓ(n)−2/ℓ is Σ_± 1_{t≡ξ_± (ℓ)}−2/ℓ. Equivalently the actual marked root ν̃=ν+4m₀rξ_± is modulo 4m₀rℓ, and after t=ξ_±+ℓu the unchanged second congruence is
+  rℓu+e b≡(ω_s−ν̃)(4m₀)^−1 mod s.
+The first-arm modulus is 4q_r for e=1 and 4q_r/e for e>1. The q_r and q_s shape masks and profiles stay attached to the original labelled moduli.
+
+The exact one-sided difference sums over m,e,r≠s,ν,ω_s,t,b the old weight, κ_e, the second congruence indicator, and [Σ_± 1_{t≡ξ_± (ℓ)}−2/ℓ]. The old weight includes the joint spatial flags; nothing has been replaced by a density. Add the symmetric right difference and multiply by −1/ℓ for the off-gcd polynomial. Reindexing n↔n′, b↦−b, r↔s exchanges the two differences, not their signs.
+
+For e=1 or a single long prime e, at physical scale the b length is B≍T/m≤T^.068 and the first t length is X≍T/(m₀r)≤T^.082 since m₀r≥T^.918; for e=1 it is ≪T^(-.238). Thus (1+X)(1+B)≪T^.150 while s>T^.306. Each genuine second root gives at most O(1) b lifts for fixed t, not a full cycle. Completing b has an s-zero mode corresponding to 2/s after summing both roots; it does not evaluate the other modes:
+  (1/s) Σ_{λ≠0 mod s} e_s(−λc_s) Σ_{t,b} A(t,b)e_s(λrt+λeb)
+       [Σ_±1_{t≡ξ_± (ℓ)}−2/ℓ],
+with A the unchanged weight and both genuine tags, roots and κ_e summed outside. The marked t shift changes the second affine residue. Even under a smooth b arch, ≍s/B nonzero classes satisfy ‖λe/s‖≪1/B because e is a unit modulo s. No cancellation of the actual two-arm modes follows from the completion.
+
+## 2. A genuinely payable subfamily in this ordering
+
+On the actual intersection R_ℓ(n)=R_ℓ(n′)=1 with ℓ∤b, the second ℓ-root is forced to be opposite. After the first root n≡ω mod ℓ has been imposed, b≡−2ω(4m)^−1 mod ℓ is the unique possible class and is nonzero. This is exactly ℓ|D_* in the off-gcd part. Fix m,ℓ,e. For the absolute upper only, the number of genuine r per n and s per n′ is bounded by actual prime-divisor multiplicity O(1) at scale T. Thus we sum n first in its true m₀ and ℓ classes and b in the forced class, without summing all possible r and s independently. Since mℓ≪T^.969, both residue lengths dominate their endpoints. The count weighted by |κ_e| is
+  ≪ |κ_e|ρ(m₀) [T/(m₀ℓ)] [T/(mℓ)] ≪ T²/(m²ℓ²).
+This persists with the exact Schwartz weights: on dyads in |n|/T the class count grows geometrically and true label multiplicity logarithmically, absorbed by decay. The joint D_* and q masks are kept before the positive upper. On the intersection |Γ_ℓ|≤2/ℓ, hence the fixed m,ℓ second-norm cost is O(T²/(m²ℓ³)). The same cost bounds the artificial extension of the off-gcd polynomial −(R_ℓ+R_ℓ′−4/ℓ)/ℓ to b≡0 mod ℓ: then R_ℓ=R_ℓ′, and the constant term has b density 1/ℓ in addition to 4/ℓ². This does not estimate the actual, different Γ_ℓ on ℓ|b.
+
+On a genuine dyad ℓ≍P and m≍M, sum the divisor-bounded e choices (the positive bound already applies even when e=m), and use O(MP) candidate pairs and the unchanged first outer norm MP·T^o. The slice incurs at most T^(1+o)/sqrt(P) in the outer Cauchy. Every fixed P≥T^η gives a power saving, even when this true shared prime is below the D_*≥T^.05 cutoff. This is an exact physical mask after inversion, not a linear reduced-frequency piece. When exactly one row bears the auxiliary root and b is otherwise unrestricted there is no second ℓ density from this ordering; the s-root coupling above remains. No full v-prime, small-prime or wide covariance estimate follows.
