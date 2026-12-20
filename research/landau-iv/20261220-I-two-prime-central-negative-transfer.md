@@ -1,0 +1,13 @@
+# Central negative lower strip: split a two-prime leg into the genuine axes
+
+For an actual all-active squarefree even-rank row retain the four genuinely smallest prime flags, with log exponents \(a_i\) normalized by the actual midpoint, total \(A\). In the paired remainder kernel select the strictly smaller complementary divisor. Suppose it is \(d=rs\) for two distinct actual primes, with \(x=\log r/H<y=\log s/H\). Set \(t=x+y+A-1\). If \(0<t<\min a_i\) and \(x+y<1-A/2\), the reflected four-mark hinge has only its unit term active. Consequently \(\Phi/H=t\); since \(\mu(rs)=1\), the original paired term is \(-2tH\). This is a genuine negative part, to be upper bounded without claiming a lower occupancy bound.
+
+One open box is centered at \((a_1,a_2,a_3,a_4,x,y)=(.080,.090,.095,.100,.310,.330)\). Here \(t=.005\) and the smaller-leg inequality is strict. In rank eight the remaining exponent .995 can be split between two distinct sizes near .4975, consistent with genuine-smallest ordering, though this asserts no occurrence among actual integers.
+
+Putting the whole \(d\) with the four markers gives long exponent 1.005 and fails at this center. Put instead the actual \(r\) on the squarefree short axis, and the four actual markers and actual \(s\) on the long axis. In the box of halfwidth .0005 per variable, the long exponent is at most .6975 and short at most .3105. A residual sieve of level \(D=.050\) on the long axis gives joint exponent at most \(1.9895\) and long at most .7475. This is strictly inside the [quadratic-root transfer](https://arxiv.org/html/2505.00493v2) with fixed margins. Take the true sieve cutoff \(T^{.025}\), below all six named primes and all true factors of the complement. The expansion is by actual product moduli and original AP4/\(W\). The positive sieve only relaxes the complement: its enlarged terms are not claimed to remain of original rank or retain the four-smallest interpretation.
+
+More generally, fixed boxes in the strip with \(A+y+D<1,\ A+y+D+4x<2-4\eta\), plus the genuine smaller-leg and cutoff conditions, admit the same positive upper cover. At an admissible linear-sieve ratio \(1<D/\zeta<3\), the normalized cost in the original logarithmic measure is bounded by
+\[
+ \frac{2}{D}\int_{\mathcal B}\frac{2t}{a_1a_2a_3a_4xy}\,d\mathbf a\,dx\,dy.
+\]
+Count actual pair contributions, not merely rows: if a row owns multiple eligible pairings, each is charged; within one pairing use the lesser divisor and \(r<s\) once. This pays a delimited negative upper-cover sector, not its arithmetic occupancy, the remaining central strip, or the full signed debit.
