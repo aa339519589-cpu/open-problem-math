@@ -1,0 +1,19 @@
+<!-- Toeplitz research handoff, snapshot 2026-12-27 (UTC+08). 数学研究手稿. 未经全面独立复核；不得作为一般猜想的完成证明。 -->
+
+# True symmetric-bidisk holomorphic disk foliation and positive base projection; ruled double-contact exits
+
+In source symmetrized coordinates s=z+w, P=zw, z,w∈𝔻, set
+c=(s−P conjugate(s))/(1−|P|²)
+=[z(1−|w|²)+w(1−|z|²)]/(1−|zw|²).
+Its magnitude is strictly below one: writing r=|z|,t=|w|, the numerator bound is (r+t)(1−rt), denominator (1−rt)(1+rt), ratio <1. It satisfies s=c+conjugate(c)P. For each c in the disk this is a complex line fiber in symmetric coordinates, intersected with the symmetrized bidisk. Equivalently w=(c−z)/(1−conjugate(c)z), a holomorphic disk automorphism involution. It exchanges the two source vertices and fixes the unique hyperbolic midpoint a characterized by c=2a/(1+|a|²) (the Klein disk coordinate for that midpoint). Thus each leaf is the quotient by unordered exchange of the automorphism graph disk, an actual complex disk whose boundary lies in the symmetric product of the true source boundary circle and whose axis section is its fixed point. The leaves fill the entire symmetric bidisk and are disjoint.
+
+Under the physical conformal symmetric map induced by F, this gives an actual holomorphic disk foliation of the physical P-hull B_P, with the base still the source disk c. Applying rotation (m,w_diff²)↦(m,−w_diff²) gives an analogous physical holomorphic disk foliation of B_Q. The base maps are real analytic inside their respective physical fills.
+
+Local positivity. Restrict either base map to any holomorphic curve in its fill, use (s,P) local source symmetric holomorphic coordinates, and differentiate s=c+conjugate(c)P. Then
+L=ds−conjugate(c)dP=dc+P d conjugate(c),
+dc=(L−P conjugate(L))/(1−|P|²).
+Here L is complex-linear on the holomorphic curve, and the real-linear map v↦(v−P conjugate(v))/(1−|P|²) has determinant 1/(1−|P|²)>0. Hence the base map on any holomorphic curve has nonnegative local Jacobian, and strictly positive wherever transverse to the disk leaf (L≠0). This is an exact true positivity statement, not a signed product-of-curves heuristic. For fixed fibers from the two different foliations, their transverse intersections in B_P∩B_Q are ordinary positive holomorphic intersections. The base-pair map (c,c′) on the common fill has nonnegative local 4D Jacobian wherever the foliations are transverse, with these actual positive intersections as its inverse fibers.
+
+Exact boundary behavior. If z→ξ∈S¹ and w→w_*∈𝔻, the displayed formula immediately gives c→ξ (and symmetrically). If z,w tend to two distinct boundary points ξ,η, let A=1−|w|², B=1−|z|²; then denominator is A+B−AB and the limiting c is any limiting convex combination (Aξ+Bη)/(A+B). Thus all possible midpoint exits at double-boundary contact lie on the actual straight chord [ξ,η] in the Klein base disk. Conversely every point of the open chord can be approached by choosing the two inward radial deficits in that ratio in the unrestricted source bidisk; an actual restricted physical curve need not realize all ratios.
+
+Under no-square, physical P and Q pages meet only on the axis, but the common open fill B_P∩B_Q has additional true walls where one page's pair of physical vertices both touch Γ while the rotated pair remains strictly inside. In the product (c,c′) base, those double-contact wall exits are ruled by the actual source boundary chords above, with other page's base coordinate fixed. Single-contact wall exits run to the corresponding base boundary. Thus any degree transport of the positive intersections across the full two-base disk must explicitly count these true ruled double-contact walls. There is no established sign cancellation or proof that they cannot absorb all interior degree; one cannot infer global surjectivity or a square from local positivity alone.

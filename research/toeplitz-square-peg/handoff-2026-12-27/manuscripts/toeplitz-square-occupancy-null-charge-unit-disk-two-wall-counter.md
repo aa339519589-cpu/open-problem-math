@@ -1,0 +1,16 @@
+<!-- Toeplitz research handoff, snapshot 2026-12-27 (UTC+08). 探索、反校或审查稿. 未经全面独立复核；不得作为一般猜想的完成证明。 -->
+
+# Unit disk: the whole center/radial null charge is genuine two-wall contribution (2026-12-25 02:16 UTC)
+
+This calibrates the distribution identity from toeplitz-square-occupancy-center-radial-null-distribution.md. Ω=unit disk, Γ=S¹, z_j=m+i^j d. Take radial smooth approximations f_ε of χΩ, monotone in radius, supported in a shrinking collar plus disk, equal1 within inner disk and 0 outside outer disk. Fix smooth radial h and g=1 on all relevant centers. Derivative measures of f_ε converge to inward normal weighted boundary line measure; all pair target coordinate maps are invertible, so pair integrals converge by radial change of variables and bounded convergence in the two angular variables except for finite exceptional relative angles. More explicitly the radial derivative measures have bounded total mass and are confined to r=1±ε, and for every nonexceptional relative angle the remaining two role values have a stable strict inside/outside sign uniformly for radii close1. Thus the following formulas are genuine sharp limits, not distribution products at the exceptional angles.
+
+For opposite t2, write a=z0,b=z2∈S¹. Then m=(a+b)/2,d=(a−b)/2, |m|²+|d|²=1, m·d=0. The other two squared radii are 1±2m·id. Both inside/closed inside occurs only when d=0 (a=b) or m=0 (a=−b), relative angles 0 or π, measure-zero in pair torus. Hence lim t2=0 exactly.
+
+For adjacent t1, write a=z0=e^{iα}, b=z1=e^{i(α+δ)}. The remaining true linear square coordinates are C=b+i(b−a), D=a+i(b−a). Both squared radii equal 3−2cosδ−2sinδ. Their strict inside condition is exactly 0<δ<π/2 modulo 2π. At any such configuration precisely two vertices are on Γ, two strictly within Ω, so no actual square. End δ=0 is zero size, δ=π/2 is actual square; both measure-zero. Also |d|=|b−a|/√2=√(1−cosδ). The map (m,d)→(a,b) has complex determinant i−1 and real determinant2. The boundary derivative factors are ∂χ(a)=−e^{−iα} δ_{S¹}/2 and bar∂χ(b)=−e^{i(α+δ)} δ_{S¹}/2. Therefore
+lim t1(h)=(1/8)∫_0^{2π}∫_0^{π/2} e^{iδ} h(√(1−cosδ)) dδ dα = (π/4)∫_0^{π/2}e^{iδ}h(√(1−cosδ))dδ.
+The combined t2+Re t1−Im t1 is entirely given by (π/4)∫_0^{π/2}(cosδ−sinδ)h(√(1−cosδ))dδ. Its two-wall geometric density changes sign at δ=π/4. For h=log|d|, take smooth regularizations after the sharp limit; dominated convergence holds since the logarithmic singularity at δ=0 is integrable. Let H(δ)=log√(1−cosδ). Integration by parts using antiderivative sinδ+cosδ−1 which vanishes at both endpoints gives
+∫_0^{π/2}(cosδ−sinδ)H(δ)dδ
+=−(1/2)∫_0^{π/2}(sinδ+cosδ−1) sinδ/(1−cosδ)dδ
+=−(1/2)∫_0^{π/2}(1+cosδ−sinδ)dδ
+=−π/4.
+Thus combined charge exactly −π²/16=−π area(Ω)/16. No charge at the true square set or at degenerate endpoint is used: removing neighborhoods δ≤η and δ≥π/2−η changes this integral by o(1), and the remaining configurations form compact genuine nondegenerate two-wall strata entirely away from all actual squares. This rigorously shows the universal area charge itself can be supplied wholly by two-wall contributions; a proof of vanishing under global no-square must add a genuinely global constraint beyond absence of four contacts on the support of the integrand. This is not a no-square closed-curve counterexample.

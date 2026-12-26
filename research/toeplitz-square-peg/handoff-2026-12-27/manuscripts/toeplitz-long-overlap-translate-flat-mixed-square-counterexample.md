@@ -1,0 +1,19 @@
+<!-- Toeplitz research handoff, snapshot 2026-12-27 (UTC+08). 探索、反校或审查稿. 未经全面独立复核；不得作为一般猜想的完成证明。 -->
+
+# Long-overlap disjoint translated closed curves: no flat mixed square
+
+Fix any P>0 and L>P, allowing L/P arbitrarily large. Take 0<k<1 and f(x)=exp(-kx). Let S be its graph on [0,L], and S'=S+(P,0), the graph of g(x)=exp(kP)f(x)=lambda f(x) on [P,L+P]. These compact arcs are disjoint (over their common x-projection, g>f). Both graphs have absolute slope <=k<1 on their actual domains.
+
+Claim S union S' has no square at all. A square cannot have three vertices on either one graph: any chord joining two graph vertices lies in a common horizontal cone of aperture <pi/2 modulo reversal, whereas three square vertices have two perpendicular such chords. Thus a putative square must have two vertices on each; they must be adjacent because opposite pairs would give perpendicular diagonals in the same cone.
+
+The S' edge must be above the S edge. Indeed if S were the upper edge, choose corresponding left endpoints (x,g(x)) and (x',f(x')). The horizontal displacement under a quarter rotation of the S' edge is at most k times its horizontal span ell, and the vertical displacement would be +ell. Since x>=P and x'>=0, f is k-Lipschitz on the segment between them. Hence f(x')<=f(x)+k^2 ell<g(x)+ell, contrary to the required top height. (The same estimate also handles either horizontal shift sign.)
+
+Write the lower edge A=(x,f(x)), B=(x+ell,f(x+ell)), ell>0, and Delta=f(x+ell)-f(x)<0. The upward quarter-translated vertices are D=(x-Delta,f(x)+ell), C=(x+ell-Delta,f(x+ell)+ell), both on g's actual domain. Their required g height difference is Delta. But exponential exactness gives
+g(x+ell-Delta)-g(x-Delta)=lambda exp(k Delta) Delta.
+Consequently lambda exp(k Delta)=1. The height of D then also satisfies
+g(x-Delta)=lambda exp(k Delta)f(x)=f(x),
+contrary to f(x)+ell. This proves the claim without relying on local approximate profiles or interval selection.
+
+Now take regular smooth thin Jordan tubular disks D_e enclosing S, with boundaries converging in Hausdorff distance to S as e->0 (e.g. rounded thin tubular neighborhoods of the fixed smooth compact arc). Their horizontal translates are congruent, hence equal area, and disjoint for sufficiently small e because S and S' are positively separated. If there were mixed squares on boundary D_e union boundary(D_e+P) for arbitrarily small e, extract a subsequential limit. A mixed square has at least one vertex on each compact boundary, so its diameter cannot tend to zero by the positive fixed separation. The limit is therefore a genuine square on S union S', already excluded. Thus for sufficiently small e the two actual closed congruent Jordan curves admit no mixed square, although their horizontal projection overlap is arbitrarily long relative to P and their own pure squares certainly exist by the regular theorem.
+
+If desired, a generic arbitrarily small smooth perturbation of D_e (and the same translate of the perturbation) makes the horizontal support extrema unique. Positive compact mixed-square exclusion persists under such perturbation. Splitting each true closed boundary by its left and right extrema gives two genuine full arms: in their long common horizontal overlap, the translated pair's gap tends to zero at the left translated extremum while the unshifted pair remains positively separated, and the reverse occurs at the right unshifted extremum. This is the exact closed endpoint gap-flip geometry. Nonetheless no mixed square exists. It disproves any flat theorem deriving a mixed square solely from two congruent disjoint long-overlap closed curves and the qualitative end-gap flip. It does not disprove the actual polar four-corner relation of two deck lifts of one physical Gamma, and it does not disprove the square peg conjecture.
