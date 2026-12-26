@@ -17,3 +17,4 @@
 | 日期 | 结果 | 核验 |
 | --- | --- | --- |
 | 2026-12-12 | [孤独跑者中的实数替换定理](research/lonely-runner-real-replacements/README.md) | 条件性结果；Lean 4.24.0，31 个模块通过，45 项公理审计 |
+| 2026-12-26 | [托普利茨内接正方形猜想研究交接包](research/toeplitz-square-peg/README.md) | 原猜想未解；限制类论证、条件性路线及精确反控证书；无原命题 Lean 证明 |
